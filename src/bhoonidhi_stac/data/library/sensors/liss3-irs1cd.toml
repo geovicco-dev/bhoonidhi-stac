@@ -1,0 +1,102 @@
+id = "liss3-irs1cd"
+title = "LISS-III on IRS-1C and IRS-1D"
+kind = "optical"
+collections = ["irs-1c-liss3", "irs-1d-liss3"]
+not_found = ["No NRSC document says what the single default product of these collections is."]
+read_more = ["nrsc-irs-1c-handbook", "nrsc-irs-1d-handbook", "nrsc-uim2024-ortho-products-legacy-missions"]
+
+[summary]
+text = "LISS-III is one of the three cameras on IRS-1C and IRS-1D, alongside the panchromatic camera (PAN) and the Wide Field Sensor (WiFS)."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The satellite payload consists of three sensors, namely Panchromatic camera (PAN), Linear Imaging and Self-Scanning Sensor (LISS - III) and Wide Field Sensor (WiFS)." },
+  { source = "isro-irs-1d", quote = "It has 3 payloads viz., PAN, LISS 3 & WiFS." },
+  { source = "isro-irs-1c", quote = "Owner: ISRO" },
+  { source = "nrsc-irs-1c-handbook", quote = "This sensor is configured to provide imageries in three visible bands as well as in short- wave infrared band." },
+]
+
+[instrument]
+name = "Linear Imaging Self Scanning Sensor III (LISS-III)"
+acronym = "LISS-III"
+operator = "ISRO"
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The satellite payload consists of three sensors, namely Panchromatic camera (PAN), Linear Imaging and Self-Scanning Sensor (LISS - III) and Wide Field Sensor (WiFS)." },
+  { source = "isro-irs-1d", quote = "It has 3 payloads viz., PAN, LISS 3 & WiFS." },
+  { source = "isro-irs-1c", quote = "Owner: ISRO" },
+]
+
+[[band]]
+name = "B2"
+min_um = 0.52
+max_um = 0.59
+resolution_m = 23.5
+cite = [
+  { source = "nrsc-irs-1d-handbook", quote = "Spectral Bands 0.52-0.59 microns(B2)" },
+  { source = "nrsc-irs-1c-handbook", quote = "The spatial resolution for visible (two bands) and near infrared (one band) is 23.5m with a ground swath of 141 km." },
+]
+
+[[band]]
+name = "B3"
+min_um = 0.62
+max_um = 0.68
+resolution_m = 23.5
+cite = [{ source = "nrsc-irs-1d-handbook", quote = "0.62-0.68 microns(B3)" }]
+
+[[band]]
+name = "B4"
+min_um = 0.77
+max_um = 0.86
+resolution_m = 23.5
+cite = [{ source = "nrsc-irs-1d-handbook", quote = "0.77-0.86 microns(B4)" }]
+
+[[band]]
+name = "B5"
+min_um = 1.55
+max_um = 1.7
+resolution_m = 70.5
+cite = [
+  { source = "nrsc-irs-1d-handbook", quote = "1.55-1.70 microns(B5)" },
+  { source = "nrsc-irs-1c-handbook", quote = "The fourth band (short wave infrared band) has a spatial resolution of 70.5m with a ground swath of 148 km." },
+]
+
+[[swath]]
+text = "Swath, VNIR bands B2-B4: 141 km."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The spatial resolution for visible (two bands) and near infrared (one band) is 23.5m with a ground swath of 141 km." },
+  { source = "currentscience-2007-navalgund-remote-sensing-applications", quote = "IRS-1C/1D LISS-III 0.52-0.59 (G), 23.5 141" },
+]
+
+[[swath]]
+text = "Swath, SWIR band B5: 148 km."
+cite = [{ source = "nrsc-irs-1c-handbook", quote = "The fourth band (short wave infrared band) has a spatial resolution of 70.5m with a ground swath of 148 km." }]
+
+[revisit]
+text = "Repeat cycle: 24 days. Revisit: 24 days. IRS-1C handbook gives 24 days; the IRS-1D handbook table gives 25 days."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The repetivity of LISS - III is 24 days." },
+  { source = "nrsc-irs-1d-handbook", quote = "Repetivity 25 days" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous polar, about 817 km up. Equator crossing, local time: 10:30."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "Altitude 817 km Polar Sun-synchronous" },
+  { source = "nrsc-irs-1c-handbook", quote = "Local Time 10.30 a.m." },
+  { source = "isro-irs-1c", quote = "817 km Polar Sun-synchronous" },
+  { source = "nrsc-irs-1d-handbook", quote = "Altitude 740 x 817 km" },
+  { source = "nrsc-irs-1d-handbook", quote = "Local Time 10.30 a.m." },
+]
+
+[[use]]
+text = "forestry, drought, urban, agriculture and land resources applications"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "This data has been extensively used by the remote sensing user community for forestry, drought, urban, agriculture and land resources applications." }]
+
+[[use]]
+text = "time series analysis such as change detection and land and water resource monitoring, alongside newer satellite data"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "With the advent of many contemporary global satellites today, legacy data can be used along with these latest satellite data sets for various operational time series analysis and projects like change detection, land and water resource monitoring etc." }]
+
+[[product]]
+meaning = "NRSC now offers legacy LISS-III (24 m VNIR, 70 m SWIR) data as ortho-corrected GeoTIFF products in top-of-atmosphere radiance; no source says which product the Bhoonidhi default for this collection is."
+cite = [
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Ortho rectified products from legacy missions with enhanced radiometry in Geotiff format are now available from NRSC in an operational manner for L1/L2/L3/WIF sensors." },
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Radiometric Correction : Top of Atmosphere (TOA) Radiance" },
+]

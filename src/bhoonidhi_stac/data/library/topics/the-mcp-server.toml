@@ -1,0 +1,33 @@
+id = "the-mcp-server"
+kind = "guide"
+title = "The Bhoonidhi MCP server: the archive for AI assistants"
+summary = "bhoonidhi-mcp lets an AI assistant search, save, download and order Bhoonidhi scenes in plain language."
+
+[[section]]
+heading = "What it is"
+
+[[section.sentence]]
+text = "bhoonidhi-mcp is an MCP server: it lets an AI assistant search, save, download and order scenes from the Bhoonidhi portal in plain language."
+cite = [{ source = "bhoonidhi-mcp-readme", quote = "An MCP server that lets an AI agent search, save, download, and cart satellite scenes from ISRO's Bhoonidhi Browse & Order portal (NRSC) in natural language." }]
+
+[[section.sentence]]
+text = "It is built on the same library as bhd, so both reach the portal the same way."
+cite = [{ source = "bhoonidhi-mcp-readme", quote = "It is a thin adapter over the bhoonidhi-downloader SDK — the same client the `bhd` CLI uses — so no portal logic is duplicated." }]
+
+[[section]]
+heading = "What needs a login"
+
+[[section.sentence]]
+text = "Searching and saving searches need no login; downloading and the cart need your own Bhoonidhi login, made once with bhd."
+cite = [
+  { source = "bhoonidhi-mcp-readme", quote = "Search and save with no login; download and cart with one." },
+  { source = "bhoonidhi-mcp-readme", quote = "Log in once, out of band — the server reuses the same session the `bhd` CLI writes" },
+]
+
+[[section.sentence]]
+text = "It tells Ready scenes, which download now, apart from Archived ones, which are open data that may need a request on the portal first."
+cite = [{ source = "bhoonidhi-mcp-readme", quote = "distinguish **Ready** (fetch it now) from **Archived** (open data, but may need a request on the portal first)" }]
+
+[[read_more]]
+source = "bhoonidhi-mcp-readme"
+what = "Its tools, how to connect it to Claude, OpenCode or another MCP client, and prompts to try."

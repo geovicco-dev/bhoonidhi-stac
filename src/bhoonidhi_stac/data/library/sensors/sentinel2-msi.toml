@@ -1,0 +1,511 @@
+id = "sentinel2-msi"
+title = "MultiSpectral Instrument (MSI) on Sentinel-2"
+kind = "optical"
+collections = ["sentinel-2a-msi", "sentinel-2b-msi", "sentinel-2c-msi"]
+not_found = ["ESA's SentiWiki gives each band's centre wavelength and width, not its edges, so the band edges here are worked out from those; ESA's Sentinel-2 Spectral Response Functions document has the exact edges."]
+read_more = ["sentiwiki-s2-mission", "esa-sentinel-2-facts-and-figures", "sentiwiki-s2-products"]
+
+[summary]
+text = "The MSI on each Sentinel-2 satellite is a passive optical instrument: it records sunlight reflected from the Earth in 13 bands from the visible to the shortwave infrared, four at 10 m, six at 20 m and three at 60 m."
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "Each of the satellites in the Sentinel-2 mission carries a single payload: the optical Multi-Spectral Instrument (MSI) that samples 13 spectral bands: four bands at 10 m, six bands at 20 m and three bands at 60 m spatial resolution." },
+  { source = "esa-sentinel-2-facts-and-figures", quote = "Mission: Developed, operated and managed by various ESA establishments" },
+  { source = "esa-sentinel-2-facts-and-figures", quote = "Launch: Sentinel-2A on 23 June 2015; Sentinel-2B on 7 March 2017; Sentinel-2C on 5 September 2024" },
+  { source = "sentiwiki-s2-mission", quote = "The MSI works passively, by collecting sunlight reflected from the Earth." },
+  { source = "sentiwiki-s2-mission", quote = "The MSI measures the Earth's reflected radiance in 13 spectral bands from VNIR to SWIR." },
+]
+
+[instrument]
+name = "MultiSpectral Instrument (MSI)"
+acronym = "MSI"
+operator = "ESA, for the Copernicus programme"
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "Each of the satellites in the Sentinel-2 mission carries a single payload: the optical Multi-Spectral Instrument (MSI) that samples 13 spectral bands: four bands at 10 m, six bands at 20 m and three bands at 60 m spatial resolution." },
+  { source = "esa-sentinel-2-facts-and-figures", quote = "Mission: Developed, operated and managed by various ESA establishments" },
+  { source = "esa-sentinel-2-facts-and-figures", quote = "Launch: Sentinel-2A on 23 June 2015; Sentinel-2B on 7 March 2017; Sentinel-2C on 5 September 2024" },
+]
+
+[[band]]
+name = "B01 (coastal aerosol)"
+min_um = 0.4322
+max_um = 0.4532
+resolution_m = 60
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 1 | 442.7 | 21 | 442.3 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B01 (coastal aerosol)"
+min_um = 0.4323
+max_um = 0.4523
+resolution_m = 60
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 1 | 442.7 | 21 | 442.3 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B01 (coastal aerosol)"
+min_um = 0.4342
+max_um = 0.4542
+resolution_m = 60
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 1 | 444.2 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B02 (blue)"
+min_um = 0.4602
+max_um = 0.5252
+resolution_m = 10
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 2 | 492.7 | 65 | 492.3 | 65 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B02 (blue)"
+min_um = 0.4598
+max_um = 0.5248
+resolution_m = 10
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 2 | 492.7 | 65 | 492.3 | 65 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B02 (blue)"
+min_um = 0.4566
+max_um = 0.5216
+resolution_m = 10
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 2 | 489.1 | 65 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B03 (green)"
+min_um = 0.5424
+max_um = 0.5774
+resolution_m = 10
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 3 | 559.9 | 35 | 559.0 | 35 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B03 (green)"
+min_um = 0.5415
+max_um = 0.5765
+resolution_m = 10
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 3 | 559.9 | 35 | 559.0 | 35 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B03 (green)"
+min_um = 0.5431
+max_um = 0.5781
+resolution_m = 10
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 3 | 560.6 | 35 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B04 (red)"
+min_um = 0.6491
+max_um = 0.6801
+resolution_m = 10
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 4 | 664.6 | 31 | 664.9 | 31 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B04 (red)"
+min_um = 0.6494
+max_um = 0.6804
+resolution_m = 10
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 4 | 664.6 | 31 | 664.9 | 31 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B04 (red)"
+min_um = 0.651
+max_um = 0.682
+resolution_m = 10
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 4 | 666.5 | 31 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B05 (vegetation red edge)"
+min_um = 0.6966
+max_um = 0.7116
+resolution_m = 20
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 5 | 704.1 | 15 | 703.8 | 14 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B05 (vegetation red edge)"
+min_um = 0.6968
+max_um = 0.7108
+resolution_m = 20
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 5 | 704.1 | 15 | 703.8 | 14 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B05 (vegetation red edge)"
+min_um = 0.6991
+max_um = 0.7151
+resolution_m = 20
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 5 | 707.1 | 16 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B06 (vegetation red edge)"
+min_um = 0.734
+max_um = 0.747
+resolution_m = 20
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 6 | 740.5 | 13 | 739.1 | 14 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B06 (vegetation red edge)"
+min_um = 0.7321
+max_um = 0.7461
+resolution_m = 20
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 6 | 740.5 | 13 | 739.1 | 14 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B06 (vegetation red edge)"
+min_um = 0.7331
+max_um = 0.7491
+resolution_m = 20
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 6 | 741.1 | 16 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B07 (vegetation red edge)"
+min_um = 0.7733
+max_um = 0.7923
+resolution_m = 20
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 7 | 782.8 | 19 | 779.7 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B07 (vegetation red edge)"
+min_um = 0.7697
+max_um = 0.7897
+resolution_m = 20
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 7 | 782.8 | 19 | 779.7 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B07 (vegetation red edge)"
+min_um = 0.7747
+max_um = 0.7947
+resolution_m = 20
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 7 | 784.7 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B08 (near infrared (NIR))"
+min_um = 0.7738
+max_um = 0.8918
+resolution_m = 10
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 8 | 832.8 | 118 | 832.9 | 115 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B08 (near infrared (NIR))"
+min_um = 0.7754
+max_um = 0.8904
+resolution_m = 10
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 8 | 832.8 | 118 | 832.9 | 115 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B08 (near infrared (NIR))"
+min_um = 0.7776
+max_um = 0.8916
+resolution_m = 10
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 8 | 834.6 | 114 |" },
+  { source = "sentiwiki-s2-mission", quote = "4 x 10 metre Bands: the three classical RGB bands (Blue (~493nm), Green (560nm), and Red (~665nm)) and a Near Infra-Red (~833nm) band;" },
+]
+
+[[band]]
+name = "B8A (narrow NIR (vegetation red edge domain))"
+min_um = 0.8547
+max_um = 0.8747
+resolution_m = 20
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 8a | 864.7 | 20 | 864.0 | 21 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B8A (narrow NIR (vegetation red edge domain))"
+min_um = 0.8535
+max_um = 0.8745
+resolution_m = 20
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 8a | 864.7 | 20 | 864.0 | 21 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B8A (narrow NIR (vegetation red edge domain))"
+min_um = 0.8556
+max_um = 0.8756
+resolution_m = 20
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 8a | 865.6 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B09 (water vapour)"
+min_um = 0.9351
+max_um = 0.9551
+resolution_m = 60
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 9 | 945.1 | 20 | 943.2 | 19 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B09 (water vapour)"
+min_um = 0.9337
+max_um = 0.9527
+resolution_m = 60
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 9 | 945.1 | 20 | 943.2 | 19 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B09 (water vapour)"
+min_um = 0.9372
+max_um = 0.9572
+resolution_m = 60
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 9 | 947.2 | 20 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B10 (SWIR cirrus)"
+min_um = 1.359
+max_um = 1.388
+resolution_m = 60
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 10 | 1373.5 | 29 | 1376.9 | 29 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B10 (SWIR cirrus)"
+min_um = 1.3624
+max_um = 1.3914
+resolution_m = 60
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 10 | 1373.5 | 29 | 1376.9 | 29 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B10 (SWIR cirrus)"
+min_um = 1.3557
+max_um = 1.3887
+resolution_m = 60
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 10 | 1372.2 | 33 |" },
+  { source = "sentiwiki-s2-mission", quote = "3 x 60 metre Bands mainly focused on cloud screening and atmospheric correction (~443nm for aerosols and ~945nm for water vapour) and cirrus detection (~1374nm)." },
+]
+
+[[band]]
+name = "B11 (SWIR 1)"
+min_um = 1.5692
+max_um = 1.6582
+resolution_m = 20
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 11 | 1613.7 | 89 | 1610.4 | 93 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B11 (SWIR 1)"
+min_um = 1.5639
+max_um = 1.6569
+resolution_m = 20
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 11 | 1613.7 | 89 | 1610.4 | 93 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B11 (SWIR 1)"
+min_um = 1.567
+max_um = 1.657
+resolution_m = 20
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 11 | 1612.0 | 90 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B12 (SWIR 2)"
+min_um = 2.1124
+max_um = 2.2924
+resolution_m = 20
+collections = ["sentinel-2a-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 12 | 2202.4 | 180 | 2185.7 | 181 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B12 (SWIR 2)"
+min_um = 2.0952
+max_um = 2.2762
+resolution_m = 20
+collections = ["sentinel-2b-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 12 | 2202.4 | 180 | 2185.7 | 181 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[band]]
+name = "B12 (SWIR 2)"
+min_um = 2.1008
+max_um = 2.2818
+resolution_m = 20
+collections = ["sentinel-2c-msi"]
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "| 12 | 2191.3 | 181 |" },
+  { source = "sentiwiki-s2-mission", quote = "6 x 20 metre Bands: 4 narrow Bands in the VNIR vegetation red edge spectral domain (~704nm,~740nm, ~783nm and ~865nm) and 2 wider SWIR bands (~1610nm and ~2190nm) for applications such as snow/ice/cloud detection, or vegetation moisture stress assessment;" },
+]
+
+[[swath]]
+text = "Swath, MSI: 290 km."
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "The orbital swath width is 290 km." },
+  { source = "esa-sentinel-2-facts-and-figures", quote = "Instrument: Multispectral imager (MSI) covering 13 spectral bands (443 nm–2190 nm) with a swath width of 290 km and spatial resolutions of 10 m (4 visible and near-infrared bands), 20 m (6 red-edge/shortwave-infrared bands) and 60 m (3 atmospheric correction bands)" },
+]
+
+[revisit]
+text = "Repeat cycle: 10 days. Revisit: 5 days. 10 days for one satellite, 5 days at the equator for the two-satellite constellation (Sentinel-2B and -2C since January 2025); the Sentinel-2A extension campaign improves revisit over some areas."
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "The revisit frequency of each single Sentinel-2 satellite is 10 days and the nominal constellation operations configuration revisit is 5 days." },
+  { source = "esa-sentinel-2-facts-and-figures", quote = "Revisit time: Five days from two-satellite constellation (at equator)" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous, about 786 km up. Equator crossing, local time: 10:30 mean local solar time at the descending node."
+cite = [
+  { source = "sentiwiki-s2-mission", quote = "Sentinel-2 satellites occupy the same 10-days cycle, sun-synchronous orbit, having a 786 km mean altitude, a 98.62° inclination, and a 10:30 (am) Mean Local Solar Time (MLST) at the descending node (nominal constellation operations configuration)." },
+  { source = "sentiwiki-s2-mission", quote = "786 km 98.62 deg 100.6 min 10 days +- 2 km 10:30 hours" },
+]
+
+[[use]]
+text = "Monitoring agriculture, forests, land-use change and land-cover change"
+cite = [{ source = "esa-sentinel-2-facts-and-figures", quote = "Main applications: Monitoring agriculture, forests, land-use change, land-cover change; mapping biophysical variables such as leaf chlorophyll content, leaf water content, leaf area index; monitoring coastal and inland waters; risk mapping and disaster mapping" }]
+
+[[use]]
+text = "Mapping leaf chlorophyll content, leaf water content and leaf area index"
+cite = [{ source = "esa-sentinel-2-facts-and-figures", quote = "Main applications: Monitoring agriculture, forests, land-use change, land-cover change; mapping biophysical variables such as leaf chlorophyll content, leaf water content, leaf area index; monitoring coastal and inland waters; risk mapping and disaster mapping" }]
+
+[[use]]
+text = "Monitoring coastal and inland waters; risk and disaster mapping"
+cite = [{ source = "esa-sentinel-2-facts-and-figures", quote = "Main applications: Monitoring agriculture, forests, land-use change, land-cover change; mapping biophysical variables such as leaf chlorophyll content, leaf water content, leaf area index; monitoring coastal and inland waters; risk mapping and disaster mapping" }]
+
+[[use]]
+text = "Land management, agriculture, forestry, disaster control, humanitarian relief, risk mapping and security"
+cite = [{ source = "sentiwiki-s2-mission", quote = "These satellites are used to support a variety of services and applications offered by Copernicus, including land management, agriculture, forestry, disaster control, humanitarian relief operations, risk mapping, and security concerns." }]
+
+[[product]]
+product = "Level-1C"
+meaning = "Level-1C: top-of-atmosphere (TOA) reflectance, orthorectified with a DEM into 110 x 110 km UTM/WGS84 tiles, each band resampled to a fixed 10, 20 or 60 m grid; no atmospheric correction."
+cite = [
+  { source = "sentiwiki-s2-products", quote = "The Level-1C product provides Top Of Atmosphere (TOA) reflectance images, derived from associated Level-1B products." },
+  { source = "sentiwiki-s2-products", quote = "The Level-1C product results from using a Digital Elevation Model (DEM) to project the image in cartographic geometry." },
+  { source = "sentiwiki-s2-products", quote = "Level-1C products are resampled with a constant Ground Sampling Distance (GSD) of 10, 20 and 60 m depending on the native resolution of the different spectral bands." },
+]
+
+[[product]]
+product = "Level-2A"
+meaning = "Level-2A: atmospherically corrected surface reflectance made from Level-1C, in the same 110 x 110 km UTM/WGS84 tiles, with aerosol optical thickness, water vapour and scene classification maps; cirrus band B10 is left out."
+cite = [
+  { source = "sentiwiki-s2-products", quote = "The Level-2A product provides atmospherically corrected Surface Reflectance (SR) products from Level-1C products." },
+  { source = "sentiwiki-s2-products", quote = "Additional Level-2A output image products are an Aerosol Optical Thickness (AOT) map, a Water Vapour (WV) map and a Scene Classification (SCL) map." },
+  { source = "sentiwiki-s2-products", quote = "The cirrus band 10 is omitted, as it does not contain surface information." },
+  { source = "sentiwiki-s2-products", quote = "Each Level-2A product is composed of 110 km x 110 km tiles in cartographic geometry (UTM/WGS84 projection)." },
+]

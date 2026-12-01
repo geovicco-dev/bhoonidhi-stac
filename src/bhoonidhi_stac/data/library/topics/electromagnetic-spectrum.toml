@@ -1,0 +1,146 @@
+id = "electromagnetic-spectrum"
+kind = "concept"
+title = "The parts of the spectrum Earth observation uses"
+summary = "Visible, near infrared, shortwave infrared, thermal infrared and microwave: their wavelengths and what each shows."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Sensors record electromagnetic energy, which travels as waves; the shorter the wavelength, the higher the frequency."
+cite = [{ source = "nasa-earthdata-electromagnetic-spectrum", quote = "These waves have different wavelengths (the distance from wave crest to wave crest) and frequencies; a shorter wavelength means a higher frequency." }]
+
+[[section.sentence]]
+text = "Visible light, the only part our eyes can see, is a small slice of the spectrum; instruments are needed for the rest."
+cite = [
+  { source = "nasa-earthdata-electromagnetic-spectrum", quote = "This small portion of energy is all that the human eye is able to detect." },
+  { source = "nasa-earthdata-electromagnetic-spectrum", quote = "Instrumentation is needed to detect all other forms of electromagnetic energy." },
+]
+
+[[section.sentence]]
+text = "Gases in the air absorb some wavelengths; the ranges that pass through fairly freely are called atmospheric windows, and Earth observation sensors are built to look through them."
+cite = [
+  { source = "nrcan-interactions-atmosphere", quote = "Those areas of the spectrum which are not severely influenced by atmospheric absorption and thus, are useful to remote sensors, are called atmospheric windows." },
+  { source = "nasa-earth-observatory-remote-sensing", quote = "Most remote sensing instruments on aircraft or space-based platforms operate in one or more of these windows by making their measurements with detectors tuned to specific frequencies (wavelengths) that pass through the atmosphere." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Visible light runs from about 0.4 to 0.7 micrometres (400 to 700 nanometres); NASA's spectrum tour puts the lower limit of human sight at about 380 nanometres."
+cite = [
+  { source = "nrcan-electromagnetic-spectrum", quote = "The visible wavelengths cover a range from approximately 0.4 to 0.7 µm." },
+  { source = "nasa-earth-observatory-remote-sensing", quote = "The visible region occupies the range between 0.4 and 0.7 µm, or its equivalents of 400 to 700 nm." },
+  { source = "nasa-science-ems-visible-light", quote = "Typically, the human eye can detect wavelengths from 380 to 700 nanometers." },
+]
+
+[[section.sentence]]
+text = "Natural Resources Canada gives blue as about 0.446 to 0.500 micrometres, green as 0.500 to 0.578 and red as 0.620 to 0.7."
+cite = [
+  { source = "nrcan-electromagnetic-spectrum", quote = "Blue: 0.446 - 0.500 µm" },
+  { source = "nrcan-electromagnetic-spectrum", quote = "Green: 0.500 - 0.578 µm" },
+  { source = "nrcan-electromagnetic-spectrum", quote = "Red: 0.620 - 0.7 µm" },
+]
+
+[[section.sentence]]
+text = "Infrared covers roughly 0.7 to 100 micrometres."
+cite = [
+  { source = "nrcan-electromagnetic-spectrum", quote = "The next portion of the spectrum of interest is the infrared (IR) region which covers the wavelength range from approximately 0.7 µm to 100 µm - more than 100 times as wide as the visible portion!" },
+  { source = "nasa-earth-observatory-remote-sensing", quote = "The infrared (IR) region, spans between 0.7 and 100 µm." },
+]
+
+[[section.sentence]]
+text = "The reflected infrared, used much like visible light, runs from about 0.7 to 3.0 micrometres; it contains the near infrared and the shortwave infrared."
+cite = [{ source = "nrcan-electromagnetic-spectrum", quote = "The reflected IR covers wavelengths from approximately 0.7 µm to 3.0 µm." }]
+
+[[section.sentence]]
+text = "NASA Earth Observatory places near infrared, the part healthy leaves reflect strongly, at about 0.7 to 1.1 micrometres."
+cite = [{ source = "nasa-earth-observatory-measuring-vegetation", quote = "The cell structure of the leaves, on the other hand, strongly reflects near-infrared light (from 0.7 to 1.1 µm)." }]
+
+[[section.sentence]]
+text = "Shortwave infrared bands sit beyond the near infrared; on Landsat 4 and 5 TM, for example, they are 1.55 to 1.75 and 2.08 to 2.35 micrometres."
+cite = [
+  { source = "nasa-science-landsat-spectral-bands-and-applications", quote = "Band 5 - Shortwave Infrared (SWIR) 1.55-1.75 30" },
+  { source = "nasa-science-landsat-spectral-bands-and-applications", quote = "Band 7 - Shortwave Infrared (SWIR) 2 2.08-2.35 30" },
+]
+
+[[section.sentence]]
+text = "Thermal infrared is heat given off by the Earth's surface rather than reflected sunlight."
+cite = [{ source = "nrcan-electromagnetic-spectrum", quote = "The thermal IR region is quite different than the visible and reflected IR portions, as this energy is essentially the radiation that is emitted from the Earth's surface in the form of heat." }]
+
+[[section.sentence]]
+text = "Sources draw the thermal infrared boundaries differently: Natural Resources Canada gives 3 to 100 micrometres on one page and 3 to 15 on another, NASA's spectrum tour calls 8 to 15 micrometres thermal infrared, and a NASA technology page puts mid-wave infrared at 3 to 5 and long-wave infrared at 7 to 12; there is no single standard."
+cite = [
+  { source = "nrcan-electromagnetic-spectrum", quote = "The thermal IR covers wavelengths from approximately 3.0 µm to 100 µm." },
+  { source = "nrcan-thermal-imaging", quote = "However, remote sensing of energy emitted from the Earth's surface in the thermal infrared (3 μm to 15 μm) is different than the sensing of reflected energy." },
+  { source = "nasa-science-ems-infrared-waves", quote = "The region from 8 to 15 microns (µm) is referred to by Earth scientists as thermal infrared since these wavelengths are best for studying the longwave thermal energy radiating from our planet." },
+  { source = "nasa-science-bird-eagle-eye-for-infrared", quote = "The long-wave infrared (LWIR, 7-12 micron) and mid-wave infrared (MWIR, 3-5 micron) constitute the thermal region of the electromagnetic spectrum, and are used to measure Earth’s land and sea surface temperature, as well as detect forest fires or other features that are warmer than their surroundings." },
+]
+
+[[section.sentence]]
+text = "In practice thermal sensing from space uses two windows, about 3 to 5 and 8 to 14 micrometres, because gases absorb the wavelengths in between."
+cite = [{ source = "nrcan-thermal-imaging", quote = "However, absorption by atmospheric gases normally restricts thermal sensing to two specific regions - 3 to 5 μm and 8 to 14 μm." }]
+
+[[section.sentence]]
+text = "Microwaves, the longest wavelengths used in remote sensing, run from about 1 millimetre to 1 metre."
+cite = [
+  { source = "nrcan-electromagnetic-spectrum", quote = "The portion of the spectrum of more recent interest to remote sensing is the microwave region from about 1 mm to 1 m." },
+  { source = "nasa-earth-observatory-remote-sensing", quote = "The microwave region spreads across 1 mm to 1 m; this includes all of the intervals used by man-made radar systems, which generate their own active radiation directed towards (and reflected from) targets of interest." },
+]
+
+[[section.sentence]]
+text = "Ozone, carbon dioxide and water vapour are the main gases that absorb radiation and so shape the windows."
+cite = [{ source = "nrcan-interactions-atmosphere", quote = "Ozone, carbon dioxide, and water vapour are the three main atmospheric constituents which absorb radiation." }]
+
+[[section.sentence]]
+text = "The visible range is both an atmospheric window and the peak of the Sun's energy; the Earth's own heat passes through a window around 10 micrometres; and there is a large window beyond 1 millimetre in the microwave range."
+cite = [
+  { source = "nrcan-interactions-atmosphere", quote = "The visible portion of the spectrum, to which our eyes are most sensitive, corresponds to both an atmospheric window and the peak energy level of the sun." },
+  { source = "nrcan-interactions-atmosphere", quote = "Note also that heat energy emitted by the Earth corresponds to a window around 10 µm in the thermal IR portion of the spectrum, while the large window at wavelengths beyond 1 mm is associated with the microwave region." },
+]
+
+[[section.sentence]]
+text = "Short wavelengths such as blue and ultraviolet are scattered by the air much more than long ones, which is why few sensors use ultraviolet."
+cite = [{ source = "nrcan-interactions-atmosphere", quote = "Rayleigh scattering causes shorter wavelengths of energy to be scattered much more than longer wavelengths." }]
+
+[[section.sentence]]
+text = "Microwaves pass through clouds, which is why radar and microwave radiometers can observe in cloudy weather."
+cite = [{ source = "nasa-earthdata-electromagnetic-spectrum", quote = "Microwave energy has wavelengths that can pass through clouds, an attribute utilized by instruments aboard many weather and communication platforms." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Optical multispectral imagers work in the visible and reflected infrared windows, using sunlight reflected from the ground."
+cite = [{ source = "nrcan-electromagnetic-spectrum", quote = "Radiation in the reflected IR region is used for remote sensing purposes in ways very similar to radiation in the visible portion." }]
+
+[[section.sentence]]
+text = "Thermal imagers work in the 3 to 5 and 8 to 14 micrometre windows, measuring heat given off by the ground."
+cite = [{ source = "nrcan-thermal-imaging", quote = "However, absorption by atmospheric gases normally restricts thermal sensing to two specific regions - 3 to 5 μm and 8 to 14 μm." }]
+
+[[section.sentence]]
+text = "Radar works in the microwave range, where clouds, haze and most rain do not block the signal."
+cite = [{ source = "nrcan-microwave-remote-sensing", quote = "Longer wavelength microwave radiation can penetrate through cloud cover, haze, dust, and all but the heaviest rainfall as the longer wavelengths are not susceptible to atmospheric scattering which affects shorter optical wavelengths." }]
+
+[[read_more]]
+source = "nrcan-electromagnetic-spectrum"
+what = "Wavelength ranges for ultraviolet, visible (with each colour), reflected and thermal infrared, and microwave."
+
+[[read_more]]
+source = "nrcan-interactions-atmosphere"
+what = "How scattering and absorption by gases shape the atmospheric windows that sensors look through."
+
+[[read_more]]
+source = "nasa-earthdata-electromagnetic-spectrum"
+what = "NASA's short explanation of wavelength, frequency, albedo and spectral fingerprints."
+
+[[read_more]]
+source = "nasa-earth-observatory-remote-sensing"
+what = "NASA Earth Observatory's tour of the spectrum, with the regions in micrometres and the idea of atmospheric windows."
+
+[[read_more]]
+source = "nasa-science-ems-infrared-waves"
+what = "NASA's page on infrared waves, including what Earth scientists call thermal infrared."

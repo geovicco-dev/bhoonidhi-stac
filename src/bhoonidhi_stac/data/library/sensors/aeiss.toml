@@ -1,0 +1,169 @@
+id = "aeiss"
+title = "AEISS cameras on KOMPSAT-3 and KOMPSAT-3A"
+kind = "optical"
+collections = ["kompsat-3-ms", "kompsat-3a-ms"]
+not_found = ["No KARI or peer-reviewed source gives a revisit time with the cameras pointed sideways; only the 28-day repeat cycle is stated.", "No NRSC document says what level of processing the KOMPSAT scenes in Bhoonidhi have."]
+read_more = ["seo-2016-kompsat3a-geometric-calibration", "lee-2020-kompsat3-coregistration", "park-2022-kompsat-optical-data-provision"]
+
+[summary]
+text = "KOMPSAT-3 and KOMPSAT-3A are Korean satellites run by KARI; their AEISS and AEISS-A cameras are high resolution optical cameras that record visible and near infrared light."
+cite = [
+  { source = "kari-aeiss-payload", quote = "Arirang 3 and Arirang 3A were equipped with AEISS(Advanced Earth Imaging Sensor System) and AEISS-A(Advanced Earth Imaging Sensor System-A), respectively." },
+  { source = "kim-2015-issfd-kompsat-orbits", quote = "It is a part of the KOrean Multi- Purpose SATellite (KOMPSAT) Program developed and operated by Korea Aerospace Research Institutes (KARI)." },
+  { source = "kari-aeiss-payload", quote = "An electro-optical payload is a camera that records the visible light band that the human eyes can see." },
+  { source = "park-2022-kompsat-optical-data-provision", quote = "적외선 5.5m" },
+]
+
+[instrument]
+name = "Advanced Earth Imaging Sensor System (AEISS) on KOMPSAT-3; Advanced Earth Imaging Sensor System-A (AEISS-A) on KOMPSAT-3A"
+acronym = "AEISS / AEISS-A"
+operator = "Korea Aerospace Research Institute (KARI)"
+cite = [
+  { source = "kari-aeiss-payload", quote = "Arirang 3 and Arirang 3A were equipped with AEISS(Advanced Earth Imaging Sensor System) and AEISS-A(Advanced Earth Imaging Sensor System-A), respectively." },
+  { source = "kim-2015-issfd-kompsat-orbits", quote = "It is a part of the KOrean Multi- Purpose SATellite (KOMPSAT) Program developed and operated by Korea Aerospace Research Institutes (KARI)." },
+]
+
+[[band]]
+name = "Blue (MS1)"
+min_um = 0.45
+max_um = 0.52
+resolution_m = 2.8
+collections = ["kompsat-3-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "MS (Multispectral) Spectral Bands 450–900 µm Blue: 450–520 µm Green: 520–600 µm Red: 630–690 µm NIR (Near infra-red): 760–900 µm Ground Sample Distance (GSD) 0.7 m at nadir 2.8 m at nadir" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "Spectral Bands 450–900 µm Blue: 450–520 µm Green: 520–600 µm Red: 630–690 µm NIR (Near infra-red): 760–900 µm GSD (Ground Sample Distance) 0.55 m at nadir 2.2 m at nadir" },
+]
+
+[[band]]
+name = "Blue (MS1)"
+min_um = 0.45
+max_um = 0.52
+resolution_m = 2.2
+collections = ["kompsat-3a-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "MS (Multispectral) Spectral Bands 450–900 µm Blue: 450–520 µm Green: 520–600 µm Red: 630–690 µm NIR (Near infra-red): 760–900 µm Ground Sample Distance (GSD) 0.7 m at nadir 2.8 m at nadir" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "Spectral Bands 450–900 µm Blue: 450–520 µm Green: 520–600 µm Red: 630–690 µm NIR (Near infra-red): 760–900 µm GSD (Ground Sample Distance) 0.55 m at nadir 2.2 m at nadir" },
+]
+
+[[band]]
+name = "Green (MS2)"
+min_um = 0.52
+max_um = 0.6
+resolution_m = 2.8
+collections = ["kompsat-3-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "Green: 520–600 µm" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "Green: 520–600 µm" },
+]
+
+[[band]]
+name = "Green (MS2)"
+min_um = 0.52
+max_um = 0.6
+resolution_m = 2.2
+collections = ["kompsat-3a-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "Green: 520–600 µm" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "Green: 520–600 µm" },
+]
+
+[[band]]
+name = "Red (MS3)"
+min_um = 0.63
+max_um = 0.69
+resolution_m = 2.8
+collections = ["kompsat-3-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "Red: 630–690 µm" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "Red: 630–690 µm" },
+]
+
+[[band]]
+name = "Red (MS3)"
+min_um = 0.63
+max_um = 0.69
+resolution_m = 2.2
+collections = ["kompsat-3a-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "Red: 630–690 µm" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "Red: 630–690 µm" },
+]
+
+[[band]]
+name = "NIR (MS4)"
+min_um = 0.76
+max_um = 0.9
+resolution_m = 2.8
+collections = ["kompsat-3-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "NIR (Near infra-red): 760–900 µm" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "NIR (Near infra-red): 760–900 µm" },
+]
+
+[[band]]
+name = "NIR (MS4)"
+min_um = 0.76
+max_um = 0.9
+resolution_m = 2.2
+collections = ["kompsat-3a-ms"]
+cite = [
+  { source = "lee-2020-kompsat3-coregistration", quote = "NIR (Near infra-red): 760–900 µm" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "NIR (Near infra-red): 760–900 µm" },
+]
+
+[[swath]]
+text = "Swath, KOMPSAT-3 at nadir: 16.8 km."
+cite = [{ source = "park-2022-kompsat-optical-data-provision", quote = "관측폭 (직하기준) | 16.8km | 12km" }]
+
+[[swath]]
+text = "Swath, KOMPSAT-3 at nadir (value in a non-KARI peer-reviewed paper; disagrees with the KARI-authored 16.8 km): 15 km."
+cite = [{ source = "lee-2020-kompsat3-coregistration", quote = "Swath Width at Nadir 15 km 15 km" }]
+
+[[swath]]
+text = "Swath, KOMPSAT-3A at nadir: 12 km."
+cite = [
+  { source = "park-2022-kompsat-optical-data-provision", quote = "관측폭 (직하기준) | 16.8km | 12km" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "Swath Width at Nadir 12 km 12 km" },
+]
+
+[revisit]
+text = "Repeat cycle: 28 days. Repeat ground track of 28 days for both satellites (KARI authors). The table in the same paper gives 409 and 423 revolutions per 28 days but its text assigns 423 to KOMPSAT-3A, so the revolution counts per satellite are unclear; the 28-day cycle is consistent. No revisit time (with off-nadir pointing) was found in a primary source."
+cite = [
+  { source = "kim-2015-issfd-kompsat-orbits", quote = "Repeated Ground Track 28days/409revolutions 28days/423revolutions" },
+  { source = "kim-2015-issfd-kompsat-orbits", quote = "The mission orbit of KOMPSAT-3A is a sun-synchronous orbit which retraces its ground track after 423 revolutions during 28 days at 528 kilometers in altitude, inclined 98.513 degrees." },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous, altitude KOMPSAT-3 685 km; KOMPSAT-3A 528 km. Equator crossing, local time: 13:30 (mean local time of ascending node, both satellites)."
+cite = [
+  { source = "park-2022-kompsat-optical-data-provision", quote = "궤도 | 고도 685 km 태양동기궤도 | 고도 528 km 태양동기궤도" },
+  { source = "kari-kompsat3-arirang3", quote = "Arirang 3 has been orbiting Earth about 15 times a day at an altitude of 685 km" },
+  { source = "kim-2015-issfd-kompsat-orbits", quote = "Mean LTAN 13:30 13:30" },
+  { source = "seo-2016-kompsat3a-geometric-calibration", quote = "The altitude of Kompsat-3A is 528 km—which is lower than that of Kompsat-3 (685 km)—for better spatial resolution, sacrificing the swath width." },
+]
+
+[[use]]
+text = "public safety, land and resource management, and disaster monitoring"
+cite = [
+  { source = "kari-kompsat3-arirang3", quote = "It collects the images and provides commercialization service for satellite images." },
+  { source = "kari-kompsat3-arirang3", quote = "collecting high-resolution imaging data for public safety, land and resource management, and disaster monitoring through earth observation" },
+]
+
+[[use]]
+text = "public safety, disaster and environmental monitoring, and resource management"
+cite = [{ source = "kari-kompsat3a-arirang3a", quote = "it is used to secure public safety as well as for disaster and environmental monitoring and resource management through high-resolution precision optical observation" }]
+
+[[product]]
+collections = ["kompsat-3-ms"]
+meaning = "Not identified for the archive collection. KARI's own product levels are L1R (radiometric and sensor correction, MTF correction, Pan-MS registration, geo-information included) and L1G (L1R plus geometric correction with precise orbit and attitude); Bhoonidhi's price list offers KOMPSAT-3/3A PAN and MX as a 'Geo Orthokit, Bundled' product at 0.5 m and 2.2 m. No source says which of these the Bhoonidhi MS archive scenes are."
+cite = [
+  { source = "park-2022-kompsat-optical-data-provision", quote = "L1R | - Basic Imagery" },
+  { source = "park-2022-kompsat-optical-data-provision", quote = "- Radiometric correction, sensor correction, geo-information included, MTF correction, Pan-MS registration" },
+  { source = "park-2022-kompsat-optical-data-provision", quote = "- Radiometric correction, sensor correction, geometrical correction, MTF correction, Pan-MS registration" },
+  { source = "nrsc-bhoonidhi-commercial-products-faq", quote = "KOMPSAT-3/3A PAN & MX" },
+]
+
+[[product]]
+collections = ["kompsat-3a-ms"]
+meaning = "Not identified for the archive collection; same KARI product levels (L1R, L1G) and the same Bhoonidhi 'Geo Orthokit, Bundled' offer apply as for kompsat-3-ms."
+cite = [{ source = "park-2022-kompsat-optical-data-provision", quote = "KOMPSAT-3 and KOMPSAT-3A product level can be classified by L1R and L1G." }]

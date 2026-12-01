@@ -1,0 +1,95 @@
+id = "floods"
+kind = "use"
+title = "Mapping floods"
+summary = "How satellite data maps floods, and why radar is the usual choice under monsoon cloud."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Satellites map floods by showing where water lies on the ground during and after an event, so relief teams can see the flooded area quickly."
+cite = [
+  { source = "nrsc-disaster-management-support", quote = "Flood monitoring, mapping and dissemination to State and Central relief departments and to Ministry of Home Affairs (MHA), GOI is carried out during all major flood and cyclone events and support is provided to disaster management teams in near real time during flood relief and rehabilitations activities." },
+  { source = "copernicus-ems-rapid-mapping-portfolio", quote = "Rapid Mapping consists of the on-demand and fast provision (hours-days) of geospatial information in support of emergency management activities immediately following disaster." },
+]
+
+[[section.sentence]]
+text = "In India, NRSC maps major floods in near real time and hosts current and past flood maps on Bhuvan."
+cite = [{ source = "nrsc-disaster-management-support", quote = "Current and historic flood maps generated for major flood events in the states across country, Flood duration maps, Flood annual layers, Flood Hazard maps and related technical documents are hosted on as Disaster Services (NDEM Public): (Bhuvan-Flood)." }]
+
+[[section.sentence]]
+text = "Flood maps are often combined with land use, population and terrain data to estimate what was affected."
+cite = [
+  { source = "unspider-rp-gee-flood-mapping", quote = "The code will also produce information about cropland, urban areas and population density exposed." },
+  { source = "nasa-arset-flood-monitoring-management", quote = "In addition, participants learn to access digital elevation and terrain data, as well as socioeconomic data to facilitate flood risk assessment and post-flood relief planning using a geographic information system (GIS) framework." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Smooth open water reflects radar energy away from the satellite, so it looks dark in radar images."
+cite = [{ source = "nrsc-flood-affected-area-atlas", quote = "SAR images are also particularly good at identifying open water - which looks black in most images." }]
+
+[[section.sentence]]
+text = "A common radar method compares images from before and after the flood (change detection)."
+cite = [{ source = "unspider-rp-gee-flood-mapping", quote = "After the process has run, the code will create a delineation of flood extent using SAR data and change detection methodology." }]
+
+[[section.sentence]]
+text = "Radar has trouble seeing flood water under dense vegetation and in built-up areas."
+cite = [{ source = "unspider-rp-flood-mapping-s1-s2", quote = "These limitations include reduced sensitivity in vegetated or built-up areas and water-like backscatter effects on smooth, dry, or snow-covered surfaces." }]
+
+[[section.sentence]]
+text = "Satellite flood maps show extent, not depth; depth has to be estimated with terrain models."
+cite = [{ source = "unspider-rp-flood-mapping-s1-s2", quote = "Water depth cannot be estimated by satellite-based flood mapping (Betterle and Salamon 2024)." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Radar (SAR) is the main tool during floods because it sees through cloud and works day or night, which matters in the monsoon."
+cite = [
+  { source = "nrsc-disaster-management-support", quote = "Microwave satellite data is of highest use during flood occurrence and recession periods due to the limitations of cloud in optical data during cloudy conditions." },
+  { source = "unspider-rp-gee-flood-mapping", quote = "SAR can penetrate cloud-cover, operate in any weather conditions and provide timely and crucial information about one of the most frequent and devastating natural disasters: flooding." },
+]
+
+[[section.sentence]]
+text = "Optical images give sharper detail but are blocked by cloud, so they are used when skies clear and to fill gaps in radar maps."
+cite = [
+  { source = "nrsc-flood-affected-area-atlas", quote = "Optical data, for example, can provide high-resolution images, but it can be limited by cloud cover." },
+  { source = "nrsc-flood-affected-area-atlas", quote = "Presence of clouds can hamper satellite optical observations of floods during monsoon season." },
+]
+
+[[section.sentence]]
+text = "NRSC uses both Indian and foreign satellites, optical and radar, at many different resolutions."
+cite = [
+  { source = "nrsc-disaster-management-support", quote = "Satellite data from Indian Remote Sensing Satellites (IRS) and non IRS satellites (with the help of international charter requests) of all possible acquisitions from global satellites with varying spatial resolutions are utilized for flood mapping." },
+  { source = "nrsc-flood-affected-area-atlas", quote = "Indian Remote Sensing (IRS) satellite and foreign satellite datasets (optical and microwave)" },
+]
+
+[[read_more]]
+source = "unspider-rp-gee-flood-mapping"
+what = "A step-by-step UN method for mapping flood extent from Sentinel-1 radar in Google Earth Engine, with cropland and population exposed."
+
+[[read_more]]
+source = "unspider-rp-flood-mapping-s1-s2"
+what = "A UN method that improves radar flood maps with terrain models and Sentinel-2, and explains where radar misses flood water."
+
+[[read_more]]
+source = "nasa-arset-flood-monitoring-management"
+what = "A NASA training on rainfall, streamflow and inundation data and tools for flood management."
+
+[[read_more]]
+source = "nrsc-disaster-management-support"
+what = "NRSC's description of India's satellite flood mapping and the Bhuvan flood services."
+
+[[read_more]]
+source = "nrsc-flood-affected-area-atlas"
+what = "NRSC's national atlas of flood-affected areas from 1998 to 2022, with its methods for radar and optical flood mapping."
+
+[[read_more]]
+source = "copernicus-ems-rapid-mapping-portfolio"
+what = "What the Copernicus Emergency Management Service rapid mapping products are and how they are delivered."

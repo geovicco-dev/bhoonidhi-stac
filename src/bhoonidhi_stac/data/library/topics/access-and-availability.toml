@@ -1,0 +1,49 @@
+id = "access-and-availability"
+kind = "guide"
+title = "Free, on order or priced: how Bhoonidhi data is obtained"
+summary = "Which data is free and open, what Ready, Archived, On order and Priced mean, and the terms of use."
+
+[[section]]
+heading = "What is free"
+
+[[section.sentence]]
+text = "Under the Indian Space Policy 2023, ISRO's remote sensing data with a ground sampling distance of 5 m or more is free and open to all; finer data is free for government bodies and priced for others."
+cite = [{ source = "isro-space-policy-2023", quote = "remote sensing data of GSD of 5 meters and higher shall be made easily accessible in a timely manner on ‘free and open’ basis to all while remote sensing data of GSD of less than 5 meter, shall be made available free of any charges to Government entities but at fair and transparent pricing to NGEs." }]
+
+[[section.sentence]]
+text = "Ground sampling distance is the distance between the centres of two neighbouring pixels on the ground."
+cite = [{ source = "isro-space-policy-2023", quote = "“GSD” shall mean the distance between two consecutive pixel centres as measured on the" }]
+
+[[section]]
+heading = "Ready, Archived, On order, Priced"
+
+[[section.sentence]]
+text = "A Ready scene downloads now; an Archived scene is open data that may need a request on the portal before it downloads."
+cite = [{ source = "bhoonidhi-mcp-readme", quote = "distinguish **Ready** (fetch it now) from **Archived** (open data, but may need a request on the portal first)" }]
+
+[[section.sentence]]
+text = "On-order and priced scenes are added to the Bhoonidhi cart, and the order, with any payment, is finished on the portal."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "Placing the order — and any payment for priced data — is finished in the Browse &amp; Order portal; there's no order-placement step in the CLI." }]
+
+[[section.sentence]]
+text = "Availability in the explorer is as it was at the STAC API's last update, so a scene can have changed since."
+cite = [{ source = "bhoonidhi-explorer-readme", quote = "Availability is as of the last update of the STAC API's data." }]
+
+[[section]]
+heading = "Terms of use"
+
+[[section.sentence]]
+text = "Downloaded data comes under the Bhoonidhi licence agreement: a single-user licence for each registered user."
+cite = [{ source = "nrsc-bhoonidhi-eula", quote = "NRSC/ISRO grants only single user license for the use of Earth Observation data and products downloaded from this web application, after appropriate registration in the web application." }]
+
+[[section.sentence]]
+text = "Anything published from the data carries the caption ISRO-IRS."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "Anything you publish from this data must carry the caption **ISRO-IRS**." }]
+
+[[read_more]]
+source = "isro-space-policy-2023"
+what = "The policy that makes ISRO's data at 5 m and coarser free and open."
+
+[[read_more]]
+source = "nrsc-bhoonidhi-eula"
+what = "The licence terms every Bhoonidhi user agrees to."

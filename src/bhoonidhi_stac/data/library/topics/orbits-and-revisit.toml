@@ -1,0 +1,124 @@
+id = "orbits-and-revisit"
+kind = "concept"
+title = "Orbits, repeat cycles and revisits"
+summary = "Sun-synchronous orbits, equator crossing times, repeat cycle against revisit, and ascending and descending passes."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Most Earth observation satellites travel roughly north to south over the poles while the Earth turns beneath them, so over a number of days they pass over almost everywhere."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Many remote sensing platforms are designed to follow an orbit (basically north-south) which, in conjunction with the Earth's rotation (west-east), allows them to cover most of the Earth's surface over a certain period of time." }]
+
+[[section.sentence]]
+text = "Many of these orbits are sun-synchronous: the satellite crosses the equator at the same local solar time on every pass."
+cite = [
+  { source = "nasa-earth-observatory-catalog-of-orbits", quote = "This orbit is a Sun-synchronous orbit, which means that whenever and wherever the satellite crosses the equator, the local solar time on the ground is always the same." },
+  { source = "esa-types-of-orbits", quote = "Sun-synchronous orbit (SSO) is a particular kind of polar orbit in which satellites are in sync with the Sun." },
+]
+
+[[section.sentence]]
+text = "Crossing at the same local time keeps the sunlight similar from one image to the next, which makes comparing dates and joining scenes easier."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "This ensures consistent illumination conditions when acquiring images in a specific season over successive years, or over a particular area over a series of days." }]
+
+[[section.sentence]]
+text = "A geostationary satellite instead sits about 35,786 kilometres above the equator and turns with the Earth, so it watches the same area all the time."
+cite = [
+  { source = "nasa-earthdata-orbits", quote = "Platforms orbiting at 35,786 km are at an altitude at which their orbital speed matches the planet's rotation, and are in what is called geosynchronous orbit (GSO)." },
+  { source = "nasa-earthdata-orbits", quote = "A geostationary orbit enables a platform to maintain its position directly over the same place on Earth’s surface." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Low Earth orbit is roughly 160 to 2,000 kilometres up; polar orbits are a kind of low Earth orbit, typically 200 to 1,000 kilometres up."
+cite = [
+  { source = "nasa-earthdata-orbits", quote = "The three common classes of orbits are low-Earth orbit (approximately 160 to 2,000 km above Earth), medium-Earth orbit (approximately 2,000 to 35,500 km above Earth), and high-Earth orbit (above 35,500 km above Earth)." },
+  { source = "esa-types-of-orbits", quote = "Polar orbits are a type of low Earth orbit, typically between 200 to 1000 km in altitude." },
+]
+
+[[section.sentence]]
+text = "Polar orbits are tilted close to 90 degrees to the equator."
+cite = [{ source = "nasa-earthdata-orbits", quote = "Polar-orbiting platforms, for example, are inclined nearly 90 degrees to the equatorial plane and travel from pole to pole as Earth rotates." }]
+
+[[section.sentence]]
+text = "Equator crossing time is a fixed feature of each sun-synchronous satellite; NASA's Terra, for example, always crosses at about 10:30 in the morning local time."
+cite = [{ source = "nasa-earth-observatory-catalog-of-orbits", quote = "For the Terra satellite for example, it’s always about 10:30 in the morning when the satellite crosses the equator in Brazil." }]
+
+[[section.sentence]]
+text = "The northward half of each orbit is the ascending pass and the southward half the descending pass."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "These are called ascending and descending passes, respectively." }]
+
+[[section.sentence]]
+text = "For many sun-synchronous satellites the sunlit pass is the descending one, so optical sensors image on that pass; Natural Resources Canada calls this the most likely case, not a rule."
+cite = [
+  { source = "nrcan-satellite-characteristics-orbits-swaths", quote = "If the orbit is also sun-synchronous, the ascending pass is most likely on the shadowed side of the Earth while the descending pass is on the sunlit side." },
+  { source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Sensors recording reflected solar energy only image the surface on a descending pass, when solar illumination is available." },
+  { source = "usgs-landsat-collection-2-surface-temperature", quote = "Most Collection 2 Landsat 4-9 day-lit (descending acquisitions) surface reflectance scenes can be processed to a surface temperature product" },
+]
+
+[[section.sentence]]
+text = "Radar and thermal sensors can also image on the night-side pass."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Active sensors which provide their own illumination or passive sensors that record emitted (e.g. thermal) radiation can also image the surface on ascending passes." }]
+
+[[section.sentence]]
+text = "The strip of ground imaged on each pass is the swath, generally tens to hundreds of kilometres wide."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Imaging swaths for spaceborne sensors generally vary between tens and hundreds of kilometres wide." }]
+
+[[section.sentence]]
+text = "The repeat cycle (orbit cycle) is the time until the satellite passes directly over the same point again; revisit time is how often a place can be imaged, and the two are not the same."
+cite = [
+  { source = "nrcan-satellite-characteristics-orbits-swaths", quote = "If we start with any randomly selected pass in a satellite's orbit, an orbit cycle will be completed when the satellite retraces its path, passing over the same point on the Earth's surface directly below the satellite (called the nadir point) for a second time." },
+  { source = "nrcan-satellite-characteristics-orbits-swaths", quote = "The interval of time required for the satellite to complete its orbit cycle is not the same as the \"revisit period\"." },
+]
+
+[[section.sentence]]
+text = "A sensor that can be pointed sideways can image a place before and after the satellite passes directly over it, so its revisit can be shorter than its repeat cycle, sometimes 1 to 5 days."
+cite = [
+  { source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Using steerable sensors, an satellite-borne instrument can view an area (off-nadir) before and after the orbit passes over a target, thus making the 'revisit' time less than the orbit cycle time." },
+  { source = "nrcan-temporal-resolution", quote = "Also, some satellite systems are able to point their sensors to image the same area between different satellite passes separated by periods from one to five days." },
+]
+
+[[section.sentence]]
+text = "Places nearer the poles are imaged more often than the equator, because neighbouring swaths overlap more there."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "In near-polar orbits, areas at high latitudes will be imaged more frequently than the equatorial zone due to the increasing overlap in adjacent swaths as the orbit paths come closer together near the poles." }]
+
+[[section.sentence]]
+text = "Geostationary satellites are ideal for watching weather, but they see high latitudes only at a slant, near the edge of their view."
+cite = [
+  { source = "nasa-earth-observatory-catalog-of-orbits", quote = "A geostationary orbit is extremely valuable for weather monitoring because satellites in this orbit provide a constant view of the same surface area." },
+  { source = "nasa-earth-observatory-catalog-of-orbits", quote = "A geostationary orbit is valuable for the constant view it provides, but satellites in a geostationary orbit are parked over the equator, so they don’t work well for far northern or southern locations, which are always on the edge of view for a geostationary satellite." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Land imagers that need consistent lighting fly in sun-synchronous polar orbits; weather imagers that need constant watch over one region fly in geostationary orbit."
+cite = [
+  { source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Weather and communications satellites commonly have these types of orbits." },
+  { source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Most of the remote sensing satellite platforms today are in near-polar orbits, which means that the satellite travels northwards on one side of the Earth and then toward the southern pole on the second half of its orbit." },
+]
+
+[[read_more]]
+source = "nrcan-satellite-characteristics-orbits-swaths"
+what = "Near-polar and sun-synchronous orbits, ascending and descending passes, swaths, orbit cycle and revisit period."
+
+[[read_more]]
+source = "nasa-earth-observatory-catalog-of-orbits"
+what = "NASA Earth Observatory's catalogue of orbit types, with diagrams of geostationary and sun-synchronous orbits."
+
+[[read_more]]
+source = "nasa-earthdata-orbits"
+what = "Low, medium and high Earth orbits and geostationary orbit in a few paragraphs."
+
+[[read_more]]
+source = "esa-types-of-orbits"
+what = "ESA's overview of orbit types: geostationary, low Earth, polar and sun-synchronous."
+
+[[read_more]]
+source = "nrcan-temporal-resolution"
+what = "Why revisit matters and what makes the actual revisit of a sensor shorter or longer."

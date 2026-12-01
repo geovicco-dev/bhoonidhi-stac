@@ -1,0 +1,81 @@
+id = "wifs-irs1cd"
+title = "Wide Field Sensor (WiFS) on IRS-1C and IRS-1D"
+kind = "optical"
+collections = ["irs-1c-wifs", "irs-1d-wifs"]
+not_found = ["No NRSC document says what the single default product of these collections is."]
+read_more = ["nrsc-irs-1c-handbook", "nrsc-irs-1d-handbook", "nrsc-uim2024-ortho-products-legacy-missions"]
+
+[summary]
+text = "The Wide Field Sensor (WiFS) is one of the three cameras on IRS-1C and IRS-1D, alongside the panchromatic camera (PAN) and LISS-III."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The satellite payload consists of three sensors, namely Panchromatic camera (PAN), Linear Imaging and Self-Scanning Sensor (LISS - III) and Wide Field Sensor (WiFS)." },
+  { source = "isro-irs-1d", quote = "It has 3 payloads viz., PAN, LISS 3 & WiFS." },
+  { source = "isro-irs-1c", quote = "Owner: ISRO" },
+  { source = "nrsc-irs-1c-handbook", quote = "This sensor operates in two bands B3: 0.62 μm to 0.68 μm (Red) and B4: 0.77 μm to 0.86 μm (NIR)." },
+]
+
+[instrument]
+name = "Wide Field Sensor (WiFS)"
+acronym = "WiFS"
+operator = "ISRO"
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The satellite payload consists of three sensors, namely Panchromatic camera (PAN), Linear Imaging and Self-Scanning Sensor (LISS - III) and Wide Field Sensor (WiFS)." },
+  { source = "isro-irs-1d", quote = "It has 3 payloads viz., PAN, LISS 3 & WiFS." },
+  { source = "isro-irs-1c", quote = "Owner: ISRO" },
+]
+
+[[band]]
+name = "B3"
+min_um = 0.62
+max_um = 0.68
+resolution_m = 188
+cite = [{ source = "nrsc-irs-1c-handbook", quote = "Band 3 0.62-0.68 μm Band 4 0.77-0.86 μm Resolution 188.3 m Swath 810 km" }]
+
+[[band]]
+name = "B4"
+min_um = 0.77
+max_um = 0.86
+resolution_m = 188
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "Band 3 0.62-0.68 μm Band 4 0.77-0.86 μm Resolution 188.3 m Swath 810 km" },
+  { source = "nrsc-irs-1c-handbook", quote = "WiFS camera collects data in two spectral bands with a spatial resolution of 188m and a ground swath of 810 km." },
+]
+
+[[swath]]
+text = "Swath, WiFS: 810 km."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "WiFS camera collects data in two spectral bands with a spatial resolution of 188m and a ground swath of 810 km." },
+  { source = "nrsc-irs-1d-handbook", quote = "Swath 728 to 812 Km" },
+]
+
+[revisit]
+text = "Repeat cycle: 24 days. Revisit: 3 days. Wide swath gives large side lap, so combining paths gives about 3-day coverage."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "A repetivity of 3 days can be achieved by suitably combining paths." },
+  { source = "nrsc-irs-1d-handbook", quote = "Revisit 3 days (By combining Paths)" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous polar, about 817 km up. Equator crossing, local time: 10:30."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "Altitude 817 km Polar Sun-synchronous" },
+  { source = "nrsc-irs-1c-handbook", quote = "Local Time 10.30 a.m." },
+  { source = "isro-irs-1c", quote = "817 km Polar Sun-synchronous" },
+  { source = "nrsc-irs-1d-handbook", quote = "Altitude 740 x 817 km" },
+  { source = "nrsc-irs-1d-handbook", quote = "Local Time 10.30 a.m." },
+]
+
+[[use]]
+text = "forestry, drought, urban, agriculture and land resources applications"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "This data has been extensively used by the remote sensing user community for forestry, drought, urban, agriculture and land resources applications." }]
+
+[[use]]
+text = "time series analysis such as change detection and land and water resource monitoring, alongside newer satellite data"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "With the advent of many contemporary global satellites today, legacy data can be used along with these latest satellite data sets for various operational time series analysis and projects like change detection, land and water resource monitoring etc." }]
+
+[[product]]
+meaning = "NRSC now offers legacy WiFS (2 bands, LCC projection) data as ortho-corrected GeoTIFF products in top-of-atmosphere radiance; no source says which product the Bhoonidhi default for this collection is."
+cite = [
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Ortho rectified products from legacy missions with enhanced radiometry in Geotiff format are now available from NRSC in an operational manner for L1/L2/L3/WIF sensors." },
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Radiometric Correction : Top of Atmosphere (TOA) Radiance" },
+]

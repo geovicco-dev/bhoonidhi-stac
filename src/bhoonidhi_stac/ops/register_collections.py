@@ -15,6 +15,8 @@ import re
 from datetime import date
 from typing import Any
 
+from bhoonidhi_stac import library
+
 # ---------------------------------------------------------------------------
 # 0. STAC licensing + attribution
 # ---------------------------------------------------------------------------
@@ -142,23 +144,6 @@ _ACCESS_SENTENCE = {
 }
 
 
-def _span(product_windows: list[dict[str, Any]]) -> tuple[str | None, str | None]:
-    """First and last acquisition dates across a collection's products.
-
-    The end is ``None`` while any product is still being acquired, and both
-    are ``None`` when the portal gives no start date at all.
-    """
-    starts = [
-        w["operational_start"] for w in product_windows if w.get("operational_start")
-    ]
-    if not starts:
-        return None, None
-    ends = [w.get("operational_end") for w in product_windows]
-    if any(end is None for end in ends):
-        return min(starts), None
-    return min(starts), max(end for end in ends if end)
-
-
 def _describe(
     satellite: str,
     sensor: str,
@@ -173,7 +158,7 @@ def _describe(
     so the text follows the manifest whenever the collections are registered
     again.
     """
-    start, end = _span(product_windows)
+    start, end = library.span(product_windows)
     first = f"{sensor} scenes from {satellite} in the Bhoonidhi archive of NRSC/ISRO"
     if start and end is None:
         first += f", acquired since {start}"
@@ -214,7 +199,10 @@ def build_stac_collection(
         AOI; registering replaces both with the scenes' extent once the
         collection holds scenes. ``summaries`` lists each value
         the portal gives; a summary with no value is left out, since STAC
-        does not allow an empty one.
+        does not allow an empty one. When the library has a fact sheet for
+        the collection, the record also carries the sensor's keywords, its
+        bands or radar fields, what each product means, its uses, and links
+        to the fact sheet and its sources (``library.collection_fields``).
     """
     collection_id = collection_config["collection_id"]
     sensor = collection_config.get("sensor", "")
@@ -222,7 +210,7 @@ def build_stac_collection(
     access_level = collection_config.get("access_level", "")
     product_windows = collection_config.get("product_windows") or []
     canonical_access = _ACCESS_MAP.get(access_level, access_level)
-    op_start, op_end = _span(product_windows)
+    op_start, op_end = library.span(product_windows)
 
     licensing = stac_licensing(satellite, canonical_access)
 
@@ -236,17 +224,23 @@ def build_stac_collection(
         "bhoonidhi:products": [w["token"] for w in product_windows if w.get("token")],
     }
 
-    return {
+    description = _describe(
+        satellite,
+        sensor,
+        product_windows,
+        next(p["name"] for p in licensing["providers"] if "producer" in p["roles"]),
+        canonical_access,
+    )
+    facts = library.collection_fields(collection_id)
+    if facts:
+        description = f"{description} {facts['sentence']}"
+        summaries.update(facts["summaries"])
+
+    collection: dict[str, Any] = {
         "type": "Collection",
         "id": collection_id,
         "stac_version": "1.0.0",
-        "description": _describe(
-            satellite,
-            sensor,
-            product_windows,
-            next(p["name"] for p in licensing["providers"] if "producer" in p["roles"]),
-            canonical_access,
-        ),
+        "description": description,
         "license": licensing["license"],
         "providers": licensing["providers"],
         "extent": {
@@ -272,6 +266,13 @@ def build_stac_collection(
         "links": [licensing["license_link"]],
         "summaries": {key: values for key, values in summaries.items() if values},
     }
+    if facts:
+        if facts["stac_extensions"]:
+            collection["stac_extensions"] = facts["stac_extensions"]
+        collection["keywords"] = facts["keywords"]
+        collection.update(facts["fields"])
+        collection["links"] += facts["links"]
+    return collection
 
 
 # ---------------------------------------------------------------------------

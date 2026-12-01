@@ -1,0 +1,143 @@
+id = "sar-imaging-modes"
+kind = "concept"
+title = "Radar imaging modes: stripmap, ScanSAR and TOPS"
+summary = "How a radar trades swath width against resolution, and what each mode is for."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "A SAR imaging mode is the way the radar steers its beam during a pass. The basic choice is between seeing a narrow strip in fine detail or a wide area in coarser detail."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "In other words, the range swath dimension increases at the expense of azimuth resolution." },
+  { source = "esa-earthonline-radarsat-1-archive", quote = "The beam multiplexing inherent to ScanSAR operation reduces the effective sampling rate within each of the component beams; hence the increased swath coverage is obtained at the expense of spatial resolution." },
+]
+
+[[section.sentence]]
+text = "Stripmap keeps the beam fixed and images one continuous strip; ScanSAR steps the beam across several neighbouring strips to cover a much wider swath; spotlight keeps the beam on one spot for finer detail over a small area."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "In this, the orientation of the antenna beam is fixed with respect to flight path so that a strip of constant swath (here, 25 km) is illuminated along the flight direction." },
+  { source = "nrsc-eos-04-handbook", quote = "This is achieved by periodically stepping the antenna beam to the neighboring sub-swaths (in the range direction)." },
+  { source = "nrsc-eos-04-handbook", quote = "In the spotlight mode (Figure-3) the antenna beam is oriented continuously to illuminate a particular spot on the ground." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Stripmap: the antenna points in one fixed direction and a continuous sequence of pulses lights up the strip below."
+cite = [{ source = "sentiwiki-s1-products", quote = "This is a standard SAR stripmap imaging mode where the ground swath is illuminated with a continuous sequence of pulses and with the antenna beam pointing to a fixed azimuth and elevation angle." }]
+
+[[section.sentence]]
+text = "ScanSAR: the beam is shared between several sub-swaths, so each point on the ground is seen for a shorter time and the along-track (azimuth) resolution gets coarser."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "In this case, the radar is continuously ON, but only a portion of the full synthetic antenna length is available for each target in a sub-swath." },
+  { source = "nrsc-eos-04-handbook", quote = "This causes a degradation of the achievable azimuth resolution with respect to the strip map case." },
+  { source = "esa-introduction-to-a-sar-system", quote = "This sort of scanning is called ScanSAR, and has the advantage of providing a much larger coverage at the expense of degrading the spatial and radiometric resolution of the final image (See images)." },
+]
+
+[[section.sentence]]
+text = "Spotlight: steering the beam to stay on one spot gives finer azimuth resolution, but covers less ground along track."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "The improved resolution is obtained at the cost of azimuth coverage." }]
+
+[[section.sentence]]
+text = "TOPS (TOPSAR) is Sentinel-1's version of ScanSAR: as well as switching between sub-swaths, the beam sweeps from back to front along the track in each burst, which gives more even image quality across the swath."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "With the TOPSAR technique, in addition to steering the beam in range as in ScanSAR, the beam is also electronically steered from backward to forward in the azimuth direction for each burst, avoiding scalloping and resulting in homogeneous image quality throughout the swath" },
+  { source = "sentiwiki-s1-mission", quote = "TOPSAR mode replaces the conventional ScanSAR mode, achieving the same coverage and resolution as ScanSAR, but with a nearly uniform Signal-to-Noise Ratio and Distributed Target Ambiguity Ratio." },
+]
+
+[[section.sentence]]
+text = "Sentinel-1 Interferometric Wide swath (IW) is the main mode over land: a 250 km swath at 5 m by 20 m single-look resolution, made of three sub-swaths."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "The Interferometric Wide (IW) swath mode is the main acquisition mode over land and satisfies the majority of service requirements." },
+  { source = "sentiwiki-s1-mission", quote = "It acquires data with a 250 km swath at 5 m by 20 m spatial resolution (single look)." },
+  { source = "sentiwiki-s1-mission", quote = "IW mode captures three sub-swaths using Terrain Observation with Progressive Scans SAR (TOPSAR)." },
+]
+
+[[section.sentence]]
+text = "Sentinel-1 Extra Wide swath (EW) uses five sub-swaths for a 400 km swath at a coarser 20 m by 40 m."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "EW mode acquires data over a 400 km swath at 20 m by 40 m spatial resolution." },
+  { source = "sentiwiki-s1-products", quote = "EW mode provides very large swath coverage at the expense of spatial resolution." },
+]
+
+[[section.sentence]]
+text = "Sentinel-1 Stripmap (SM) images an 80 km swath at slightly better than 5 m by 5 m; six possible stripmap swaths together span 375 km."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "Stripmap (SM) mode acquires data with an 80 km swath at slightly better than 5 m by 5 m spatial resolution (single look)." },
+  { source = "sentiwiki-s1-mission", quote = "Six overlapping swaths cover a range of 375 km." },
+]
+
+[[section.sentence]]
+text = "Sentinel-1 IW bursts are kept in step from pass to pass so that images from different dates line up for interferometry."
+cite = [{ source = "sentiwiki-s1-products", quote = "In IW mode, bursts are synchronised from pass to pass to ensure alignment of interferometric pairs." }]
+
+[[section.sentence]]
+text = "EOS-04 shows the same trade-off in ISRO's modes: Fine Resolution Stripmap FRS-1 gives 3 m over 25 km, Medium Resolution ScanSAR (MRS) 33 m over 160 km, and Coarse Resolution ScanSAR (CRS) 50 m over 223 km."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Fine Resolution Stripmap Mode-1 (FRS-1): 3 m resolution, 25 km swath," },
+  { source = "nrsc-eos-04-handbook", quote = "Medium Resolution scanSAR Mode (MRS): 33 m resolution, 160 km swath," },
+  { source = "nrsc-eos-04-handbook", quote = "Coarse Resolution scanSAR Mode (CRS): 50 m resolution, 223 km swath," },
+  { source = "nrsc-eos-04-handbook", quote = "FRS-1 is a conventional stripmap mode of SAR operation." },
+]
+
+[[section.sentence]]
+text = "EOS-04 also has a High Resolution Spotlight mode (HRS) with 1 m resolution over a 10 km by 15 km spot."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "High Resolution Spotlight Mode (HRS): 1 m resolution and 15 km swath," },
+  { source = "nrsc-eos-04-handbook", quote = "This way, the target aperture time is increased which results in improved azimuth resolution (compared to that in the stripmap case)." },
+]
+
+[[section.sentence]]
+text = "NISAR avoids the usual trade-off with SweepSAR: it images its whole swath of more than 240 km at once as a single stripmap swath at full resolution."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "It is capable of acquiring wide swath high-resolution SAR images in Stripmap mode with the help of a novel concept called as SweepSAR imaging." },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "With SweepSAR, the entire incidence angle range is imaged at once as a single strip-map swath, at full resolution depending on the mode, and with full polarization capability if required for a given area of the interest." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Swath Width > 240 Km" },
+]
+
+[[section.sentence]]
+text = "Sources differ slightly on NISAR's swath: ISRO's product format document gives more than 240 km, while the Bhoonidhi NISAR page mentions both about 244 km and 242 km. Both are ISRO (operator) documents."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Swath Width > 240 Km" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "On transmit, the entire radar feed aperture is illuminated, which creates a narrow strip of radiated energy on the 12-m reflector that illuminates the full 242 km swath on the ground." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Wide modes (ScanSAR, TOPS IW and EW, EOS-04 MRS and CRS) suit regular large-area monitoring such as agriculture, forestry and flood mapping; fine stripmap and spotlight modes suit detailed local work such as infrastructure and disaster management."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Wide swath ScanSAR mode for agriculture, forestry, flood mapping, geological applications etc." },
+  { source = "nrsc-eos-04-handbook", quote = "Continuous fine resolution strip mode for initial reconnaissance, infrastructure development applications, disaster management etc." },
+  { source = "sentiwiki-s1-applications", quote = "The Interferometric Wide swath mode is the primary operation mode for most applications over land." },
+]
+
+[[read_more]]
+source = "sentiwiki-s1-mission"
+what = "ESA's description of Sentinel-1's four modes (SM, IW, EW, WV) with swath, resolution and the TOPSAR technique."
+
+[[read_more]]
+source = "sentiwiki-s1-products"
+what = "Sentinel-1 product types per mode with a resolution and pixel spacing table."
+
+[[read_more]]
+source = "nrsc-eos-04-handbook"
+what = "ISRO's EOS-04 handbook: stripmap, ScanSAR and spotlight modes explained, with swaths and resolutions."
+
+[[read_more]]
+source = "esa-earthonline-radarsat-1-archive"
+what = "ESA's RADARSAT-1 archive page: a short explanation of ScanSAR and a mode table showing swath against resolution."
+
+[[read_more]]
+source = "esa-introduction-to-a-sar-system"
+what = "ESA's introduction to how a SAR system images, including the ScanSAR principle."
+
+[[read_more]]
+source = "nrsc-bhoonidhi-nisar-portal"
+what = "How NISAR's SweepSAR images a wide swath at full resolution."

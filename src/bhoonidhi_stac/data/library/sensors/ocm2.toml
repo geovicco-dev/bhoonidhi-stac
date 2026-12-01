@@ -1,0 +1,158 @@
+id = "ocm2"
+title = "Ocean Colour Monitor-2 on OceanSat-2"
+kind = "optical"
+collections = ["oceansat-2-ocm-gac", "oceansat-2-ocm-lac"]
+not_found = ["The SAC Level-2 format document gives no units for chlorophyll, aerosol optical depth, diffuse attenuation or sediments."]
+read_more = ["ursc-irs-payload-at-glance", "sac-ocm2-level2-product-format", "isro-oceansat-2"]
+
+[summary]
+text = "OCM-2 on OceanSat-2 is a solid state optical camera with eight narrow bands, made for watching the colour of the ocean."
+cite = [
+  { source = "isro-oceansat-2", quote = "Ocean Colour Monitor (OCM)" },
+  { source = "ursc-irs-payload-at-glance", quote = "Oceansat-2 carries three payloads - Ocean Colour Monitor (OCM-2), Ku-band" },
+  { source = "ursc-irs-payload-at-glance", quote = "The Ocean Color Monitor (OCM) is a solid state CCD camera and operates in eight narrow spectral bands" },
+]
+
+[instrument]
+name = "Ocean Colour Monitor-2 (OCM-2) on Oceansat-2"
+acronym = "OCM-2 (OCM)"
+operator = "ISRO"
+cite = [
+  { source = "isro-oceansat-2", quote = "Ocean Colour Monitor (OCM)" },
+  { source = "ursc-irs-payload-at-glance", quote = "Oceansat-2 carries three payloads - Ocean Colour Monitor (OCM-2), Ku-band" },
+]
+
+[[band]]
+name = "B1"
+min_um = 0.402
+max_um = 0.422
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B1: 402-422" }]
+
+[[band]]
+name = "B2"
+min_um = 0.433
+max_um = 0.453
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B2: 433-453" }]
+
+[[band]]
+name = "B3"
+min_um = 0.48
+max_um = 0.5
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B3: 480-500" }]
+
+[[band]]
+name = "B4"
+min_um = 0.5
+max_um = 0.52
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B4: 500-520" }]
+
+[[band]]
+name = "B5"
+min_um = 0.545
+max_um = 0.565
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B5: 545-565" }]
+
+[[band]]
+name = "B6"
+min_um = 0.61
+max_um = 0.63
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B6: 610-630" }]
+
+[[band]]
+name = "B7"
+min_um = 0.725
+max_um = 0.755
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B7: 725-755" }]
+
+[[band]]
+name = "B8"
+min_um = 0.845
+max_um = 0.885
+resolution = "360 (LAC); GAC is 1 km or 4 km"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "B8: 845-885" }]
+
+[[swath]]
+text = "Swath, OCM-2: 1420 km."
+cite = [
+  { source = "unoosa-oceansat-2-mission", quote = "Swath : 1420 km" },
+  { source = "ursc-irs-payload-at-glance", quote = "IFOV of 360 m in across track and 246 m in along track directions covering a swath of 1420 km." },
+]
+
+[revisit]
+text = "Repeat cycle: 2 days. Revisit: 2 days. LAC is transmitted in real time; GAC is recorded on board and played back."
+cite = [
+  { source = "isro-oceansat-2", quote = "Repetitivity cycle 2 days" },
+  { source = "unoosa-oceansat-2-mission", quote = "Real time transmission Onboard recording and Playback" },
+]
+
+[orbit]
+text = "Orbit: Polar Sun-synchronous, inclination 98.28 degrees, about 720 km up. Equator crossing, local time: 12 noon plus or minus 10 minutes."
+cite = [
+  { source = "isro-oceansat-2", quote = "Altitude 720 km" },
+  { source = "isro-oceansat-2", quote = "Local time of Eq. crossing 12 noon ± 10 minutes" },
+]
+
+[[use]]
+text = "chlorophyll, aerosol optical depth, diffuse attenuation, total suspended sediments (standard geophysical products)"
+cite = [{ source = "sac-ocm2-level2-product-format", quote = "CHLOROPHYLL PRODUCT," }]
+
+[[product]]
+product = "L1B"
+collections = ["oceansat-2-ocm-gac"]
+meaning = "Level-1B radiance product: radiometrically corrected top-of-atmosphere radiance for all 8 bands, not map projected."
+cite = [
+  { source = "sac-ocm2-level2-product-format", quote = "L1B : Radiometrically Corrected" },
+  { source = "sac-ocm2-level2-product-format", quote = "=RADIANCE (for L1B)" },
+  { source = "sac-ocm2-level1-product-format", quote = "Geophysical Data containing Radiance Data for all 8 Bands of OCM-2" },
+]
+
+[[product]]
+product = "L1C"
+collections = ["oceansat-2-ocm-gac"]
+meaning = "Level-1C geo-referenced product: geometrically corrected radiance per band in a map projection, aligned to true north."
+cite = [
+  { source = "sac-ocm2-level2-product-format", quote = "L1C : Geometrically Corrected Georeferenced (GR) Product" },
+  { source = "sac-ocm2-level1-product-format", quote = "All Level-1C products are Geo-referenced, aligned to true north." },
+]
+
+[[product]]
+product = "L2B-Chlorophyll"
+collections = ["oceansat-2-ocm-gac"]
+meaning = "Level-2B geophysical parameter product (no geometric correction): chlorophyll concentration."
+cite = [
+  { source = "sac-ocm2-level2-product-format", quote = "L2B : Geophysical Parameter Product (GP) (No Geometric Correction)" },
+  { source = "sac-ocm2-level2-product-format", quote = "= CL for Chlorophyll Product" },
+]
+
+[[product]]
+product = "L2B-AerosolDepth"
+collections = ["oceansat-2-ocm-gac"]
+meaning = "Level-2B geophysical parameter product (no geometric correction): aerosol optical depth."
+cite = [{ source = "sac-ocm2-level2-product-format", quote = "= AO for Aerosol Depth Product" }]
+
+[[product]]
+product = "L2B-DiffusedAttenuation"
+collections = ["oceansat-2-ocm-gac"]
+meaning = "Level-2B geophysical parameter product (no geometric correction): diffuse attenuation coefficient of light in water (the SAC format document spells it 'Different', 'Diffused' and 'Defused' Attenuation)."
+cite = [
+  { source = "sac-ocm2-level2-product-format", quote = "= DA for Different Attenuation Product" },
+  { source = "sac-ocm2-level2-product-format", quote = "DIFFUSED ATTENUATION" },
+]
+
+[[product]]
+product = "L2B-SuspendedSediments"
+collections = ["oceansat-2-ocm-gac"]
+meaning = "Level-2B geophysical parameter product (no geometric correction): total suspended sediments."
+cite = [{ source = "sac-ocm2-level2-product-format", quote = "= SE for Total Suspended Sediments Product" }]
+
+[[product]]
+collections = ["oceansat-2-ocm-lac"]
+meaning = "No source names the single default LAC product. SAC's formats define LAC products at Level-1B (radiance), Level-1C (geo-referenced), Level-2B and Level-2C (geo-referenced geophysical parameters)."
+cite = [{ source = "sac-ocm2-level1-product-format", quote = "Both LAC (Local Area Coverage) Products (Radiance, Geo-referenced and Geo-physical parameters) and GAC (Global Area Coverage) Products (Radiance and Geo-physical parameters) are generated in HDF format." }]

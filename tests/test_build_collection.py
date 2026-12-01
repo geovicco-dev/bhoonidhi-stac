@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import pytest
 
+from bhoonidhi_stac import library
 from bhoonidhi_stac.collections import load_manifest, stac_collections
 from bhoonidhi_stac.ops.register_collections import build_stac_collection
 
@@ -56,7 +57,8 @@ def test_description_wording_for_an_open_acquiring_collection():
     assert c["description"] == (
         "LISS3 scenes from ResourceSat-2A in the Bhoonidhi archive of NRSC/ISRO, "
         "acquired since 2016-12-18. ResourceSat-2A is operated by ISRO. "
-        "Open data, downloaded directly from Bhoonidhi with a free account."
+        "Open data, downloaded directly from Bhoonidhi with a free account. "
+        + library.collection_fields("resourcesat-2a-liss3")["sentence"]
     )
 
 
@@ -82,7 +84,8 @@ def test_description_wording_for_a_retired_collection():
     assert c["description"] == (
         "PAN scenes from IRS-1C in the Bhoonidhi archive of NRSC/ISRO, "
         "acquired from 1996-11-14 to 2007-09-20. IRS-1C is operated by ISRO. "
-        "Open data, ordered free of charge on Bhoonidhi before download."
+        "Open data, ordered free of charge on Bhoonidhi before download. "
+        + library.collection_fields("irs-1c-pan")["sentence"]
     )
 
 
@@ -173,7 +176,15 @@ def test_no_collection_has_an_empty_summary_or_an_open_start(collections):
         assert start, c["id"]
 
 
-def test_collections_declare_no_extension(collections):
-    # Collections carry no sat, view or eo fields of their own, so they
-    # declare no extension.
-    assert all(not c.get("stac_extensions") for c in collections)
+def test_collections_declare_only_the_extensions_whose_fields_they_carry(collections):
+    # The eo extension when the record lists bands, the sar extension when it
+    # carries radar fields, and nothing else: no sat or view fields of their own.
+    for c in collections:
+        declared = set(c.get("stac_extensions") or [])
+        summaries = c["summaries"]
+        expected = set()
+        if "eo:bands" in summaries:
+            expected.add(library.EO_SCHEMA)
+        if any(k.startswith("sar:") for k in summaries):
+            expected.add(library.SAR_SCHEMA)
+        assert declared == expected, c["id"]

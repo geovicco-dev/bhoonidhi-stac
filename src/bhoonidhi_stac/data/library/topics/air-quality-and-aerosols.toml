@@ -1,0 +1,88 @@
+id = "air-quality-and-aerosols"
+kind = "use"
+title = "Aerosols and air quality"
+summary = "What aerosol optical depth from satellites says about the air, and what it does not."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Aerosols are tiny solid or liquid particles in the air, from natural sources such as dust, sea spray and volcanic ash and from human sources such as smoke and soot."
+cite = [{ source = "nasa-earthdata-aerosol-optical-depth", quote = "Aerosols come from naturally occurring sources — like volcanic ash, sea spray, and desert dust — and from human activities and industry — such as soot and smoke from the burning of fossil fuels or vegetation." }]
+
+[[section.sentence]]
+text = "Aerosol optical depth (AOD) measures how much these particles scatter and redirect sunlight, and tracking it helps monitor pollution and air quality."
+cite = [
+  { source = "nasa-earthdata-aerosol-optical-depth", quote = "These particles scatter and redirect sunlight in the atmosphere, and the extent of this effect is measured by aerosol optical depth, or AOD." },
+  { source = "nasa-earthdata-aerosol-optical-depth", quote = "Tracking AOD helps scientists monitor pollution and air quality changes" },
+]
+
+[[section.sentence]]
+text = "AOD describes the whole column of air, not what people breathe at ground level, so estimating surface fine particles (PM2.5) needs extra methods that combine AOD with ground monitors and models."
+cite = [{ source = "nasa-arset-surface-pm25-training", quote = "This training covers the theoretical approaches and key datasets for estimating the near-surface concentration of particulate matter smaller than 2.5 micrometers in diameter (PM2.5) by using satellite aerosol optical depth (AOD) and other data sources (including ground-based monitors and model estimates)." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "An AOD below about 0.1 means a clear sky, while a value of 1 means very hazy conditions."
+cite = [{ source = "nasa-earth-observatory-aerosol-optical-depth", quote = "An optical thickness of less than 0.1 (palest yellow) indicates a crystal clear sky with maximum visibility, whereas a value of 1 (reddish brown) indicates very hazy conditions." }]
+
+[[section.sentence]]
+text = "NASA's maps show high aerosol amounts at the foothills of the Himalaya in northern India in some months, caused by human-produced air pollution."
+cite = [{ source = "nasa-earth-observatory-aerosol-optical-depth", quote = "Elevated aerosol amounts nestle at the foothills of the Himalaya Mountains in northern India in some months, and linger over eastern China for much of the year. These elevated aerosol amounts are due to human-produced air pollution." }]
+
+[[section.sentence]]
+text = "AOD can show changes in air quality from human emissions and from dust storms and wildfires."
+cite = [{ source = "nasa-earthdata-aerosol-optical-depth", quote = "AOD measurements can help researchers detect changes in air quality due to emissions from human activity or from natural events like dust storms or wildland fires." }]
+
+[[section.sentence]]
+text = "Satellite AOD is checked and combined with ground stations such as NASA's AERONET network."
+cite = [{ source = "nasa-earthdata-aerosol-optical-depth", quote = "Combining these satellite observations with ground-based stations such as NASA's Aerosol Robotic Network (AERONET) allows researchers to estimate the concentration, extent, and size of airborne particles." }]
+
+[[section.sentence]]
+text = "The MODIS aerosol products (MOD04_L2 from Terra, MYD04_L2 from Aqua) are produced at 10 km, with Dark Target products also at 3 km."
+cite = [{ source = "nasa-gsfc-modis-atmosphere-aerosol-product", quote = "Granule-level (Level 2) data are produced at a horizontal pixel size (at nadir) of 10 km x 10 km. The Dark Target Land and Ocean products are additionally provided at a horizontal pixel size (at nadir) of 3 km x 3 km" }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "AOD is retrieved from passive optical sensors, because particles change how the atmosphere reflects and absorbs visible and infrared light."
+cite = [{ source = "nasa-earth-observatory-aerosol-optical-depth", quote = "Satellite measurements of aerosols, called aerosol optical thickness, are based on the fact that the particles change the way the atmosphere reflects and absorbs visible and infrared light." }]
+
+[[section.sentence]]
+text = "Retrievals work only over cloud-free, snow-free and ice-free surfaces, and use different algorithms over land (Deep Blue, Dark Target Land) and ocean."
+cite = [
+  { source = "nasa-gsfc-modis-atmosphere-aerosol-product", quote = "The MODIS Aerosol products monitor the ambient aerosol loading and some properties of the aerosol over cloud-free snow/ice-free land and ocean surfaces." },
+  { source = "nasa-gsfc-modis-atmosphere-aerosol-product", quote = "Data from two different algorithms are provided over land, known as Deep Blue and Dark Target Land." },
+]
+
+[[section.sentence]]
+text = "Wide-swath sensors with many bands suit AOD; NASA lists MODIS, VIIRS and OMI among its AOD instruments."
+cite = [
+  { source = "nasa-earthdata-aerosol-optical-depth", quote = "Many NASA instruments help scientists monitor AOD, including satellite instruments like the Visible Infrared Imagine Radiometer Suite (VIIRS) and Ozone Monitoring Instrument (OMI)." },
+  { source = "nasa-gsfc-modis-atmosphere-aerosol-product", quote = "The additional spectral bands available to MODIS enable improved characterization of aerosols over land and ocean, increasing data set coverage and accuracy." },
+]
+
+[[read_more]]
+source = "nasa-earthdata-aerosol-optical-depth"
+what = "NASA Earthdata's overview of aerosol optical depth, with links to data and ARSET trainings."
+
+[[read_more]]
+source = "nasa-earth-observatory-aerosol-optical-depth"
+what = "NASA Earth Observatory's monthly global AOD maps and how to read them."
+
+[[read_more]]
+source = "nasa-gsfc-modis-atmosphere-aerosol-product"
+what = "The MODIS aerosol product page: algorithms, resolutions and key parameters."
+
+[[read_more]]
+source = "nasa-arset-surface-pm25-training"
+what = "A NASA ARSET training on estimating ground-level PM2.5 from satellite AOD, with its limits."
+
+[[read_more]]
+source = "nasa-arset-air-quality-management-training"
+what = "A NASA ARSET training on satellite data and tools for aerosol and trace gas air pollution."

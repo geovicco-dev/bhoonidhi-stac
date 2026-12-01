@@ -1,0 +1,98 @@
+id = "landslides"
+kind = "use"
+title = "Landslides"
+summary = "Mapping landslides and building landslide inventories from satellite images."
+related_keywords = ["optical", "radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "A landslide is the failure of a slope, which can range from rock falls to fast debris flows, and it is often set off by heavy rain, floods, earthquakes or volcanic eruptions."
+cite = [
+  { source = "un-spider-daotm-landslides", quote = "They can be defined as the failure of a slope which leads to a variety of ground movements including rock falls and debris flows." },
+  { source = "un-spider-daotm-landslides", quote = "Landslides can be induced by a number of extreme weather or geological conditions such as flooding, volcanic eruptions and earthquakes." },
+]
+
+[[section.sentence]]
+text = "Satellite images are used before a disaster to map places likely to slide, and after one to map new landslides quickly so that rescue and recovery can be directed."
+cite = [{ source = "un-spider-daotm-landslides", quote = "Satellite imagery for landslides can be used in a number of ways; such as for disaster risk reduction through mapping and analysis of areas susceptible to landslides, and disaster response through mapping events shortly after they occur." }]
+
+[[section.sentence]]
+text = "The first step in mapping how prone a region is to landslides is an inventory of known past landslides; in India, NRSC has built such an inventory of about 80,000 landslides."
+cite = [
+  { source = "un-spider-daotm-landslides", quote = "The first stage of mapping a regions’ susceptibility to landslides involves the creation of an inventory of known past landslides." },
+  { source = "nrsc-landslide-atlas-of-india-2023", quote = "Geospatial landslide inventory database consisting of ~80,000 landslides in India mapped by NRSC/ISRO under its DMS programme during the 1998-2022 period is reported here." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "NRSC's inventory has three kinds: seasonal, event-based and route-wise."
+cite = [{ source = "nrsc-landslide-atlas-of-india-2023", quote = "The database includes three types of landslide inventory – seasonal, event-based and route-wise for the 1998-2022 period." }]
+
+[[section.sentence]]
+text = "NRSC's landslide information is published on Bhuvan-Landslides, and NRSC also carries out landslide hazard zonation mapping."
+cite = [{ source = "nrsc-disaster-management-support", quote = "NRSC has taken up Inventory of landslides and land slide hazard zonation mapping. Event based inventory, route-wise inventory, seasonal land slide inventory in hazard prone regions are carried out and information generated is hosted in Bhuvan-Landslides." }]
+
+[[section.sentence]]
+text = "Inventory maps can be drawn on satellite images or aerial photos laid over 10 to 20 m elevation models, so the landscape can be studied in 3-D."
+cite = [{ source = "un-spider-daotm-landslides", quote = "Landslide inventory mapping can be carried out using satellite imagery or aerial photography, overlain on to 10-20m resolution DEMs to allow for 3-D analysis of the landscape." }]
+
+[[section.sentence]]
+text = "NASA has open models for this work: SALaD for semi-automatic detection of landslides after an event, and LHASA for predicting where and when landslides may happen."
+cite = [
+  { source = "nasa-arset-landslide-monitoring-training", quote = "The training includes information on how NASA data and models can be used to automate landslide detection to rapidly map where landslides have occurred post-disaster using the NASA SALaD model (Semi-Automatic Landslide Detection)." },
+  { source = "nasa-arset-landslide-monitoring-training", quote = "The training also covers how satellite-based Earth observations can better predict the location and timing of landslides using the global LHASA model (Landslide Hazard Assessment model for Situational Awareness)." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Optical images taken before and after an event show the land cover change a landslide leaves, and this change detection is efficient and cheap; lidar elevation models show how much material moved."
+cite = [
+  { source = "un-spider-daotm-landslides", quote = "For the assessment of landslide risks and damage, pre- and post-event optical imagery, processed using image analysis and change detection techniques, can be efficient and cost effective." },
+  { source = "un-spider-daotm-landslides", quote = "Optical imagery can highlight land cover changes, while LiDAR-derived DEMs can indicate the volume of material moved by erosion processes." },
+]
+
+[[section.sentence]]
+text = "Spatial resolution matters: medium resolution optical sensors such as Landsat can map landslides larger than a few hundred square metres, and high resolution images are most useful for moderate to fast landslides."
+cite = [
+  { source = "un-spider-daotm-landslides", quote = "some satellite passive optical sensors such as Landsat, Aster, Spot 1-4, Formosat, EO-1 and DMC have medium resolution and can map landslides larger than a few hundred square meters." },
+  { source = "un-spider-daotm-landslides", quote = "The analysis of high resolution satellite imagery is the most useful method for moderate to rapid landslides." },
+]
+
+[[section.sentence]]
+text = "Radar is often the first to image a new landslide because it works through cloud and at night, and radar interferometry (DInSAR) can follow slow-moving landslides."
+cite = [
+  { source = "un-spider-daotm-landslides", quote = "Synthetic Aperture Radar (SAR) may often be the first sensor to produce imagery of landslide events due to its ability to map through clouds and at night." },
+  { source = "un-spider-daotm-landslides", quote = "Differential interferometric synthetic aperture radar (DInSAR) can detect slow moving landslides, their extent, velocity, and areas susceptible to erosion." },
+]
+
+[[section.sentence]]
+text = "NRSC's Indian inventory was mapped from high and very high resolution images, including Resourcesat LISS-IV, Cartosat-1 and 2S and Sentinel-1 and 2."
+cite = [{ source = "nrsc-landslide-atlas-of-india-2023", quote = "Satellite data of high to very high resolution such as IRS-1D PAN+LISS-III, Resourcesat-1, 2 and 2A LISS-IV Mx, Cartosat-1 and 2S, data from International satellites (Sentinel-1&2, Pleiades and WorldView) and Aerial images were used in the mapping" }]
+
+[[read_more]]
+source = "nrsc-landslide-atlas-of-india-2023"
+what = "NRSC's Landslide Atlas of India, with the national inventory, landslide provinces and damage assessment of specific events."
+
+[[read_more]]
+source = "un-spider-daotm-landslides"
+what = "UN-SPIDER's guide to how landslides are mapped from space and how to choose data for preparedness and response."
+
+[[read_more]]
+source = "nasa-arset-landslide-monitoring-training"
+what = "A free three-part NASA ARSET training on landslide mapping, the SALaD detection tool and the LHASA hazard model."
+
+[[read_more]]
+source = "nrsc-disaster-management-support"
+what = "NRSC's short description of its landslide inventory and hazard zonation work, hosted on Bhuvan-Landslides."
+
+[[read_more]]
+source = "nasa-arset-disaster-assessment-sar-training"
+what = "A NASA ARSET training on using radar interferometry (InSAR) to assess landslide risk."

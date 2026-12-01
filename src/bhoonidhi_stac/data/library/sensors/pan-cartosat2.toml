@@ -1,0 +1,74 @@
+id = "pan-cartosat2"
+title = "Panchromatic camera on CartoSat-2"
+kind = "optical"
+collections = ["cartosat-2-pan-spot"]
+not_found = ["No primary source gives CartoSat-2's equator crossing time or repeat cycle.", "No ISRO or NRSC document gives the PAN camera's spectral range; it comes from a peer-reviewed Current Science table and the CEOS database.", "No document describes the default CartoSat-2 product."]
+read_more = ["isro-pslv-c7-cartosat-2-brochure", "isro-cartosat-2", "currentscience-2007-navalgund-remote-sensing-applications"]
+
+[summary]
+text = "CartoSat-2 carries one panchromatic camera, built on a linear array of 12,000 CCD detectors (12k)."
+cite = [
+  { source = "isro-cartosat-2", quote = "Panchromatic Camera" },
+  { source = "isro-cartosat-2", quote = "Owner: ISRO" },
+  { source = "isro-pslv-c7-cartosat-2-brochure", quote = "The above objectives are met using linear array 12k CCD panchromatic camera." },
+  { source = "isro-pslv-c7-cartosat-2-brochure", quote = "CARTOSAT-2 spacecraft is primarily designed to meet the cartographic requirements of the nation and is equipped with a better than 1 m resolution remote sensing camera." },
+]
+
+[instrument]
+name = "Panchromatic Camera (PAN)"
+acronym = "PAN"
+operator = "ISRO"
+cite = [
+  { source = "isro-cartosat-2", quote = "Panchromatic Camera" },
+  { source = "isro-cartosat-2", quote = "Owner: ISRO" },
+  { source = "isro-pslv-c7-cartosat-2-brochure", quote = "The above objectives are met using linear array 12k CCD panchromatic camera." },
+]
+
+[[band]]
+name = "PAN"
+min_um = 0.5
+max_um = 0.85
+panchromatic = true
+resolution_m = 0.8
+cite = [
+  { source = "currentscience-2007-navalgund-remote-sensing-applications", quote = "Cartosat-2 (2007) PAN 0.50-0.85 0.8 9.6 10 5" },
+  { source = "isro-annual-report-2016-17", quote = "Spatial resolution: 1 m" },
+  { source = "ceos-instrument-436", quote = "VIS: 0.5 - 0.75 µm" },
+]
+
+[[swath]]
+text = "Swath, PAN: 9.6 km."
+cite = [
+  { source = "isro-annual-report-2016-17", quote = "Swath: 9.6 km" },
+  { source = "currentscience-2007-navalgund-remote-sensing-applications", quote = "Cartosat-2 (2007) PAN 0.50-0.85 0.8 9.6 10 5" },
+]
+
+[revisit]
+text = "Revisit: 4 days. Agile platform imaging scene-specific spots in step-and-stare mode; ISRO gives a 4-day revisit at 635 km. The Current Science table lists 5 days."
+cite = [
+  { source = "isro-pslv-c7-cartosat-2-brochure", quote = "The revisit cycle is 4 days for the 635 km SSPO." },
+  { source = "currentscience-2007-navalgund-remote-sensing-applications", quote = "Cartosat-2 (2007) PAN 0.50-0.85 0.8 9.6 10 5" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous polar, about 635 km up."
+cite = [
+  { source = "isro-pslv-c7-cartosat-2-brochure", quote = "The revisit cycle is 4 days for the 635 km SSPO." },
+  { source = "isro-cartosat-2", quote = "Polar Sun Synchronous" },
+]
+
+[[use]]
+text = "high resolution scene specific spot imagery from an agile platform in step and stare mode"
+cite = [{ source = "isro-pslv-c7-cartosat-2-brochure", quote = "Obtaining high resolution scene specific spot imageries from a highly agile platform in step and stare mode" }]
+
+[[use]]
+text = "maps for land use planning and urban survey"
+cite = [{ source = "isro-pslv-c7-cartosat-2-brochure", quote = "Generating maps for land use planning and urban survey" }]
+
+[[use]]
+text = "cartographic applications such as mapping, urban and rural infrastructure development and management, LIS and GIS"
+cite = [{ source = "isro-annual-report-2016-17", quote = "Cartographic applications" }]
+
+[[product]]
+meaning = "Not described by any NRSC or ISRO source found for CartoSat-2 (sold as priced data through NSIL on Bhoonidhi)."
+cite = [{ source = "nrsc-bhoonidhi-brochure-2025", quote = "EO data dissemination of priced data will be done on ‘commercial’ basis by NSIL through Bhoonidhi." }]

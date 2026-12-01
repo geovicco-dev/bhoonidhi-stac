@@ -1,0 +1,138 @@
+id = "avhrr2-noaa"
+title = "AVHRR/2 on NOAA-11, NOAA-12 and NOAA-14"
+kind = "optical and thermal"
+collections = ["noaa-11-avhrr", "noaa-12-avhrr", "noaa-14-avhrr"]
+not_found = ["NOAA gives the scan as plus or minus 55.4 degrees with 2,048 samples, but no swath in km; the 2,900 km figure comes from the CEOS database.", "NOAA says the ground tracks do not repeat daily, but gives no repeat cycle."]
+read_more = ["noaa-pod-guide-section-3-avhrr-level1b", "noaa-pod-guide-section-1-introduction", "nrsc-ceos-wgiss57-avhrr-bhoonidhi"]
+
+[summary]
+text = "AVHRR/2 is NOAA's five-channel scanning radiometer: one visible, one near infrared, one middle infrared and two thermal infrared channels, on NOAA's polar orbiting weather satellites."
+cite = [
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "It was subsequently improved to a 5-channel instrument (AVHRR/2) that was initially carried on NOAA-7 (launched June 1981)." },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "the AVHRR aboard NOAA-7, NOAA-9, NOAA-11, NOAA-12 and NOAA-13 has five channels." },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-11 September 24, 1988 November 8, 1988-April 11, 1995" },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-12 May 14, 1991 May 14, 1991-present" },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-14 December 30, 1994 April 11, 1995-present" },
+  { source = "noaa-nesdis-history-of-noaa-satellites", quote = "NOAA-8 through NOAA-14 were part of the Advanced TIROS-N (ATN) series and the fourth generation of NOAA’s low-earth Polar Operational Environmental Satellites (POES)." },
+  { source = "ceos-database-avhrr-2", quote = "\"name_short\":\"AVHRR/2\"" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "The IR channels are calibrated in-flight using a view of a stable blackbody and space as a reference." },
+  { source = "ceos-database-avhrr-2", quote = "VIS: 0.58 - 0.68 µm, NIR: 0.725 - 1.1 µm, MWIR: 3.55 - 3.93 µm, TIR: 10.3 - 11.3 µm, 11.5 - 12.5 µm" },
+]
+
+[instrument]
+name = "Advanced Very High Resolution Radiometer/2"
+acronym = "AVHRR/2"
+operator = "NOAA"
+cite = [
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "It was subsequently improved to a 5-channel instrument (AVHRR/2) that was initially carried on NOAA-7 (launched June 1981)." },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "the AVHRR aboard NOAA-7, NOAA-9, NOAA-11, NOAA-12 and NOAA-13 has five channels." },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-11 September 24, 1988 November 8, 1988-April 11, 1995" },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-12 May 14, 1991 May 14, 1991-present" },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-14 December 30, 1994 April 11, 1995-present" },
+  { source = "noaa-nesdis-history-of-noaa-satellites", quote = "NOAA-8 through NOAA-14 were part of the Advanced TIROS-N (ATN) series and the fourth generation of NOAA’s low-earth Polar Operational Environmental Satellites (POES)." },
+  { source = "ceos-database-avhrr-2", quote = "\"name_short\":\"AVHRR/2\"" },
+]
+
+[[band]]
+name = "Channel 1"
+min_um = 0.58
+max_um = 0.68
+resolution_m = 1100
+cite = [
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "1 0.55-0.90 0.58-0.68 0.58-0.68 0.58-0.68 1.39" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "Channel # TIROS-N -10 -11,-12,-14 NOAA-13 (mr)" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "The IFOV of each channel is approximately 1.4 mr leading to a resolution at the satellite subpoint of 1.1 km for a nominal altitude of 833 km." },
+]
+
+[[band]]
+name = "Channel 2"
+min_um = 0.725
+max_um = 1.1
+resolution_m = 1100
+cite = [
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "2 0.725-1.10 0.725-1.10 0.725-1.10 0.725-1.0 1.41" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "Channel # TIROS-N -10 -11,-12,-14 NOAA-13 (mr)" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "The IFOV of each channel is approximately 1.4 mr leading to a resolution at the satellite subpoint of 1.1 km for a nominal altitude of 833 km." },
+]
+
+[[band]]
+name = "Channel 3"
+min_um = 3.55
+max_um = 3.93
+resolution_m = 1100
+cite = [
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "3 3.55-3.93 3.55-3.93 3.55-3.93 3.55-3.93 1.51" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "Channel # TIROS-N -10 -11,-12,-14 NOAA-13 (mr)" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "The IFOV of each channel is approximately 1.4 mr leading to a resolution at the satellite subpoint of 1.1 km for a nominal altitude of 833 km." },
+  { source = "ceos-database-avhrr-2", quote = "VIS: 0.58 - 0.68 µm, NIR: 0.725 - 1.1 µm, MWIR: 3.55 - 3.93 µm, TIR: 10.3 - 11.3 µm, 11.5 - 12.5 µm" },
+]
+
+[[band]]
+name = "Channel 4"
+min_um = 10.3
+max_um = 11.3
+resolution_m = 1100
+cite = [
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "4 10.5-11.5 10.5-11.5 10.3-11.3 10.3-11.3 1.41" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "Channel # TIROS-N -10 -11,-12,-14 NOAA-13 (mr)" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "The IFOV of each channel is approximately 1.4 mr leading to a resolution at the satellite subpoint of 1.1 km for a nominal altitude of 833 km." },
+  { source = "ceos-database-avhrr-2", quote = "VIS: 0.58 - 0.68 µm, NIR: 0.725 - 1.1 µm, MWIR: 3.55 - 3.93 µm, TIR: 10.3 - 11.3 µm, 11.5 - 12.5 µm" },
+]
+
+[[band]]
+name = "Channel 5"
+min_um = 11.5
+max_um = 12.5
+resolution_m = 1100
+cite = [
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "5 Channel 4 Channel 4 11.5-12.5 11.4-12.4 1.30" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "Channel # TIROS-N -10 -11,-12,-14 NOAA-13 (mr)" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "The IFOV of each channel is approximately 1.4 mr leading to a resolution at the satellite subpoint of 1.1 km for a nominal altitude of 833 km." },
+  { source = "ceos-database-avhrr-2", quote = "VIS: 0.58 - 0.68 µm, NIR: 0.725 - 1.1 µm, MWIR: 3.55 - 3.93 µm, TIR: 10.3 - 11.3 µm, 11.5 - 12.5 µm" },
+]
+
+[[swath]]
+text = "Swath, AVHRR/2 (scan of +/-55.4 degrees, 2048 samples per line): 2900 km."
+cite = [
+  { source = "ceos-database-avhrr-2", quote = "\"swath_width_description\":\"2900km\"" },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "A total of 2048 samples will be obtained per channel per Earth scan, which will span an angle of ∀55.4 degrees from the nadir" },
+]
+
+[revisit]
+text = "Revisit: about twice daily (one day and one night pass). About 14.1 orbits per day; ground tracks do not repeat daily, but local solar time of passage stays nearly fixed (it drifts over the years)."
+cite = [
+  { source = "noaa-pod-guide-section-1-introduction", quote = "The orbital period is about 102 minutes which produces 14.1 orbits per day. Because the number of orbits per day is not an integer, the sub-orbital tracks do not repeat on a daily basis, although the local solar time of the satellite's passage is essentially unchanged for any latitude." },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "However, the satellite's orbits drift over time (Price 1991)." },
+]
+
+[orbit]
+text = "Orbit: near-polar, sun-synchronous, about 833 km up. Equator crossing, local time: NOAA-11 13:30 ascending / 01:30 descending at launch; 17:23 / 05:23 by March 1995 (drifted); NOAA-12 19:30 ascending / 07:30 descending at launch; 19:15 / 07:15 by March 1995; NOAA-14 13:30 ascending / 01:30 descending at launch and in March 1995."
+cite = [
+  { source = "noaa-pod-guide-section-1-introduction", quote = "The TIROS-N series satellites were designed to operate in a near-polar, sun-synchronous orbit." },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "of 1.1 km for a nominal altitude of 833 km." },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-11 1330 0130 1723 0523" },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-12 1930 0730 1915 0715" },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "NOAA-14 1330 0130 1330 0130" },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "Ascending Node Descending Node Ascending Node Descending Node Satellite (Launch) (Launch) (3/95) (3/95)" },
+]
+
+[[use]]
+text = "NDVI and land surface temperature for national agricultural drought monitoring in India (NADAMS)"
+cite = [{ source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "National Agricultural Drought Assessment and Monitoring System (NADAMS) - NDVI & LST" }]
+
+[[use]]
+text = "sea surface temperature from the thermal channels for Potential Fishing Zone advisories (INCOIS)"
+cite = [{ source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The Sea Surface Temperature (SST) from thermal-infrared channels of NOAA- AVHRR along with and Chlorophyll retrieved from optical bands of Oceansat-II" }]
+
+[[use]]
+text = "clouds and surface properties; later sea surface temperature, vegetation index, aerosols, fire and smoke, and long climate records"
+cite = [{ source = "noaa-viirs-sdr-users-guide-v1-3", quote = "Over the years applications have been expanded to include a large number of quantitative environmental products including sea surface temperature, vegetation index, aerosols, fire and smoke, as well as for climate data records using its long time series." }]
+
+[[product]]
+meaning = "NRSC says its AVHRR products are Level 1B and that the NOAA-series data are open data supplied on order. In NOAA's definition, a Level 1b AVHRR file holds the raw 10-bit counts for the five channels at 1.1 km with Earth location and calibration coefficients appended, so the user converts counts to reflectance or brightness temperature."
+cite = [
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "AVHRR - Level1B products" },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The AVHRR data of NOAA series is available as open data on order." },
+  { source = "noaa-pod-guide-section-1-introduction", quote = "As mentioned above, Earth location and calibration data are appended to the data as part of the Level 1b processing." },
+  { source = "noaa-pod-guide-section-3-avhrr-level1b", quote = "The calibration coefficients consist of slope and intercept values for each of the five channels." },
+]

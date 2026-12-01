@@ -1,0 +1,414 @@
+id = "viirs"
+title = "VIIRS on Suomi NPP and NOAA-20"
+kind = "optical and thermal"
+collections = ["jpss1-viirs", "suomi-npp-viirs"]
+not_found = ["No NRSC document says how Bhoonidhi processes VIIRS data; the product meanings here come from NOAA's SDR guide and NASA's L1B pages."]
+read_more = ["noaa-ospo-viirs-bands-and-bandwidths", "nasa-earthdata-viirs-spectral-bands", "noaa-viirs-sdr-users-guide-v1-3"]
+
+[summary]
+text = "VIIRS records visible and infrared images of the land, atmosphere, ice and oceans from the Suomi NPP and NOAA-20 satellites; NOAA-20 was called JPSS-1 before its launch."
+cite = [
+  { source = "noaa-nesdis-viirs", quote = "The Visible Infrared Imaging Radiometer Suite (VIIRS) instrument collects visible and infrared images and global observations of the land, atmosphere, cryosphere and oceans." },
+  { source = "nasa-earthdata-viirs", quote = "The Visible Infrared Imaging Radiometer Suite (VIIRS) flies aboard the joint NASA/NOAA Suomi National Polar-orbiting Partnership (Suomi NPP) and NOAA Joint Polar Satellite System platforms (NOAA-20 and NOAA-21)." },
+  { source = "noaa-nesdis-jpss", quote = "NOAA-20, previously known as JPSS-1" },
+  { source = "nasa-earthdata-noaa-20", quote = "Joint Polar Satellite System-1 (JPSS-1) was renamed NOAA-20 after launch." },
+  { source = "nasa-earthdata-viirs", quote = "NOAA-20 (Formerly Joint Polar Satellite System-1 (JPSS-1)) Launch Date November 18, 2017" },
+  { source = "nasa-earthdata-viirs", quote = "Suomi NPP (Suomi National Polar-orbiting Partnership) Launch Date Oct. 28, 2011 Temporal Extent Oct. 28, 2011 - Nov. 2, 2026" },
+  { source = "noaa-nesdis-snpp-data-cessation", quote = "NOAA will end delivery of all remaining science products from the Suomi National Polar-Orbiting Partnership (S-NPP) satellite at 13:00 UTC (8:00 AM EST) on November 2, 2026" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "These wavelengths include the visible, near-infrared, shortwave infrared, and thermal infrared and are used to collect data to study various phenomena that occur on the Earth and in our atmosphere." },
+]
+
+[instrument]
+name = "Visible Infrared Imaging Radiometer Suite"
+acronym = "VIIRS"
+operator = "NOAA (Suomi NPP is a joint NASA/NOAA satellite)"
+cite = [
+  { source = "noaa-nesdis-viirs", quote = "The Visible Infrared Imaging Radiometer Suite (VIIRS) instrument collects visible and infrared images and global observations of the land, atmosphere, cryosphere and oceans." },
+  { source = "nasa-earthdata-viirs", quote = "The Visible Infrared Imaging Radiometer Suite (VIIRS) flies aboard the joint NASA/NOAA Suomi National Polar-orbiting Partnership (Suomi NPP) and NOAA Joint Polar Satellite System platforms (NOAA-20 and NOAA-21)." },
+  { source = "noaa-nesdis-jpss", quote = "NOAA-20, previously known as JPSS-1" },
+  { source = "nasa-earthdata-noaa-20", quote = "Joint Polar Satellite System-1 (JPSS-1) was renamed NOAA-20 after launch." },
+  { source = "nasa-earthdata-viirs", quote = "NOAA-20 (Formerly Joint Polar Satellite System-1 (JPSS-1)) Launch Date November 18, 2017" },
+  { source = "nasa-earthdata-viirs", quote = "Suomi NPP (Suomi National Polar-orbiting Partnership) Launch Date Oct. 28, 2011 Temporal Extent Oct. 28, 2011 - Nov. 2, 2026" },
+  { source = "noaa-nesdis-snpp-data-cessation", quote = "NOAA will end delivery of all remaining science products from the Suomi National Polar-Orbiting Partnership (S-NPP) satellite at 13:00 UTC (8:00 AM EST) on November 2, 2026" },
+]
+
+[[band]]
+name = "M1"
+min_um = 0.402
+max_um = 0.422
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M1 0.412 0.402 - 0.422" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M1 0.402 - 0.422" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "M2"
+min_um = 0.436
+max_um = 0.454
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M2 0.445 0.436 - 0.454" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M2 0.436 - 0.454" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M3"
+min_um = 0.478
+max_um = 0.488
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M3 0.488 0.478 - 0.488" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M3 0.478 - 0.488" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M4"
+min_um = 0.545
+max_um = 0.565
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M4 0.555 0.545 - 0.565" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M4 0.545 - 0.565" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M5"
+min_um = 0.662
+max_um = 0.682
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M5 (B) 0.672 0.662 - 0.682" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M5 0.662 - 0.682" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M6"
+min_um = 0.739
+max_um = 0.754
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M6 0.746 0.739 - 0.754" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M6 0.739 - 0.754" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M6 on Suomi NPP has a high radiance fold-over issue with many saturated pixels." },
+]
+
+[[band]]
+name = "M7"
+min_um = 0.846
+max_um = 0.885
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M7 (G) 0.865 0.846 - 0.885" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M7 0.846 - 0.885" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M8"
+min_um = 1.23
+max_um = 1.25
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M8 1.240 1.23 - 1.25" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M8 1.23 - 1.25" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M9"
+min_um = 1.371
+max_um = 1.386
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M9 1.378 1.371 - 1.386" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M9 1.371 - 1.386" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M10"
+min_um = 1.58
+max_um = 1.64
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M10 (R) 1.61 1.58 - 1.64" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M10 1.58 - 1.64" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M11"
+min_um = 2.23
+max_um = 2.28
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M11 2.25 2.23 - 2.28" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M11 2.23 - 2.28" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "M12"
+min_um = 3.61
+max_um = 3.79
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M12 3.7 3.61 - 3.79" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M12 3.61 - 3.79" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "M13"
+min_um = 3.97
+max_um = 4.13
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M13 4.05 3.97 - 4.13" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M13 3.97 - 4.13" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "M14"
+min_um = 8.4
+max_um = 8.7
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M14 8.55 8.4 - 8.7" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M14 8.4 - 8.7" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "M15"
+min_um = 10.26
+max_um = 11.26
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M15 10.763 10.26 - 11.26 Longwave IR" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M15 10.26 - 11.26" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "M16"
+min_um = 11.54
+max_um = 12.49
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M16 12.013 11.54 - 12.49" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "M16 11.54 - 12.49" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "DNB"
+min_um = 0.5
+max_um = 0.9
+resolution_m = 750
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "DNB 0.7 0.5 - 0.9" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "DNB 0.5 - 0.9" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "nasa-earthdata-vj102dnb", quote = "The DNB is aggregated to maintain nearly constant horizontal spatial resolution across the swath." },
+]
+
+[[band]]
+name = "I1"
+min_um = 0.6
+max_um = 0.68
+resolution_m = 375
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "I1 (B) 0.64 0.6 - 0.68 Visible/Reflective" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "I1 0.6 - 0.68" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "I2"
+min_um = 0.85
+max_um = 0.88
+resolution_m = 375
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "I2 (G) 0.865 0.85 - 0.88 Near IR" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "I2 0.85 - 0.88" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "I3"
+min_um = 1.58
+max_um = 1.64
+resolution_m = 375
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "I3 (R) 1.61 1.58 - 1.64 Shortwave IR 375 m" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "I3 1.58 - 1.64" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+]
+
+[[band]]
+name = "I4"
+min_um = 3.55
+max_um = 3.93
+resolution_m = 375
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "I4 3.74 3.55 - 3.93 Medium-wave IR" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "I4 3.55 - 3.93" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[band]]
+name = "I5"
+min_um = 10.5
+max_um = 12.4
+resolution_m = 375
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "I5 11.45 10.5 - 12.4 Longwave IR" },
+  { source = "nasa-earthdata-viirs-spectral-bands", quote = "I5 10.5 - 12.4" },
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "There are 22 VIIRS SDRs: 16 moderate-resolution, narrow-spectral-band products, made up of 11 RSBs and 5 TEBs; five imaging- resolution, narrow-spectral-band products, made up of 3 RSBs and 2 TEBs; and 1 DNB imaging broadband product." },
+]
+
+[[swath]]
+text = "Swath, VIIRS: 3060 km."
+cite = [{ source = "noaa-viirs-sdr-users-guide-v1-3", quote = "At a nominal altitude of 829 km, the swath width is 3060 km, providing full daily coverage both in the day and night side of the Earth." }]
+
+[[swath]]
+text = "Swath, VIIRS (NOAA fact sheet, rounded maximum): 3000 km."
+cite = [{ source = "noaa-nesdis-jpss-viirs-fact-sheet", quote = "Scanned Swath: 3000 km (max)" }]
+
+[revisit]
+text = "Repeat cycle: 16 days. Revisit: daily (day and night); about 12 hours for the Day/Night Band. Full daily coverage on both the day and night sides from one satellite."
+cite = [
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "afternoon orbit (~1:30 PM local equator crossing time at ascending node) data collection with a 16-day repeat cycle" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "It is required to maintain a spatial resolution of about 750 m over the entire 3060 km wide swath, which provides global coverage with 12 hour revisit time for cloud imagery under both solar and lunar illumination (down to 1/4 moon)." },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous polar, afternoon, altitude Suomi NPP 824 km; NOAA-20 833 km. Equator crossing, local time: about 13:30 ascending node."
+cite = [
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "afternoon orbit (~1:30 PM local equator crossing time at ascending node)" },
+  { source = "nasa-earthdata-viirs", quote = "Altitude 824 km Inclination 97.1°" },
+  { source = "nasa-earthdata-viirs", quote = "Nov. 18, 2017 - present Altitude 833 km Inclination 98.7" },
+]
+
+[[use]]
+text = "snow and ice cover, clouds, fog, aerosols, fire, smoke plumes, dust, vegetation health, phytoplankton abundance and chlorophyll"
+cite = [{ source = "noaa-nesdis-jpss-viirs-fact-sheet", quote = "VIIRS instruments generate many critical environmental products pertaining to snow and ice cover, clouds, fog, aerosols, fire, smoke plumes, dust, vegetation health, phytoplankton abundance and chlorophyll." }]
+
+[[use]]
+text = "sea surface temperature and ocean colour"
+cite = [{ source = "noaa-nesdis-viirs", quote = "VIIRS produces higher-resolution and more accurate measurements of sea surface temperature, as well as an operational capability for ocean color observations and products." }]
+
+[[use]]
+text = "night-time imagery from the Day/Night Band"
+cite = [{ source = "noaa-nesdis-viirs", quote = "The VIIRS Day/Night Band also provides nighttime imagery, which is essential for Alaska during the winter months." }]
+
+[[use]]
+text = "weather, flooding and storm forecasting"
+cite = [{ source = "noaa-nesdis-viirs", quote = "VIIRS generates products for the operational weather community that improve weather, flooding and storm forecasting abilities, which help to protect life and property." }]
+
+[[use]]
+text = "visible and infrared images of hurricanes and detection of fires, smoke and dust"
+cite = [{ source = "noaa-nesdis-jpss-viirs-fact-sheet", quote = "including visible and infrared images of hurricanes and detection of fires, smoke and particles in the atmosphere, such as dust." }]
+
+[[use]]
+text = "in India: evapotranspiration estimation and Himalayan snow cover and snowmelt products (National Hydrology Project)"
+cite = [{ source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The VIIRS on board NPP-S and JPSS are being operationally used in Indian Space programme for Evapotranspiration (ET) estimation and Snow Cover and Snowmelt rate Products under National Hydrology Project" }]
+
+[[product]]
+product = "Day-Night_L1"
+collections = ["jpss1-viirs"]
+meaning = "Level 1 (calibrated, geolocated radiance) for the panchromatic Day/Night Band, 0.5 to 0.9 um, at about 750 m across the whole swath; used for night lights and moonlit clouds. NASA's equivalent is the L1B product V*02DNB in 6-minute swath granules. Bhoonidhi does not document its own processing."
+cite = [
+  { source = "nasa-earthdata-vj102dnb", quote = "The panchromatic DNB’s spectral wavelength ranges from 0.5 µm to 0.9 µm. It facilitates measuring night lights, reflected solar/lunar lights with a large dynamic range between a low of a quarter moon illumination to the brightest daylight." },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "SDRs (or Level 1b) are the calibrated and geolocated radiance and reflectance data produced based on the RDRs." },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The JPSS and NPP Soumi products are available open data direct download and the product is disseminated through HTTP Access." },
+]
+
+[[product]]
+product = "Imagery_L1"
+collections = ["jpss1-viirs"]
+meaning = "Level 1 (calibrated, geolocated radiance and reflectance) for the five imagery bands I1 to I5 at 375 m at nadir: three reflective bands and two thermal bands (I4 at 3.55-3.93 um and I5 at 10.5-12.4 um, given as radiance and brightness temperature). NASA's equivalent is V*02IMG. Bhoonidhi does not document its own processing."
+cite = [
+  { source = "nasa-earthdata-vj102img", quote = "Derived from the NASA VIIRS L1A raw radiances, this product includes calibrated and geolocated radiance and reflectance data, quality flags, and granule- and collection-level metadata." },
+  { source = "nasa-earthdata-vj102img", quote = "These I-bands comprise three reflective solar bands (RSB) and two thermal emissive bands (TEB)." },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "SDRs (or Level 1b) are the calibrated and geolocated radiance and reflectance data produced based on the RDRs." },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The JPSS and NPP Soumi products are available open data direct download and the product is disseminated through HTTP Access." },
+]
+
+[[product]]
+product = "Moderate_L1"
+collections = ["jpss1-viirs"]
+meaning = "Level 1 (calibrated, geolocated radiance and reflectance) for the sixteen moderate-resolution bands M1 to M16 at 750 m at nadir: eleven reflective bands and five thermal bands (M12 to M16, 3.61 to 12.49 um). NASA's equivalent is V*02MOD. Bhoonidhi does not document its own processing."
+cite = [
+  { source = "nasa-earthdata-vj102mod", quote = "These M-bands comprise eleven reflective solar bands (RSB) and five thermal emissive bands (TEB)." },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "SDRs (or Level 1b) are the calibrated and geolocated radiance and reflectance data produced based on the RDRs." },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The JPSS and NPP Soumi products are available open data direct download and the product is disseminated through HTTP Access." },
+]
+
+[[product]]
+product = "Level-1_Day-Night"
+collections = ["suomi-npp-viirs"]
+meaning = "Level 1 (calibrated, geolocated radiance) for the panchromatic Day/Night Band, 0.5 to 0.9 um, at about 750 m across the whole swath; used for night lights and moonlit clouds. NASA's equivalent is the L1B product V*02DNB in 6-minute swath granules. Bhoonidhi does not document its own processing."
+cite = [
+  { source = "nasa-earthdata-vnp02dnb", quote = "The panchromatic DNB’s spectral wavelength ranges from 0.5 µm to 0.9 µm. It facilitates measuring night lights, reflected solar/lunar lights with a large dynamic range between a low of a quarter moon illumination to the brightest daylight." },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "SDRs (or Level 1b) are the calibrated and geolocated radiance and reflectance data produced based on the RDRs." },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The JPSS and NPP Soumi products are available open data direct download and the product is disseminated through HTTP Access." },
+]
+
+[[product]]
+product = "Level-1_Imagery"
+collections = ["suomi-npp-viirs"]
+meaning = "Level 1 (calibrated, geolocated radiance and reflectance) for the five imagery bands I1 to I5 at 375 m at nadir: three reflective bands and two thermal bands (I4 at 3.55-3.93 um and I5 at 10.5-12.4 um, given as radiance and brightness temperature). NASA's equivalent is V*02IMG. Bhoonidhi does not document its own processing."
+cite = [
+  { source = "nasa-earthdata-vnp02img", quote = "Derived from the NASA VIIRS L1A raw radiances, this product includes calibrated and geolocated radiance and reflectance data, quality flags, and granule- and collection-level metadata." },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "SDRs (or Level 1b) are the calibrated and geolocated radiance and reflectance data produced based on the RDRs." },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The JPSS and NPP Soumi products are available open data direct download and the product is disseminated through HTTP Access." },
+]
+
+[[product]]
+product = "Level-1_Moderate"
+collections = ["suomi-npp-viirs"]
+meaning = "Level 1 (calibrated, geolocated radiance and reflectance) for the sixteen moderate-resolution bands M1 to M16 at 750 m at nadir: eleven reflective bands and five thermal bands (M12 to M16, 3.61 to 12.49 um). NASA's equivalent is V*02MOD. Bhoonidhi does not document its own processing."
+cite = [
+  { source = "nasa-earthdata-vj102mod", quote = "These M-bands comprise eleven reflective solar bands (RSB) and five thermal emissive bands (TEB)." },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "SDRs (or Level 1b) are the calibrated and geolocated radiance and reflectance data produced based on the RDRs." },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The JPSS and NPP Soumi products are available open data direct download and the product is disseminated through HTTP Access." },
+]
+
+[[note]]
+text = "Sources differ on swath width: 3060 km (NOAA NESDIS); 3000 km (max) (NOAA NESDIS); 3000 km (Day/Night Band paragraph of the same guide) (NOAA NESDIS)."
+cite = [
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "the swath width is 3060 km" },
+  { source = "noaa-nesdis-jpss-viirs-fact-sheet", quote = "Scanned Swath: 3000 km (max)" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "The band maintains a nearly constant 750 m resolution over the entire 3000 km swath using an on-board aggregation scheme." },
+]
+
+[[note]]
+text = "Sources differ on nadir resolution in the NOAA fact sheet: 375 m (I bands) and 750 m (M bands, DNB) (NOAA OSPO); 400 m (NOAA NESDIS)."
+cite = [
+  { source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M = Moderate (750 m) resolution bands I = Imagery (375 m) resolution bands DNB = Day-Night Band (or Near Constant Contrast (NCC) band)" },
+  { source = "noaa-nesdis-jpss-viirs-fact-sheet", quote = "Nadir Resolution: 400 m" },
+]
+
+[[note]]
+text = "Sources differ on M3 range: 0.478-0.488 um with a stated bandwidth of 0.02 um (NOAA OSPO)."
+cite = [{ source = "noaa-ospo-viirs-bands-and-bandwidths", quote = "M3 0.488 0.02 0.478 - 0.488" }]

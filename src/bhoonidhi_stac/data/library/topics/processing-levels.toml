@@ -1,0 +1,142 @@
+id = "processing-levels"
+kind = "concept"
+title = "Processing levels: from raw data to surface reflectance"
+summary = "What Level 0 to Level 4 mean, top-of-atmosphere against surface reflectance, and how Sentinel-2's Level-1C and Level-2A differ."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "What a satellite sends down is raw data; it has to be processed before most people can use it."
+cite = [{ source = "nasa-earthdata-data-processing-interpretation", quote = "Remote sensing data acquired from instruments aboard satellites require processing before the data are usable by most researchers and applied science users." }]
+
+[[section.sentence]]
+text = "NASA names the stages of processing Level 0 to Level 4, from raw instrument data to model results."
+cite = [
+  { source = "nasa-earthdata-data-processing-levels", quote = "NASA's Earth Observing System Data and Information System (EOSDIS) data products are processed at various levels ranging from Level 0 to Level 4." },
+  { source = "nasa-earthdata-data-processing-levels", quote = "At higher levels, the data are converted into more useful parameters and formats." },
+]
+
+[[section.sentence]]
+text = "Other agencies use their own level names, and the same name can mean different things: ESA releases Sentinel-2 as Level-1C and Level-2A, and USGS releases Landsat Collection 2 as Level-1 and Level-2."
+cite = [
+  { source = "sentiwiki-s2-products", quote = "Only the Level-1C and Level-2A products are released to Users." },
+  { source = "usgs-landsat-collection-2", quote = "Landsat Collection 2 contains Level-1 data from Landsats 1-9, and Level-2 and Level-3 science products from Landsats 4-9." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "NASA Level 0: raw instrument data at full resolution, with only communication artefacts removed."
+cite = [{ source = "nasa-earthdata-data-processing-levels", quote = "Reconstructed, unprocessed instrument and payload data at full resolution, with any and all communications artifacts (e.g., synchronization frames, communications headers, duplicate data) removed." }]
+
+[[section.sentence]]
+text = "NASA Level 1A: still unprocessed, but time-tagged and carrying the calibration and location information needed later."
+cite = [{ source = "nasa-earthdata-data-processing-levels", quote = "Level 1A (L1A) data are reconstructed, unprocessed instrument data at full resolution, time-referenced, and annotated with ancillary information." }]
+
+[[section.sentence]]
+text = "NASA Level 1B: Level 1A converted to instrument units such as radiance."
+cite = [{ source = "nasa-earthdata-data-processing-levels", quote = "L1B data are L1A data that have been processed to instrument units (not all instruments have L1B source data)." }]
+
+[[section.sentence]]
+text = "NASA Level 2: geophysical quantities (for example temperature or reflectance) at the same resolution and location as the Level 1 data."
+cite = [{ source = "nasa-earthdata-data-processing-levels", quote = "Derived geophysical variables at the same resolution and location as L1 source data." }]
+
+[[section.sentence]]
+text = "NASA Level 3: quantities put onto a regular grid in space and time, such as daily or monthly maps."
+cite = [{ source = "nasa-earthdata-data-processing-levels", quote = "Variables mapped on uniform space-time grid scales, usually with some completeness and consistency." }]
+
+[[section.sentence]]
+text = "NASA Level 4: model output or results that combine several measurements."
+cite = [{ source = "nasa-earthdata-data-processing-levels", quote = "Model output or results from analyses of lower-level data (e.g., variables derived from multiple measurements)." }]
+
+[[section.sentence]]
+text = "Top-of-atmosphere reflectance is what the sensor sees from space, including the effect of the air; surface reflectance (formerly called bottom-of-atmosphere reflectance) has had the atmosphere's effect removed."
+cite = [
+  { source = "sentiwiki-s2-products", quote = "The Level-1C product provides Top Of Atmosphere (TOA) reflectance images, derived from associated Level-1B products." },
+  { source = "sentiwiki-s2-products", quote = "The Level-2A product provides atmospherically corrected Surface Reflectance (SR) products from Level-1C products." },
+  { source = "sentiwiki-s2-products", quote = "Please be aware that \"Surface Reflectance (SR)\" is a new term that has been introduced to replace the former one: \"Bottom of Atmosphere (BOA) reflectance.\"" },
+]
+
+[[section.sentence]]
+text = "Atmospheric correction removes the scattering and absorption of the air, from full atmospheric models down to simple image-based methods; it makes images from different dates easier to compare."
+cite = [
+  { source = "nrcan-pre-processing", quote = "Various methods of atmospheric correction can be applied ranging from detailed modeling of the atmospheric conditions during data acquisition, to simple calculations based solely on the image data." },
+  { source = "usgs-landsat-collection-2-surface-reflectance", quote = "Surface reflectance improves comparison between multiple images over the same region by accounting for atmospheric effects such as aerosol scattering and thin clouds, which can help in the detection and characterization of Earth surface change." },
+]
+
+[[section.sentence]]
+text = "Surface reflectance is the fraction of incoming sunlight that the ground reflects."
+cite = [{ source = "usgs-landsat-collection-2-surface-reflectance", quote = "Landsat Collection 2 Surface Reflectance measures the fraction of incoming solar radiation that is reflected from Earth's surface to the Landsat sensor." }]
+
+[[section.sentence]]
+text = "Orthorectification places each pixel at its true map position, using ground control points and an elevation model to remove the shift caused by terrain."
+cite = [
+  { source = "usgs-landsat-c2-level-1", quote = "The highest tiered Level-1 data are radiometrically calibrated and geometrically corrected using ground control points (GCPs) and digital elevation model (DEM) data to correct for relief displacement." },
+  { source = "nrcan-pre-processing", quote = "Geometric corrections are intended to compensate for these distortions so that the geometric representation of the imagery will be as close as possible to the real world." },
+]
+
+[[section.sentence]]
+text = "Sentinel-2 Level-1C is top-of-atmosphere reflectance in 110 by 110 kilometre orthorectified tiles on the UTM map grid."
+cite = [{ source = "sentiwiki-s2-products", quote = "The Level-1C product is composed of 110 km x 110 km tiles (ortho-images in UTM/WGS84 projection)." }]
+
+[[section.sentence]]
+text = "Sentinel-2 Level-2A is atmospherically corrected surface reflectance, with extra layers for aerosol optical thickness, water vapour and a scene classification."
+cite = [{ source = "sentiwiki-s2-products", quote = "Additional Level-2A output image products are an Aerosol Optical Thickness (AOT) map, a Water Vapour (WV) map and a Scene Classification (SCL) map." }]
+
+[[section.sentence]]
+text = "Since January 2022 Sentinel-2 Level-1C values carry a band-dependent offset (RADIO_ADD_OFFSET) that users must take into account."
+cite = [{ source = "sentiwiki-s2-products", quote = "Please note that starting from January 25th, 2022 (PB 04.00), to avoid truncation of negative values, the dynamic range of Level-1C products is shifted by a band-dependent constant radiometric offset called RADIO_ADD_OFFSET." }]
+
+[[section.sentence]]
+text = "Landsat Collection 2 Level-1 data are sorted into tiers; Tier 1 is precision and terrain corrected (L1TP) and suitable for time series."
+cite = [{ source = "usgs-landsat-c2-level-1", quote = "Tier 1 includes Level-1 Precision and Terrain (L1TP) corrected data that have well-characterized radiometry and are inter-calibrated across the different Landsat instruments." }]
+
+[[section.sentence]]
+text = "Landsat Collection 2 Level-2 means surface reflectance and surface temperature products."
+cite = [{ source = "usgs-landsat-collection-2-level-2-science-products", quote = "Landsat Collection 2 includes scene-based global Level-2 surface reflectance and surface temperature science products." }]
+
+[[section.sentence]]
+text = "Level-2 Landsat values are stored as scaled integers and must be converted with the published scale factors before use."
+cite = [{ source = "usgs-landsat-collection-2-surface-reflectance", quote = "To ensure accurate analysis of Landsat Surface Reflectance data, it's essential to apply the appropriate scaling factors to convert digital numbers (DN) to meaningful reflectance values." }]
+
+[[section.sentence]]
+text = "The same level name can mean different things: in NASA's table Level 1C adds variables describing spectra, while ESA's Sentinel-2 Level-1C is orthorectified top-of-atmosphere reflectance; always read the product's own definition."
+cite = [
+  { source = "nasa-earthdata-data-processing-levels", quote = "L1C data are L1B data that include new variables to describe the spectra." },
+  { source = "sentiwiki-s2-products", quote = "The Level-1C product provides Top Of Atmosphere (TOA) reflectance images, derived from associated Level-1B products." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "For comparing images across dates or sensors, start from surface reflectance (Level-2) products where they exist."
+cite = [{ source = "usgs-landsat-collection-2-surface-reflectance", quote = "Surface reflectance improves comparison between multiple images over the same region by accounting for atmospheric effects such as aerosol scattering and thin clouds, which can help in the detection and characterization of Earth surface change." }]
+
+[[read_more]]
+source = "nasa-earthdata-data-processing-levels"
+what = "NASA's table of processing levels, Level 0 to Level 4, with sub-levels."
+
+[[read_more]]
+source = "sentiwiki-s2-products"
+what = "ESA's description of Sentinel-2 Level-1C and Level-2A products, tiles, naming and formats."
+
+[[read_more]]
+source = "esa-sentiwiki-s2-processing"
+what = "How ESA processes Sentinel-2 from Level-0 to Level-2A, including orthorectification and cloud masks."
+
+[[read_more]]
+source = "usgs-landsat-collection-2"
+what = "Overview of Landsat Collection 2 and its Level-1, Level-2 and Level-3 products."
+
+[[read_more]]
+source = "usgs-landsat-c2-level-1"
+what = "Landsat Collection 2 Level-1 processing levels and tiers (L1TP, Tier 1, Tier 2, Real-Time)."
+
+[[read_more]]
+source = "usgs-landsat-collection-2-level-2-science-products"
+what = "Landsat Collection 2 Level-2 surface reflectance and surface temperature products and how they are made."

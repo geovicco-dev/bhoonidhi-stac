@@ -1,0 +1,107 @@
+id = "fires"
+kind = "use"
+title = "Fires and burned areas"
+summary = "Finding active fires and mapping burned areas with thermal and optical sensors."
+related_keywords = ["thermal"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Satellites give two main fire products: active fires, which are fires burning when the satellite passes over, and burned area, the scar left once a fire is out."
+cite = [
+  { source = "umd-nasa-modis-active-fire-burned-area", quote = "The MODIS active fire product detects fires in 1-km pixels that are burning at the time of overpass under relatively cloud-free conditions using a contextual algorithm." },
+  { source = "umd-nasa-modis-active-fire-burned-area", quote = "The MODIS active fire and burned area products contain information unique to understanding the timing and spatial distribution of fires and their characteristics." },
+]
+
+[[section.sentence]]
+text = "NASA's FIRMS delivers active fire locations from MODIS and VIIRS worldwide within about three hours of the satellite observation."
+cite = [
+  { source = "nasa-earthdata-firms", quote = "The Fire Information for Resource Management System (FIRMS) enables access to global near real-time satellite imagery, active fire/hotspots, and related products to identify the location, extent, and intensity of wildfire activity." },
+  { source = "nasa-earthdata-firms", quote = "Global data are available within 3 hours of satellite observation" },
+]
+
+[[section.sentence]]
+text = "In India, NRSC sends active forest fire information from MODIS and VIIRS to State Forest Departments, processing the data in near real time."
+cite = [
+  { source = "nrsc-disaster-management-support", quote = "Active forest fire monitoring using satellite data provides timely information on fires to State Forest Departments across India for forest fire control and management activities." },
+  { source = "nrsc-disaster-management-support", quote = "Active fire monitoring uses satellite data from MODIS flying on the TERRA and AQUA spacecraft and Visible Infrared Imaging Radiometer Suite data from the Suomi National Polar- orbiting Partnership (SNPP-VIIRS)." },
+  { source = "nrsc-disaster-management-support", quote = "Satellite data is received and processed at IMGEOS, NRSC in near real-time." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "MODIS fire detection relies on the strong mid-infrared radiation that fires give off, testing each pixel against its neighbours."
+cite = [{ source = "nasa-lpdaac-mod14-active-fire-user-guide-c61", quote = "Fire detection is performed using a contextual algorithm (Giglio et al., 2003; Giglio et al., 2016) that exploits the strong emission of mid-infrared radiation from fires (Dozier, 1981; Matson and Dozier, 1981)." }]
+
+[[section.sentence]]
+text = "FIRMS active fire detections come at 1 km from MODIS and 375 m from VIIRS, with 30 m detections from Landsat over the US and Canada."
+cite = [
+  { source = "nasa-earthdata-firms-faq", quote = "Polar orbiting Active Fire Detections MODIS (Terra/Aqua) NASA LANCE 1km <3 hours (Global)" },
+  { source = "nasa-earthdata-firms-faq", quote = "Polar orbiting Active Fire Detections VIIRS (Suomi-NPP*, NOAA-20/NOAA-21) NASA LANCE 375m <3 hours (Global)" },
+]
+
+[[section.sentence]]
+text = "The MODIS and VIIRS satellites generally give two overpasses a day, more towards the poles."
+cite = [{ source = "nasa-earthdata-firms-faq", quote = "and generally these have two overpasses a day (more towards the poles" }]
+
+[[section.sentence]]
+text = "The MODIS burned area product finds the approximate date of burning at 500 m from sudden changes in daily surface reflectance."
+cite = [{ source = "umd-nasa-modis-active-fire-burned-area", quote = "It detects the approximate date of burning at 500m by locating the occurrence of rapid changes in daily surface reflectance time series data." }]
+
+[[section.sentence]]
+text = "Burn severity is commonly mapped with the Normalized Burn Ratio (NBR) computed from images before and after the fire."
+cite = [{ source = "un-spider-rp-burn-severity-mapping", quote = "The methodology applied utilizes the Normalized Burn Ratio (NBR) in pre- and post-fire images; to evaluate the burn severity of the area." }]
+
+[[section.sentence]]
+text = "Satellites also pick up heat from non-fire sources such as volcanoes and gas flares, called static thermal anomalies."
+cite = [{ source = "nasa-arset-active-fire-smoke-post-fire-training", quote = "Along with active fires, satellite sensors can detect static thermal anomalies (STA) from natural heat sources, such as volcanoes, or industrial heat sources such as mineral processing plants, gas flares, and waste incinerators." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Active fire detection needs sensors with mid-infrared and thermal channels and frequent passes, such as MODIS and VIIRS; it works under relatively cloud-free skies."
+cite = [
+  { source = "nasa-lpdaac-mod14-active-fire-user-guide-c61", quote = "exploits the strong emission of mid-infrared radiation from fires" },
+  { source = "umd-nasa-modis-active-fire-burned-area", quote = "The MODIS active fire product detects fires in 1-km pixels that are burning at the time of overpass under relatively cloud-free conditions using a contextual algorithm." },
+]
+
+[[section.sentence]]
+text = "Burn severity mapping uses optical near-infrared and the longest shortwave-infrared band, for example Landsat 8 bands 5 and 7 or Sentinel-2 bands 8A and 12."
+cite = [
+  { source = "un-spider-rp-burn-severity-in-detail", quote = "NIR and SWIR2 images of Landsat 8 (Bands 5 and 7)." },
+  { source = "un-spider-rp-burn-severity-in-detail", quote = "To benefit from the difference in spectral response between healthy vegetation and burned areas, the proposed methodology uses the longest portion of the SWIR." },
+]
+
+[[section.sentence]]
+text = "Sensors differ in spatial resolution, sensitivity, bands and how often they pass, so each fire task suits a different satellite."
+cite = [{ source = "umd-nasa-modis-active-fire-burned-area", quote = "These satellite systems have different capabilities in terms of spatial resolution, sensitivity, spectral bands, and times and frequencies of overpasses" }]
+
+[[read_more]]
+source = "nasa-earthdata-firms"
+what = "NASA FIRMS: near real-time active fire maps, downloads and alerts worldwide."
+
+[[read_more]]
+source = "nasa-earthdata-firms-faq"
+what = "The FIRMS FAQ, with a table of every fire product, its sensor, resolution and delay."
+
+[[read_more]]
+source = "umd-nasa-modis-active-fire-burned-area"
+what = "The MODIS fire team's home for the active fire and burned area products and their user guides."
+
+[[read_more]]
+source = "nasa-lpdaac-mod14-active-fire-user-guide-c61"
+what = "The full user guide to the MODIS active fire product, including how detection works and its limits."
+
+[[read_more]]
+source = "un-spider-rp-burn-severity-mapping"
+what = "UN-SPIDER's Recommended Practice for mapping burn severity with Landsat 8 or Sentinel-2."
+
+[[read_more]]
+source = "nasa-arset-active-fire-smoke-post-fire-training"
+what = "A NASA ARSET training on active fire, smoke, burned area and post-fire monitoring with FIRMS."

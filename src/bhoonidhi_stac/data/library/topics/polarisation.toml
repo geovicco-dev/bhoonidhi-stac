@@ -1,0 +1,163 @@
+id = "polarisation"
+kind = "concept"
+title = "Radar polarisation: HH, HV, VH and VV"
+summary = "What the polarisation letters mean, single, dual and quad polarisation, and what co- and cross-polarised images tend to show."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Polarisation is the direction in which the radar wave vibrates as it travels. Imaging radars usually send and receive waves that vibrate either horizontally (H) or vertically (V)."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "Polarization refers to the orientation of the plane in which a transmitted electromagnetic wave oscillates." },
+  { source = "nasa-earthdata-what-is-sar", quote = "The horizontal polarization is indicated by the letter H, and the vertical polarization is indicated by the letter V." },
+  { source = "nrcan-radar-basics", quote = "Most radars are designed to transmit microwave radiation either horizontally polarized (H) or vertically polarized (V)." },
+]
+
+[[section.sentence]]
+text = "A channel is named with two letters: the first is how the wave was sent and the second is how it was received. So VH means sent vertical, received horizontal."
+cite = [
+  { source = "nrcan-advanced-radar-applications", quote = "where the first letter stands for the polarization transmitted and the second letter the polarization received" },
+  { source = "nasa-earthdata-what-is-sar", quote = "Signals emitted in vertical (V) and received in horizontal (H) polarization would be indicated VH." },
+]
+
+[[section.sentence]]
+text = "Different surfaces change the wave in different ways, so comparing channels tells you something about the structure of what was imaged."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "Examining the signal strength from these different polarizations carries information about the structure of the imaged surface based on the following types of scattering: rough surface, volume, and double bounce." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "HH and VV are like-polarised (also called co-polarised): the wave is sent and received the same way."
+cite = [{ source = "nrcan-radar-basics", quote = "The first two polarization combinations are referred to as like-polarized because the transmit and receive polarizations are the same." }]
+
+[[section.sentence]]
+text = "HV and VH are cross-polarised: the wave is received in the other direction from the one it was sent in."
+cite = [{ source = "nrcan-radar-basics", quote = "The last two combinations are referred to as cross-polarized because the transmit and receive polarizations are opposite of one another." }]
+
+[[section.sentence]]
+text = "A single-polarised radar records one channel (usually HH or VV); a dual-polarised radar records two (such as HH and HV, or VV and VH); a fully polarimetric (quad) radar records all four."
+cite = [
+  { source = "nrcan-radar-polarimetry", quote = "single polarized - HH or VV (or possibly HV or VH)" },
+  { source = "nrcan-radar-polarimetry", quote = "dual polarized - HH and HV, VV and VH, or HH and VV" },
+  { source = "nrcan-radar-polarimetry", quote = "polarimetric - HH, VV, HV, and VH" },
+]
+
+[[section.sentence]]
+text = "Quad-polarisation is also called full polarisation; the radar switches between sending H and V and receives both every time, and the phase between channels is recorded too."
+cite = [
+  { source = "nasa-sar-handbook-ch2", quote = "In the latter, the sensor alternates between transmitting H- and V-polarized waveforms and receiving both H and V simultaneously, providing HH-, HV-, VH-, and VV-polarized imagery." },
+  { source = "nrcan-radar-polarimetry", quote = "Note that \"quadrature polarization\" and \"fully polarimetric\" can be used as synonyms for \"polarimetric\"." },
+  { source = "nrcan-radar-polarimetry", quote = "The relative phase between channels is measured in a polarimetric radar, and is a very important component of the measurement." },
+]
+
+[[section.sentence]]
+text = "Full polarisation costs something: more data and a narrower swath."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "All the target properties can be extracted from this mode, with an implication in terms of increased data rate and reduced swath." }]
+
+[[section.sentence]]
+text = "Compact or hybrid polarisation sends a circularly polarised wave and receives both H and V; ISRO notes it keeps a wider swath than full polarisation."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "In Hybrid polarimetry mode, transmission is in circular polarization and reception is simultaneous in both H and V polarizations." },
+  { source = "nrsc-eos-04-handbook", quote = "Wider swath than full polarization" },
+]
+
+[[section.sentence]]
+text = "Bare soil, rough water and other rough surfaces give their strongest return in VV."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "Rough surface scattering, such as that caused by bare soil or water, is most sensitive to VV scattering" }]
+
+[[section.sentence]]
+text = "Cross-polarised channels (VH or HV) mainly show volume scattering, the many bounces inside a tree canopy or crop, so they help separate vegetation from bare ground."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "Volume scattering caused by the leaves and branches in a forest canopy is most sensitive to cross-polarized data like VH or HV" },
+  { source = "nrsc-eos-04-handbook", quote = "Cross-polar return is mainly governed by volume scattering which depends on penetration through canopy/surface." },
+]
+
+[[section.sentence]]
+text = "HH is most sensitive to double bounce, such as from buildings, tree trunks and flooded vegetation."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "Double bounce scattering is caused by buildings, tree trunks, or inundated vegetation and is most sensitive to an HH polarized signal" },
+  { source = "nasa-sar-handbook-ch2", quote = "Double Bounce Scattering |SHH |>|SVV |>|SHV | or |SVH |" },
+]
+
+[[section.sentence]]
+text = "Co-polarised returns mainly come from the surface or the top of the canopy, and having both co- and cross-polarised data helps tell features apart."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Co-polar return is mainly affected by surface or canopy scattering." },
+  { source = "nrsc-eos-04-handbook", quote = "Provision of both co and cross polar data aids significantly in discrimination of features." },
+]
+
+[[section.sentence]]
+text = "ISRO's EOS-04 handbook adds a rule of thumb: VV serves ocean studies best and HH helps land studies."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "Ocean related studies are served best by VV-polarization and land related studies are aided by HH-polarization." }]
+
+[[section.sentence]]
+text = "Sentinel-1 is a dual-polarisation radar: it sends H or V and receives both. Its main mode over land uses VV and VH."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "It can transmit a signal in either horizontal (H) or vertical (V) polarisation, and then receive in both H and V polarisations." },
+  { source = "sentiwiki-s1-mission", quote = "The primary mode over land is IW, with VV+VH polarisation" },
+]
+
+[[section.sentence]]
+text = "EOS-04 can image in single, dual, circular (hybrid) or full polarisation, except that its spotlight mode has no full polarisation."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Quad (Full) polarization is not available for HRS mode." },
+  { source = "nrsc-eos-04-handbook", quote = "Medium Resolution scanSAR Mode (MRS): 33 m resolution, 160 km swath, Single, Dual, Circular/ Full-Pol." },
+]
+
+[[section.sentence]]
+text = "NISAR's S-band radar offers single (HH or VV), dual (HH/HV or VV/VH), compact (RH/RV) and quasi-quad modes; true quad polarisation is on the L-band radar only."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Single Pol (SP): HH or VV" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Compact Pol (CP): RH/RV" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Quasi-Quad Pol (QQP): HH/HV and VH/VV" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "It will operate in L- and S-band with Single, Dual, Circular, QQP, and Quad Polarization (LSAR only) combinations" },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Cross-polarised returns are weaker at higher frequencies, so polarimetry works best at lower bands such as P, L and C."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "So, higher the frequency poorer will be the return in cross-polarization." },
+  { source = "nrsc-eos-04-handbook", quote = "Hence, polarimetry is best suited in lower frequency bands like P, L and C." },
+]
+
+[[section.sentence]]
+text = "ESA lists uses of polarimetry with Sentinel-1's dual-polarisation C-band data including crop type mapping, forestry, wetlands, sea ice, oil spills and ship detection."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "agriculture: crop type identification, crop condition monitoring, soil moisture measurement." },
+  { source = "sentiwiki-s1-mission", quote = "forestry: biomass estimation, species identification and fire scar mapping." },
+  { source = "sentiwiki-s1-mission", quote = "hydrology: monitoring wetlands and snow cover." },
+  { source = "sentiwiki-s1-mission", quote = "oceanography: sea ice identification, coastal wind field measurement, oil spill detection." },
+  { source = "sentiwiki-s1-mission", quote = "security: ship detection and classification." },
+]
+
+[[read_more]]
+source = "nasa-earthdata-what-is-sar"
+what = "A short, clear explanation of H and V, the channel names and which scattering each channel favours."
+
+[[read_more]]
+source = "nrcan-radar-basics"
+what = "The Canadian tutorial's introduction to like- and cross-polarised channels with example images."
+
+[[read_more]]
+source = "nrcan-radar-polarimetry"
+what = "A deeper Canadian tutorial page on polarimetry: single, dual and fully polarimetric radars, scattering matrix and polarisation signatures."
+
+[[read_more]]
+source = "nasa-sar-handbook-ch2"
+what = "Table 2.2 of the NASA SAR Handbook: relative scattering strength by polarisation, with a worked example."
+
+[[read_more]]
+source = "sentiwiki-s1-mission"
+what = "ESA's description of Sentinel-1 dual polarisation and its applications."
+
+[[read_more]]
+source = "nrsc-eos-04-handbook"
+what = "ISRO's guidance on choosing polarisation, and EOS-04's single, dual, hybrid and full polarisation modes."

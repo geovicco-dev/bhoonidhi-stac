@@ -1,0 +1,89 @@
+id = "agriculture"
+kind = "use"
+title = "Crops and agriculture"
+summary = "Crop mapping, crop condition and yield estimates from satellite data, including India's own programmes."
+related_keywords = ["optical"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Satellite data help estimate how much land is under each crop, how well crops are growing and how much they may yield."
+cite = [{ source = "isro-agriculture-and-soil", quote = "Space data is used in addressing in many critical aspects, such as, crop area estimation, crop yield & production estimation, crop condition, deriving basic soil information, cropping system studies, experimental crop insurance, etc." }]
+
+[[section.sentence]]
+text = "India's FASAL programme makes several forecasts of crop production during each season, using satellite, weather and field data."
+cite = [
+  { source = "isro-agriculture-and-soil", quote = "In order to enhance the scope of this project, the FASAL (Forecasting Agricultural Output using Space, Agro-meteorology and Land based Observations) programme was conceptualized, by developing methodology for multiple in-season forecasts of crops at national scale." },
+  { source = "sac-agriculture", quote = "Subsequently a more inclusive model FASAL (Forecasting agricultural output using Space, Agro-meteorology and Land based observations) was initiated in 2007-08, and SAC entrusted with the responsibility of implementing Space technology based production forecast of crops and upgradation of the procedure with new data availability." },
+]
+
+[[section.sentence]]
+text = "The forecasts are now made operationally by the Mahalanobis National Crop Forecast Centre of the Ministry of Agriculture, set up in 2012."
+cite = [{ source = "isro-agriculture-and-soil", quote = "A centre named Mahalanobis National Crop Forecast Centre (MNCFC) was established by MoA&FW in New Delhi in April 2012, which operationally uses space-based observations, at national level, for pre-harvest multiple crop production forecasts of nine field crops." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "FASAL grew out of ISRO's earlier CAPE project (Crop Acreage and Production Estimation)."
+cite = [{ source = "isro-agriculture-and-soil", quote = "This led to the success of CAPE (Crop Acreage and Production Estimation) project, that was done with active participation of Ministry of Agriculture and Farmers’ Welfare (MoA&FW), towards forecasting of production of crops in selected regions." }]
+
+[[section.sentence]]
+text = "Production forecasts combine satellite estimates of crop area with yield estimates from weather or spectral indices."
+cite = [{ source = "isro-agriculture-and-soil", quote = "Remote Sensing based acreage and yield forecasts based on weather parameters or spectral indices are used to provide production forecasts." }]
+
+[[section.sentence]]
+text = "MNCFC also assesses horticultural crops at national level."
+cite = [{ source = "isro-agriculture-and-soil", quote = "The center is also actively involved in national level assessment of Horticultural crops and their coverage across the agro-climatic regions in the country." }]
+
+[[section.sentence]]
+text = "Machine learning on time series of Sentinel-1 radar and Sentinel-2 optical images is one way to classify crop types."
+cite = [{ source = "nasa-arset-crop-mapping-sar-optical", quote = "The training will also cover how to apply machine learning methods to classify crop type using a time series of Sentinel-1 & Sentinel-2 imagery." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Optical and radar data tell you different things: optical relates to the plants' chemistry (such as chlorophyll), radar to their structure and moisture, and radar works in any weather."
+cite = [
+  { source = "nasa-arset-crop-mapping-sar-optical", quote = "Optical data is related to the chemical properties of the vegetation, while radar data is related to vegetation structure and moisture." },
+  { source = "nasa-arset-crop-mapping-sar-optical", quote = "Radar can also image the Earth’s surface regardless of almost any type of weather condition." },
+]
+
+[[section.sentence]]
+text = "Field-level crop monitoring needs resolution of about 10 to 20 m and frequent revisits, as Sentinel-2 offers with a 5-day revisit."
+cite = [{ source = "copernicus-sentinel-2-agriculture", quote = "Its 10-20m spatial resolution, its 5-day revisit frequency, its global coverage and its compatibility to the Landsat missions offer new opportunities for regional to global agriculture monitoring." }]
+
+[[section.sentence]]
+text = "Sentinel-2's spectral bands, including three red edge bands, help separate crop types and measure leaf area, chlorophyll and leaf water."
+cite = [
+  { source = "esa-sentinel-2-plant-health", quote = "In fact, Sentinel-2 is the first optical Earth observation mission of its kind to include three bands in the ‘red edge’, which provide key information on vegetation state." },
+  { source = "esa-sentinel-2-plant-health", quote = "Sentinel-2 is designed to provide images that can be used to distinguish between different crop types as well as data on numerous plant indices, such as leaf area index, leaf chlorophyll content and leaf water content – all of which are essential to accurately monitor plant growth." },
+]
+
+[[section.sentence]]
+text = "In India, SAC has worked on using RISAT-1 C-band radar for crop forecasting, because radar sees through monsoon cloud."
+cite = [{ source = "sac-agriculture", quote = "One major work component identified under FASAL for 2012 is use of the new Indian C" }]
+
+[[read_more]]
+source = "isro-agriculture-and-soil"
+what = "ISRO's summary of how satellite data feed crop statistics in India, from CAPE to FASAL and MNCFC."
+
+[[read_more]]
+source = "sac-agriculture"
+what = "SAC's account of the crop forecasting work behind FASAL and its research on new crops and sensors."
+
+[[read_more]]
+source = "nasa-arset-crop-mapping-sar-optical"
+what = "A NASA training on crop mapping with radar and optical data, including crop-type classification with Sentinel-1 and Sentinel-2."
+
+[[read_more]]
+source = "copernicus-sentinel-2-agriculture"
+what = "Why Sentinel-2's resolution and revisit suit agriculture monitoring, and the Sen2-Agri project."
+
+[[read_more]]
+source = "esa-sentinel-2-plant-health"
+what = "How Sentinel-2's spectral bands, including red edge, support crop type and plant health monitoring."

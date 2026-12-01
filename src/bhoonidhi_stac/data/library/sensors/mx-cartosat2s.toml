@@ -1,0 +1,102 @@
+id = "mx-cartosat2s"
+title = "Multispectral camera on the CartoSat-2 series (CartoSat-2S)"
+kind = "optical"
+collections = ["cartosat-2s-mx-spot"]
+not_found = ["No ISRO or NRSC technical document gives the band edges of the multispectral camera.", "No ISRO or NRSC document gives a revisit time."]
+read_more = ["isro-cartosat-2-series-pslv-c34", "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", "isro-dos-space-in-parliament-monsoon-2017"]
+
+[summary]
+text = "The Cartosat-2 series satellites launched from 2016 (CartoSat-2S in this archive) carry a multispectral camera alongside their sub-metre panchromatic camera."
+cite = [
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "After its injection into a 505 km polar Sun Synchronous Orbit by PSLV-C34, the satellite was brought to operational configuration following which it will begin providing regular remote sensing services using Panchromatic and Multi-spectral cameras." },
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "Owner: ISRO" },
+  { source = "isro-dos-space-in-parliament-monsoon-2017", quote = "The Cartosat-2 series satellite provides high resolution images of earth's surface at sub-meter resolution (Black & White image) and at 2-meter resolution (4-band colored image) for large scale mapping applications." },
+  { source = "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", quote = "The 4-band MS records data of spectral resolutions in Blue (0.43 - 0.52 μm), Green (0.52 - 0.61 μm), Red (0.61 - 0.69 μm) and NIR (0.76 - 0.90 μm) in 4 separate bands." },
+]
+
+[instrument]
+name = "Multispectral camera (MX) of the Cartosat-2 series satellites (CartoSat-2S in Bhoonidhi)"
+acronym = "MX"
+operator = "ISRO"
+cite = [
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "After its injection into a 505 km polar Sun Synchronous Orbit by PSLV-C34, the satellite was brought to operational configuration following which it will begin providing regular remote sensing services using Panchromatic and Multi-spectral cameras." },
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "Owner: ISRO" },
+  { source = "isro-dos-space-in-parliament-monsoon-2017", quote = "The Cartosat-2 series satellite provides high resolution images of earth's surface at sub-meter resolution (Black & White image) and at 2-meter resolution (4-band colored image) for large scale mapping applications." },
+]
+
+[[band]]
+name = "Blue"
+min_um = 0.43
+max_um = 0.52
+resolution_m = 1.6
+cite = [
+  { source = "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", quote = "The 4-band MS records data of spectral resolutions in Blue (0.43 - 0.52 μm), Green (0.52 - 0.61 μm), Red (0.61 - 0.69 μm) and NIR (0.76 - 0.90 μm) in 4 separate bands." },
+  { source = "nrsc-cartosat-2s-sample-specs", quote = "Resolution: 1.6 mtrs" },
+  { source = "oscar-hrmx-cartosat-2c-f", quote = "0.43 - 0.52 µm" },
+]
+
+[[band]]
+name = "Green"
+min_um = 0.52
+max_um = 0.61
+resolution_m = 1.6
+cite = [
+  { source = "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", quote = "The 4-band MS records data of spectral resolutions in Blue (0.43 - 0.52 μm), Green (0.52 - 0.61 μm), Red (0.61 - 0.69 μm) and NIR (0.76 - 0.90 μm) in 4 separate bands." },
+  { source = "oscar-hrmx-cartosat-2c-f", quote = "0.52 - 0.61 µm" },
+]
+
+[[band]]
+name = "Red"
+min_um = 0.61
+max_um = 0.69
+resolution_m = 1.6
+cite = [
+  { source = "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", quote = "The 4-band MS records data of spectral resolutions in Blue (0.43 - 0.52 μm), Green (0.52 - 0.61 μm), Red (0.61 - 0.69 μm) and NIR (0.76 - 0.90 μm) in 4 separate bands." },
+  { source = "oscar-hrmx-cartosat-2c-f", quote = "0.61 - 0.69 µm" },
+]
+
+[[band]]
+name = "NIR"
+min_um = 0.76
+max_um = 0.9
+resolution_m = 1.6
+cite = [
+  { source = "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", quote = "The 4-band MS records data of spectral resolutions in Blue (0.43 - 0.52 μm), Green (0.52 - 0.61 μm), Red (0.61 - 0.69 μm) and NIR (0.76 - 0.90 μm) in 4 separate bands." },
+  { source = "oscar-hrmx-cartosat-2c-f", quote = "0.76 - 0.90 µm" },
+]
+
+[[swath]]
+text = "Swath, MX (Bhoonidhi product): 9 km."
+cite = [{ source = "nrsc-cartosat-2s-sample-specs", quote = "Swath: 9 X 9 km" }]
+
+[[swath]]
+text = "Swath, MX (WMO OSCAR, secondary): 10 km."
+cite = [{ source = "oscar-hrmx-cartosat-2c-f", quote = "Pushbroom, 10 km swath, steerable within a FoR of 400 km and along-track fore- and aft-" }]
+
+[revisit]
+text = "Scene-specific imaging by an agile satellite; no primary source gives a revisit figure. WMO OSCAR (secondary) gives a repeat for a selected scene of one week minimum."
+cite = [{ source = "oscar-pan-cartosat-2c-d", quote = "Depending on pointing strategy. Repeat cycle for a selected local scene: one week minimum, in daylight" }]
+
+[orbit]
+text = "Orbit: circular polar sun-synchronous, about 505 km up. Equator crossing, local time: 09:30."
+cite = [
+  { source = "isro-pslv-c34-cartosat-2-series-brochure", quote = "Orbit height 505 km" },
+  { source = "isro-pslv-c34-cartosat-2-series-brochure", quote = "Local time of Equator crossing 9:30 am" },
+  { source = "isro-pslv-c34-cartosat-2-series-brochure", quote = "Orbit type Circular polar Sun Synchronous" },
+]
+
+[[use]]
+text = "cartographic applications, urban and rural applications, coastal land use and regulation, utility management, land use maps, change detection, LIS and GIS applications"
+cite = [{ source = "isro-cartosat-2-series-pslv-c34", quote = "The imagery of Cartosat-2 series satellite will be useful cartographic applications, urban and rural applications, coastal land use and regulation, utility management like road network monitoring, water distribution, creation of land use maps, precision study, change detection to bring out geographical and manmade features and various other Land Information System (LIS) and Geographical Information System (GIS) applications." }]
+
+[[use]]
+text = "large scale mapping applications"
+cite = [{ source = "isro-dos-space-in-parliament-monsoon-2017", quote = "The Cartosat-2 series satellite provides high resolution images of earth's surface at sub-meter resolution (Black & White image) and at 2-meter resolution (4-band colored image) for large scale mapping applications." }]
+
+[[product]]
+meaning = "NRSC describes Cartosat-2S MX standard data products, 1.6 m, 9 x 9 km scenes, noting possible blur, noise, banding and band-to-band misregistration of up to about 0.8 pixel in undulating terrain; priced for non-government users."
+cite = [
+  { source = "nrsc-cartosat-2s-products-disclaimer", quote = "Disclaimer: Cartosat-2S MX Standard Data Products" },
+  { source = "nrsc-cartosat-2s-products-disclaimer", quote = "Localized band to band mis-registration (max: up to order of 0.8 pixels) may be observed in highly undulated terrain.(Ref Fig1)" },
+  { source = "nrsc-cartosat-2s-sample-specs", quote = "Resolution: 1.6 mtrs" },
+]

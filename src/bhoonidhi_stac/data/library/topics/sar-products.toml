@@ -1,0 +1,229 @@
+id = "sar-products"
+kind = "concept"
+title = "Radar products: SLC, GRD and the NISAR levels"
+summary = "What a Single Look Complex and a Ground Range Detected product are, and the NISAR products in radar and map geometry."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Raw radar echoes are not an image. They are processed in steps called levels: Level 0 is raw signal, Level 1 is a focused image in the radar's own geometry, and Level 2 is placed on a map grid."
+cite = [
+  { source = "jpl-nisar-gcov-product-specification-revf", quote = "Reconstructed, time-ordered unprocessed instrument data at original resolution, time ordered, all communications artifacts removed." },
+  { source = "jpl-nisar-gcov-product-specification-revf", quote = "Processed instrument data, focused to full resolution complex images or derived radar parameters including interferometric phase and pixel offsets, in native radar coordinates system." },
+  { source = "jpl-nisar-gcov-product-specification-revf", quote = "Focused radar imagery or derived radar parameters projected to a map coordinate system." },
+]
+
+[[section.sentence]]
+text = "Sentinel-1 Level-1 data come as two product types: Single Look Complex (SLC) and Ground Range Detected (GRD)."
+cite = [
+  { source = "esa-sentinel-1-product-definition-2-8", quote = "a) Slant Range, Single-Look Complex (SLC)" },
+  { source = "esa-sentinel-1-product-definition-2-8", quote = "b) Ground Range, Multi-Look, Detected (GRD)" },
+]
+
+[[section.sentence]]
+text = "An SLC keeps each pixel as a complex number, so it holds both the strength (amplitude) and the phase of the echo, in the radar's slant-range geometry. A GRD keeps only the strength, averaged to reduce speckle and laid out in ground range."
+cite = [
+  { source = "esa-sentinel-1-product-definition-2-8", quote = "Each image pixel is represented by a complex (I and Q) magnitude value and therefore contains both amplitude and phase information." },
+  { source = "sentiwiki-s1-processing", quote = "Pixel values represent detected amplitude. Phase information is lost." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Sentinel-1 SLC: focused SAR data in slant-range geometry, one look in each direction, with complex samples that preserve the phase."
+cite = [
+  { source = "sentiwiki-s1-processing", quote = "Level-1 Single Look Complex (SLC) products consist of focused SAR data, geo-referenced using orbit and attitude data from the satellite, and provided in slant-range geometry." },
+  { source = "sentiwiki-s1-processing", quote = "The products include a single look in each dimension using the full available signal bandwidth and complex samples (real and imaginary) preserving the phase information." },
+]
+
+[[section.sentence]]
+text = "Slant range is the radar's natural measuring direction: the line of sight from the radar to each object."
+cite = [{ source = "sentiwiki-s1-processing", quote = "Slant range is the natural radar range observation coordinate, defined as the line-of-sight from the radar to each reflecting object." }]
+
+[[section.sentence]]
+text = "A Sentinel-1 IW SLC holds one image per sub-swath and polarisation (three for single, six for dual polarisation), each made of bursts."
+cite = [
+  { source = "sentiwiki-s1-processing", quote = "IW, having three sub-swaths, has three images in single polarisation and six images for dual polarisation." },
+  { source = "sentiwiki-s1-processing", quote = "For IW and EW, each sub-swath consists of a series of bursts in azimuth." },
+]
+
+[[section.sentence]]
+text = "Sentinel-1 GRD: focused data that has been detected, multi-looked and projected to ground range on the WGS84 ellipsoid. Pixels are amplitude only."
+cite = [
+  { source = "sentiwiki-s1-processing", quote = "Level-1 Ground Range Detected (GRD) products consist of focused SAR data that has been detected, multi-looked and projected to ground range using the Earth ellipsoid model WGS84." },
+  { source = "sentiwiki-s1-processing", quote = "Pixel values represent detected amplitude. Phase information is lost." },
+]
+
+[[section.sentence]]
+text = "Multi-looking trades sharpness for smoothness: GRD pixels are roughly square with less speckle, but resolution is lower."
+cite = [
+  { source = "sentiwiki-s1-processing", quote = "The resulting product has approximately square resolution pixels and square pixel spacing with reduced speckle at a cost of reduced spatial resolution." },
+  { source = "esa-sentinel-1-product-definition-2-8", quote = "Multi-looking is a processing property that results in images with reduced speckle, but also with reduced resolution: the more looks the less speckle noise and the lower the resolution (see also definitions A1.3.1 to A.1.3.5)." },
+]
+
+[[section.sentence]]
+text = "In IW mode, the SLC has 2.3 m by 14.1 m pixel spacing in slant range, while the High Resolution GRD has 10 m by 10 m pixels at about 20 m by 22 m resolution."
+cite = [
+  { source = "sentiwiki-s1-products", quote = "| IW | SLC | - | 2.7x22 to | 2.3x14.1 | 1x1 | 1 |" },
+  { source = "sentiwiki-s1-products", quote = "| | GRD | HR | 20x22 | 10x10 | 5x1 | 4.4 |" },
+]
+
+[[section.sentence]]
+text = "A GRD is projected onto the WGS84 ellipsoid using a terrain height that changes along the track but stays constant across it."
+cite = [
+  { source = "sentiwiki-s1-processing", quote = "The ellipsoid projection of the GRD products is corrected using the terrain height specified in the product general annotation." },
+  { source = "sentiwiki-s1-processing", quote = "The terrain height used varies in azimuth and it is constant in range (For IW/EW modes only the terrain height of first subswath is considered)" },
+]
+
+[[section.sentence]]
+text = "NISAR's product levels, as ISRO defines them: Level-0 raw signal, Level-1 geo-tagged, Level-2 terrain geo-referenced, and Level-3/4 higher science products."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Level-0: Raw signal product" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Level-1: Geo-Tagged product" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Level-2: Terrain Geo-Referenced product" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Level-3/4: Higher Level Science/Information Products" },
+]
+
+[[section.sentence]]
+text = "RRSD (Level 0B): corrected, aligned radar pulse data, the starting point for all other products. The earlier raw telemetry (RRST, Level 0A) is not released to users."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "L0B product is corrected, aligned radar pulse data derived from the RRST products and used for further processing." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Except RRST (Level-0A) product, all products will be available to the users." },
+]
+
+[[section.sentence]]
+text = "RSLC (Level 1): the focused single look complex image in range-Doppler (radar) coordinates; every other NISAR product is made from it."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The L1 RSLC product contains focused SAR images in range-Doppler coordinates." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The RSLC product, which is used to derive other L1/L2 products, contains individual binary raster layers representing complex signal return for each polarization layer." },
+]
+
+[[section.sentence]]
+text = "RIFG (Level 1): a wrapped interferogram from two RSLCs, in radar coordinates, with a coherence layer, posted at 30 m."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The RIFG product contains a binary raster layer of complex numbers i.e., the wrapped interferogram; its phase represents the wrapped interferometric phase in radians." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Both the wrapped interferogram and the interferometric coherence magnitude are multi-looked to a nominal posting of 30 m on the ground." },
+  { source = "asf-nisar-products-overview", quote = "The Range-Doppler Interferogram (RIFG) product represents the ellipsoid height-corrected, wrapped interferogram generated from two RSLCs in range-Doppler coordinates." },
+]
+
+[[section.sentence]]
+text = "RUNW (Level 1): the unwrapped interferogram in radar coordinates, posted at 80 m, with coherence and an ionospheric correction layer."
+cite = [
+  { source = "asf-nisar-products-overview", quote = "The Range-Doppler Unwrapped Interferogram (RUNW) product represents the unwrapped, multi-looked differential interferogram generated from two RSLCs in range-Doppler coordinates." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The RUNW product is with a nominal posting of 80 meters on the ground irrespective of the slant range bandwidth (see Table 9-1)." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The RUNW product also includes an ionospheric phase screen layer and a layer quantifying its uncertainty." },
+]
+
+[[section.sentence]]
+text = "ROFF (Level 1): pixel offsets between two RSLCs found by matching patterns (speckle tracking), in radar coordinates, mainly for glaciers and ice sheets."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "ROFF product is defined as unfiltered and un-culled layers of pixel offsets in Range Doppler coordinates with different resolutions obtained from incoherent speckle tracking." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The ROFF product is primarily meant for cryosphere applications, and it is only generated for acquisitions over Antarctica, Greenland, and selected mountain glaciers and for certain bandwidth combinations." },
+]
+
+[[section.sentence]]
+text = "GSLC (Level 2): the single look complex image moved onto a map grid (UTM or polar stereographic), keeping phase so users can work with amplitude and phase directly on a map."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Single Look Complex SAR image on geocoded map coordinate system." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The GSLC product is a Level-2 product derived from the Level-1 RSLC product by geocoding the input RSLC into a geocoded map coordinate system such as UTM/ Polar stereographic projection system Annexure-4: Geocoded Product Grids." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "In NISAR Geocoded SLC (GSLC) products are being provided instead of Geocoded detected products, enabling users to perform amplitude as well as phase analysis directly on a geocoded grid." },
+]
+
+[[section.sentence]]
+text = "ISRO's GSLC products are terrain corrected (RTC) and given as gamma0, which differs from the NASA L-band GSLC described by the NISAR Data User Guide, which supplies look-up tables to convert to beta0, sigma0 or gamma0."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "For ISRO generated L&S Band products the GSLC products are RTC corrected products and are provided in the Gamma0 plane." },
+  { source = "asf-nisar-products-overview", quote = "2D LUTs provided to convert from digital numbers to beta-naught, sigma-naught, and gamma-naught" },
+]
+
+[[section.sentence]]
+text = "GUNW (Level 2): the unwrapped interferogram geocoded onto a map grid at 80 m, used mainly to measure ground displacement; made globally except over oceans."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The GUNW product is a L2 product derived from the RIFG and RUNW products by geocoding the unwrapped phase and its associated data layers (i.e., coherence magnitude, ionospheric phase screen) on a geographical grid at 80 m posting." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "GUNW prodcuts will be generated globally except oceans." },
+  { source = "asf-nisar-products-overview", quote = "The GUNW product primarily supports the solid earth requirement of ground surface displacement measurements." },
+]
+
+[[section.sentence]]
+text = "GCOV (Level 2): terrain-corrected backscatter for each polarisation channel (the polarimetric covariance matrix), as gamma0 on a map grid; the main product for vegetation, soil moisture, flooding and crops."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The GCOV product is a Level-2 product derived from the Level-1 Range Doppler Single Look Complex (RSLC) product providing terrain-corrected polarimetric covariance projected onto a predefined UTM or Polar stereographic system map grid Annexure-4: Geocoded Product Grids." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The diagonal terms of the polarimetric covariance matrix are real-valued, representing the radar backscatter associated with each polarimetric channel." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "To reduce the effect of the topography, an area-based radiometric terrain correction (RTC) is applied over the covariance terms, normalizing the backscatter coefficient beta0 to gamma0." },
+  { source = "asf-nisar-products-overview", quote = "The Geocoded Polarimetric Covariance Matrix (GCOV) product provides radiometrically terrain corrected SAR backscatter data to primarily support the NISAR ecosystem requirements of biomass estimation, soil moisture estimation, disturbance detection, inundation mapping, and crop area delineation." },
+]
+
+[[section.sentence]]
+text = "GOFF (Level 2): the ROFF pixel offsets geocoded onto a map grid at 80 m."
+cite = [{ source = "isro-nisar-data-product-format-v1-2-1", quote = "The GOFF product is a L2 product derived from the ROFF product by geocoding the pixel offsets layers and its associated data layers (i.e., SNR) on a geographical grid at 80 m posting." }]
+
+[[section.sentence]]
+text = "RIFG, RUNW, ROFF and GOFF are made only for Antarctica, Greenland and selected mountain glaciers; RSLC, GSLC, GCOV and GUNW are global."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "In Antarctica, green land and selected mountain glaciers, Level-1 InSAR and offset products will be generated (RIFG/RUNW/ROFF/GOFF)." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Radar Single L1 Global" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Geocoded Single L2 Global and all channels." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "GUNW prodcuts will be generated globally except oceans." },
+]
+
+[[section.sentence]]
+text = "Interferometric NISAR products pair each scene with the nearest compatible scene in time, normally 12 days (one orbit cycle) earlier."
+cite = [{ source = "isro-nisar-data-product-format-v1-2-1", quote = "Note: Nearest Pair are those scenes (Track-Frame) which has compatible mode acquired 12 days (1 cycles) apart." }]
+
+[[section.sentence]]
+text = "ISRO uses the same product names and definitions as NASA, so S-band and L-band products follow one scheme. Bhoonidhi distributes all eight S-band Level 1 and Level 2 products."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "To maintain harmonization, ISRO is having the same nomenclature and product definitions as described by NASA for L-Band products." },
+  { source = "nrsc-bhoonidhi-nisar-products", quote = "L1-RSLC (Range-Doppler Single Look Complex) L1-RIFG (Nearest-Time Interferogram) L1-ROFF (Range Doppler Pixel Offsets) L2-GSLC (Geocoded SLC) L1-RUNW (Nearest-Time Unwrapped Interferogram) L2-GOFF (Geocoded Pixel Offset Product) L2-GCOV (Geocoded Polarimetric Covariance Matrix) L2-GUNW (Geocoded Nearest-Time Unwrapped Interferogram)" },
+]
+
+[[section.sentence]]
+text = "NISAR products are HDF5 files."
+cite = [{ source = "isro-nisar-data-product-format-v1-2-1", quote = "This document provides details of the NISAR L&S Band Level-1 and Level-2 data products format in HDF-5 format." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Use SLC (Sentinel-1) or RSLC/GSLC (NISAR) when you need phase, for interferometry or polarimetric analysis; use GRD (Sentinel-1) or GCOV (NISAR) when you only need backscatter strength, for example for flood, crop or forest mapping."
+cite = [
+  { source = "sentiwiki-s1-applications", quote = "SLC products preserve the complex radar signal, including amplitude and phase information, which is essential for interferogram generation." },
+  { source = "sentiwiki-s1-applications", quote = "Ground Range Detected (GRD) products contain detected amplitude information but do not retain the complex phase required for conventional InSAR." },
+  { source = "asf-nisar-products-overview", quote = "The Geocoded Polarimetric Covariance Matrix (GCOV) product provides radiometrically terrain corrected SAR backscatter data to primarily support the NISAR ecosystem requirements of biomass estimation, soil moisture estimation, disturbance detection, inundation mapping, and crop area delineation." },
+]
+
+[[section.sentence]]
+text = "Level 2 NISAR products can be laid directly over a map; Level 1 products cannot."
+cite = [
+  { source = "asf-nisar-products-overview", quote = "Level 1 products are in natural radar coordinates, and cannot be directly overlaid on a map." },
+  { source = "asf-nisar-products-overview", quote = "Datasets from Level 2 products can be directly overlaid on a map and align with other geospatial data." },
+]
+
+[[read_more]]
+source = "sentiwiki-s1-processing"
+what = "ESA's definitions of Sentinel-1 SLC and GRD products and how they are processed."
+
+[[read_more]]
+source = "esa-sentinel-1-product-definition-2-8"
+what = "ESA's formal Sentinel-1 Product Definition: SLC and GRD types, resolution classes and multi-looking."
+
+[[read_more]]
+source = "sentiwiki-s1-products"
+what = "Sentinel-1 product family per mode with a resolution and pixel spacing table."
+
+[[read_more]]
+source = "isro-nisar-data-product-format-v1-2-1"
+what = "ISRO's NISAR L and S band Level-1 and Level-2 product format document: every product's definition, coverage and file layout."
+
+[[read_more]]
+source = "nrsc-bhoonidhi-nisar-products"
+what = "Bhoonidhi's NISAR S-band product release page: the products on offer, latency and calibration status."
+
+[[read_more]]
+source = "asf-nisar-products-overview"
+what = "The NISAR Data User Guide's plain overview of every product level and type, with a summary table."
