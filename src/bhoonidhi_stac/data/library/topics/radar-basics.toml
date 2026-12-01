@@ -1,0 +1,173 @@
+id = "radar-basics"
+kind = "concept"
+title = "Radar (SAR) basics"
+summary = "What synthetic aperture radar is, why it sees through cloud and at night, why calm water looks dark and buildings bright, and how the side-looking view distorts the image."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Synthetic aperture radar (SAR) is an active sensor: it sends out its own pulses of microwave energy and records how much of that energy comes back from the ground."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "Synthetic aperture radar (SAR) is a type of active data collection where an instrument sends out a pulse of energy and then records the amount of that energy reflected back after it interacts with Earth." },
+  { source = "sentiwiki-s1-mission", quote = "Unlike passive optical sensors that require the sun's illumination, an active SAR instrument transmits its own microwave signal to illuminate the Earth's surface at an angle." },
+]
+
+[[section.sentence]]
+text = "Because it brings its own illumination and uses microwaves, SAR can image the ground by day or night and through cloud."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "Copernicus Sentinel-1's C-band SAR active sensor can observe the Earth's surface at any time of the day or night, regardless of weather and environmental conditions." },
+  { source = "sentiwiki-s1-mission", quote = "SAR has the advantage of operating at wavelengths not impeded by cloud cover or lack of illumination." },
+  { source = "nasa-sar-handbook-ch2", quote = "These capabilities are advantageous for many surveillance applications, allowing for regular mapping of areas affected by heavy cloud cover, persistent rain, or extended darkness." },
+]
+
+[[section.sentence]]
+text = "The word 'synthetic' means the satellite combines many echoes recorded as it moves along its orbit, so that a short antenna behaves like a very long one and gives a sharper image."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "In this concept, a sequence of acquisitions from a shorter antenna are combined to simulate a much larger antenna, thus providing higher resolution data." },
+  { source = "nrcan-radar-viewing-geometry", quote = "Therefore, we need to use synthetic aperture radar to synthesize a long antenna to achieve fine azimuth resolution." },
+]
+
+[[section.sentence]]
+text = "How bright a place looks in a radar image depends on how much of the transmitted energy is scattered back to the radar, which is called backscatter."
+cite = [
+  { source = "nrcan-radar-target-interaction", quote = "The brightness of features in a radar image is dependent on the portion of the transmitted energy that is returned back to the radar from targets on the surface." },
+  { source = "sentiwiki-s1-mission", quote = "SAR actively transmits microwave signals towards the Earth and receives a portion of transmitted energy as backscatter from the ground." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "An imaging radar looks to the side, not straight down: the beam is sent out at right angles to the flight direction and lights up a strip (the swath) that is offset from the point directly below the satellite."
+cite = [
+  { source = "nrcan-radar-viewing-geometry", quote = "The microwave beam is transmitted obliquely at right angles to the direction of flight illuminating a swath (C) which is offset from nadir." },
+  { source = "nrcan-radar-basics", quote = "The radar beam illuminates the surface obliquely at a right angle to the motion of the platform." },
+]
+
+[[section.sentence]]
+text = "The radar measures the distance along its line of sight to each point (the slant range); projecting that onto the ground gives the ground range."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "This distance is the slant range, which can be projected on the ground representing the ground range." },
+  { source = "nrcan-radar-viewing-geometry", quote = "The ground range distance (D) is the true horizontal distance along the ground corresponding to each point measured in slant range." },
+]
+
+[[section.sentence]]
+text = "The along-track direction is called azimuth and the across-track direction is called range."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "The flight direction is also referred to as the along-track or azimuth direction, and the direction perpendicular to the flight path is the across-track or range direction." }]
+
+[[section.sentence]]
+text = "The incidence angle is the angle at which the radar beam meets the ground; it grows from the near edge of the swath to the far edge."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "The angle between the radar beam center and the normal to the local topography is the incidence angle." },
+  { source = "nrcan-radar-viewing-geometry", quote = "The incidence angle is the angle between the radar beam and ground surface (A) which increases, moving across the swath from near to far range." },
+]
+
+[[section.sentence]]
+text = "Smooth surfaces such as calm water act like a mirror and bounce the radar energy away from the sensor, so they look dark."
+cite = [
+  { source = "nrcan-radar-target-interaction", quote = "This results in smooth surfaces appearing as darker toned areas on an image." },
+  { source = "sentiwiki-s1-mission", quote = "Flat surfaces reflect the signal away resulting in a dark feature." },
+  { source = "nrcan-radar-target-interaction", quote = "Areas where the water has risen above the height of the crops will likely appear dark in tone, as the water acts as a specular reflector bouncing the energy away from the radar sensor." },
+]
+
+[[section.sentence]]
+text = "Rough surfaces scatter energy in many directions, so more of it returns to the radar and they look brighter."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "Rough surfaces will scatter the energy and return a significant amount back to the antenna resulting in a bright feature." },
+  { source = "nrcan-radar-target-interaction", quote = "Thus, rough surfaces will appear lighter in tone on an image." },
+]
+
+[[section.sentence]]
+text = "Buildings look very bright because walls and the ground form right-angle corners that send the energy straight back to the radar (double bounce)."
+cite = [
+  { source = "nrcan-radar-target-interaction", quote = "In all cases, corner reflectors show up as very bright targets in an image, such as the buildings and other man-made structures in this radar image of a city." },
+  { source = "nasa-earthdata-what-is-sar", quote = "Double bounce scattering is caused by buildings, tree trunks, or inundated vegetation and is most sensitive to an HH polarized signal" },
+]
+
+[[section.sentence]]
+text = "Wetter soil and vegetation usually look brighter, because water changes how the surface reflects microwaves."
+cite = [
+  { source = "nrcan-radar-target-interaction", quote = "Generally, reflectivity (and image brightness) increases with increased moisture content." },
+  { source = "sentiwiki-s1-mission", quote = "Therefore, the presence of moisture in soil and vegetation results in significant reflectivity." },
+]
+
+[[section.sentence]]
+text = "Foreshortening: a slope facing the radar appears squeezed, because the beam reaches its base before its top."
+cite = [{ source = "nrcan-radar-image-distortions", quote = "When the radar beam reaches the base of a tall feature tilted towards the radar (e.g. a mountain) before it reaches the top foreshortening will occur." }]
+
+[[section.sentence]]
+text = "Layover: on steep slopes facing the radar, the top of a hill or building is imaged before its base, so the top appears displaced towards the radar."
+cite = [{ source = "nrcan-radar-image-distortions", quote = "Layover occurs when the radar beam reaches the top of a tall feature (B) before it reaches the base (A)." }]
+
+[[section.sentence]]
+text = "Radar shadow: slopes facing away from the radar may get no energy at all, so they appear black and hold no information."
+cite = [
+  { source = "nrcan-radar-image-distortions", quote = "Radar shadow occurs when the radar beam is not able to illuminate the ground surface." },
+  { source = "nrcan-radar-image-distortions", quote = "Red surfaces are completely in shadow. Black areas in image are shadowed and contain no information." },
+]
+
+[[section.sentence]]
+text = "A steeper look reduces shadow but increases foreshortening and layover, and a shallower look does the opposite, so these effects cannot all be removed at once."
+cite = [{ source = "nasa-sar-handbook-ch2", quote = "Hence, topography-related image distortions cannot be entirely removed, and image acquisitions from more than one vantage point may be necessary to jointly minimize all three imaging effects." }]
+
+[[section.sentence]]
+text = "Speckle is the grainy 'salt and pepper' texture in every radar image; it comes from many small echoes within each pixel adding up and cancelling out."
+cite = [
+  { source = "nrcan-radar-image-properties", quote = "Speckle appears as a grainy \"salt and pepper\" texture in an image." },
+  { source = "nrcan-radar-image-properties", quote = "This is caused by random constructive and destructive interference from the multiple scattering returns that will occur within each resolution cell." },
+]
+
+[[section.sentence]]
+text = "Speckle is not random noise: it repeats if the acquisition conditions are identical."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "Speckle can be reproduced if the acquisition conditions are identical, while noise is random in nature." }]
+
+[[section.sentence]]
+text = "Speckle can be reduced by multi-looking (averaging several looks) or by filtering, but both make the image less sharp."
+cite = [
+  { source = "nrcan-radar-image-properties", quote = "Both multi-look processing and spatial filtering reduce speckle at the expense of resolution, since they both essentially smooth the image." },
+  { source = "nasa-earthdata-what-is-sar", quote = "Speckle is removed by multi-looking." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "An active microwave sensor such as SAR is the right tool where cloud, rain or darkness block optical cameras, for example for monsoon floods."
+cite = [{ source = "nasa-sar-handbook-ch2", quote = "These capabilities are advantageous for many surveillance applications, allowing for regular mapping of areas affected by heavy cloud cover, persistent rain, or extended darkness." }]
+
+[[section.sentence]]
+text = "The radars in this archive are C-band (Sentinel-1 at 5.405 GHz, EOS-04 at 5.4 GHz and RISAT-1 at 5.35 GHz) and S-band (NISAR's S-band radar, about 9.4 cm wavelength, and NovaSAR-1)."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "Centre frequency 5.405 GHz (corresponding to a wavelength of ~5.55 cm)" },
+  { source = "nrsc-eos-04-handbook", quote = "The EOS-04 SAR operates in C-band at a frequency of 5.4 GHz." },
+  { source = "nrsc-eos-04-handbook", quote = "Initially, SAR payload of EOS-04 was configured in C-Band at a frequency of 5.35 GHz, similar to that of RISAT-1." },
+  { source = "nasa-nisar-mission", quote = "L-band SAR (24 cm wavelength) and S-band SAR (9.4 cm wavelength)" },
+]
+
+[[read_more]]
+source = "nasa-earthdata-what-is-sar"
+what = "NASA's plain-language introduction to SAR: geometry, wavelength bands, polarisation, speckle and InSAR."
+
+[[read_more]]
+source = "nrcan-radar-basics"
+what = "The Canadian tutorial's introduction to how a radar works, its bands and its polarisations."
+
+[[read_more]]
+source = "nrcan-radar-image-distortions"
+what = "Clear diagrams of foreshortening, layover and radar shadow."
+
+[[read_more]]
+source = "nrcan-radar-target-interaction"
+what = "Why surfaces look bright or dark: roughness, local incidence angle, corner reflectors and moisture."
+
+[[read_more]]
+source = "nrcan-radar-image-properties"
+what = "Speckle, multi-looking, slant to ground range conversion and calibration."
+
+[[read_more]]
+source = "nasa-sar-handbook-ch2"
+what = "A longer, deeper chapter of the NASA SAR Handbook on SAR principles and image interpretation."

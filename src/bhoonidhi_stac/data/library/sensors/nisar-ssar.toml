@@ -1,0 +1,189 @@
+id = "nisar-ssar"
+title = "S-band SAR on NISAR"
+kind = "radar"
+collections = ["nisar-ssar"]
+not_found = ["No ISRO or NASA source states the bit depth of the S-SAR raw data."]
+read_more = ["isro-nisar-data-product-format-v1-2-1", "nrsc-bhoonidhi-nisar-portal", "isro-nisar-s-band-products-release"]
+
+[summary]
+text = "NISAR is a joint NASA and ISRO radar mission with two radars, an L-band radar from NASA and an S-band radar from ISRO; this archive holds the S-band radar's products, which image the ground by day or night and through cloud."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "NASA-ISRO SAR (NISAR) is a joint L & S Band SAR mission in which S-Band SAR instrument is developed by ISRO while NASA has developed L-Band SAR instrument." },
+  { source = "nrsc-bhoonidhi-nisar-products", quote = "NISAR is the world's first spaceborne SAR mission employing dual-frequency radar instrumentation, comprising NASA's L-band SAR and ISRO's S-band SAR" },
+  { source = "isro-nisar-mission-home", quote = "Dual Frequency (L & S-Band) Synthetic Aperture Radar (SAR). L-band SAR (NASA); S-band SAR (SAC-ISRO)" },
+  { source = "isro-nisar-s-band-products-release", quote = "ISRO has released the NISAR S-Band SAR daily processed data products through Bhoonidhi, ISRO'S EO data dissemination hub" },
+  { source = "isro-nisar-s-band-products-release", quote = "The portal serves as the primary distribution platform for NISAR S-band data products" },
+  { source = "nasa-nisar-mission", quote = "S-band data (and L-band data from the same acquisitions), are available through ISRO's Bhoonidhi portal" },
+  { source = "jpl-nisar-science-users-handbook-2ed", quote = "ISRO manages all S-band" },
+  { source = "jpl-nisar-science-users-handbook-2ed", quote = "The ISRO NRSC will process and distribute the" },
+  { source = "nasa-nisar-mission-overview", quote = "Unlike optical sensors, SAR can collect observations regardless of cloud cover or sunlight conditions, enabling consistent monitoring of Earth's surface day or night and through most weather conditions." },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "All weather day-night imaging with SAR" },
+]
+
+[instrument]
+name = "S-band Synthetic Aperture Radar (S-SAR) on NASA-ISRO SAR (NISAR)"
+acronym = "SSAR (S-SAR)"
+operator = "ISRO (S-band SAR, spacecraft, launch and satellite operations); NASA/JPL (L-band SAR). The Bhoonidhi archive collection holds the ISRO S-band SAR products."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "NASA-ISRO SAR (NISAR) is a joint L & S Band SAR mission in which S-Band SAR instrument is developed by ISRO while NASA has developed L-Band SAR instrument." },
+  { source = "nrsc-bhoonidhi-nisar-products", quote = "NISAR is the world's first spaceborne SAR mission employing dual-frequency radar instrumentation, comprising NASA's L-band SAR and ISRO's S-band SAR" },
+  { source = "isro-nisar-mission-home", quote = "Dual Frequency (L & S-Band) Synthetic Aperture Radar (SAR). L-band SAR (NASA); S-band SAR (SAC-ISRO)" },
+  { source = "isro-nisar-s-band-products-release", quote = "ISRO has released the NISAR S-Band SAR daily processed data products through Bhoonidhi, ISRO'S EO data dissemination hub" },
+  { source = "isro-nisar-s-band-products-release", quote = "The portal serves as the primary distribution platform for NISAR S-band data products" },
+  { source = "nasa-nisar-mission", quote = "S-band data (and L-band data from the same acquisitions), are available through ISRO's Bhoonidhi portal" },
+  { source = "jpl-nisar-science-users-handbook-2ed", quote = "ISRO manages all S-band" },
+  { source = "jpl-nisar-science-users-handbook-2ed", quote = "The ISRO NRSC will process and distribute the" },
+]
+
+[radar]
+frequency_band = "S"
+center_frequency_ghz = 3.2
+wavelength_cm = 9.4
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Frequency 3.2 GHz ± 37.5 MHz 1.2575 GHz ± 40 MHz" },
+  { source = "jpl-nisar-science-users-handbook-2ed", quote = "Radar Center Frequency S-band 3200 MHz; L-band 1260 MHz; simultaneous operations possible" },
+  { source = "nasa-nisar-mission-overview", quote = "Dual-frequency Synthetic Aperture Radar (SAR): L-band (24-cm wavelength) and S-band (9.4-cm wavelength)" },
+  { source = "nasa-earthdata-s-sar", quote = "operates at a wavelength of 9.4 cm" },
+  { source = "ceos-instrument-1665-sar-parameters", quote = "\"waveband\":\"S-Band\",\"centre_frequency_ghz\":3.2" },
+]
+
+[[radar.mode]]
+name = "SweepSAR stripmap (single swath; S-band range bandwidths 10, 25, 37.5 and 75 MHz)"
+collections = ["nisar-ssar"]
+resolution = "7 m azimuth; 3 m to 24 m slant range depending on bandwidth (ISRO). RSLC posting and resolution for S-band: about 15 x 6 m (10 MHz), 6 x 6 m (25 MHz), 4 x 6 m (37.5 MHz), 2 x 6 m (75 MHz) range x azimuth."
+swath = "> 240 km"
+polarisation_note = "Single Pol (SP): HH or VV; Dual Pol (DP): HH/HV or VV/VH; Compact Pol (CP): RH/RV; Quasi-Quad Pol (QQP): HH/HV and VH/VV"
+incidence = "33 to 47 degrees"
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Spatial 7m (Az.); 3m-24m (Slant-Ra) 7m (Az.); 3m-48m (Slant-Ra) Resolution" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Swath Width > 240 Km > 240 Km (except for 80MHz BW- Half swath)" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Incidence 33° – 47° 33° – 47°" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Available 10 MHz, 25 MHz, 37.5 MHz, 75 5 MHz, 20 MHz, 40 MHz, 80 MHz" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Available Single Pol (SP): HH or VV SP: HH or VV Polarimetric Modes Dual Pol (DP): HH/HV or DP: HH/HV or VV/VH" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Quasi-Quad Pol (QQP): HH/HV and VH/VV Quasi Dual: HH/VV" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "13.89 10 10.8*5 ~15*6" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "83.33 75 1.8*5 ~2*6" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "It will operate in L- and S-band with Single, Dual, Circular, QQP, and Quad Polarization (LSAR only) combinations" },
+  { source = "nasa-nisar-mission-overview", quote = "Spatial Resolution 3–10 m, depending on acquisition mode" },
+  { source = "nasa-earthdata-s-sar", quote = "7m (azimuth) x 3m-48m (range)" },
+  { source = "ceos-instrument-1665", quote = "\"spatial_resolution_description\":\"6m (Azimuth), 2-25 m (Slant Range)\"" },
+]
+
+[[swath]]
+text = "Swath, S-SAR SweepSAR: > 240 (ISRO); about 240 (ISRO release page, NASA); 242 to 244 km on the Bhoonidhi NISAR portal."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Swath Width > 240 Km > 240 Km (except for 80MHz BW- Half swath)" },
+  { source = "isro-nisar-s-band-products-release", quote = "wide-swath (~240 km) and high-resolution imaging" },
+  { source = "nasa-nisar-mission-overview", quote = "SAR Swath Width 240 km" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "Given the width of the swath (~244 km)" },
+]
+
+[revisit]
+text = "Repeat cycle: 12 days. Revisit: about 6 on average using ascending and descending passes (NASA statement for the mission). S-band is not acquired globally: NASA states that S-band observations are made over India and selected areas or cal/val sites around the world."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Repeat Cycle 12 days" },
+  { source = "nasa-nisar-mission-overview", quote = "NISAR will observe Earth's land and ice-covered surfaces globally with 12-day regularity on ascending and descending passes, sampling Earth on average every 6 days for a baseline 3-year mission." },
+  { source = "nasa-nisar-mission-overview", quote = "S-band: Observations over India and selected calibration/validation (Cal/Val) sites around the world." },
+  { source = "isro-nisar-s-band-products-release", quote = "This data comprises of S band SAR collections over Indian land mass along with global locations spanning across diverse NISAR science themes." },
+]
+
+[orbit]
+text = "Orbit: Sun-synchronous, near-polar, circular (inclination about 98.4 degrees), left looking, about 747 km up. Equator crossing, local time: 6 AM / 6 PM."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Orbit 747 km with 98° inclination" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Time of Nodal 6 AM / 6 PM &" },
+  { source = "isro-nisar-mission-home", quote = "Orbit Sun synchronous, Polar (6PM) Orbit altitude 747 km – Circular Inclination 98.405 deg" },
+  { source = "nasa-nisar-mission-overview", quote = "Orbit Altitude 747 km" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "GSLV-F16 will inject the NISAR satellite into a 743 km Sun-synchronous orbit with an inclination of 98.40" },
+]
+
+[[use]]
+text = "coastal bathymetry and ocean winds, geology, coastal shoreline studies, polar regions (S-band specific)"
+cite = [{ source = "nasa-earthdata-s-sar", quote = "The S-band SAR is used to produce data for science areas of interest to India that are above and beyond the NASA requirements, including coastal bathymetry (depth of water) and ocean winds, geology, and coastal shoreline studies." }]
+
+[[use]]
+text = "agricultural monitoring and characterization, landslide studies, Himalayan glacier studies, soil moisture, coastal processes, coastal winds, monitoring hazards"
+cite = [{ source = "nrsc-bhoonidhi-nisar-portal", quote = "agricultural monitoring and characterization, landslide studies, Himalayan glacier studies, soil moisture, coastal processes, coastal winds, and monitoring hazards" }]
+
+[[use]]
+text = "monitor annual changes in bathymetry along deltaic regions, shoreline erosion and accretion, sea ice near India's Antarctic stations, marine oil spills"
+cite = [{ source = "isro-nisar-satellite", quote = "NISAR will acquire data over the Indian Coasts and monitor annual changes in the bathymetry along the deltaic regions. The shoreline and the erosion accretion also will be monitored." }]
+
+[[use]]
+text = "land and ice deformation, land ecosystems, woody biomass, crops, wetlands, ice sheets, sea ice and glaciers"
+cite = [{ source = "isro-nisar-mission-home", quote = "NISAR mission's primary objectives are to study land & ice deformation, land ecosystems, and oceanic regions in areas of common interest to the US and Indian science communities." }]
+
+[[product]]
+product = "RSLC"
+meaning = "Level-1 Range-Doppler Single Look Complex: the focused SAR image in radar (range-Doppler) coordinates, stored as complex numbers with beta-naught calibration, used as the input to all other Level-1 and Level-2 products."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "RSLC product contains the focused SAR images in range-doppler coordinates. RSLC is an input to all other Level-1 and Level-2 products." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "In NISAR RSLC products, images for different polarizations are available as Beta-Naught (Beta0) images." },
+  { source = "isro-nisar-s-band-products-release", quote = "L1-RSLC: Range-Doppler Single Look Complex" },
+]
+
+[[product]]
+product = "RIFG"
+meaning = "Level-1 Range-Doppler Wrapped Interferogram: a multi-looked interferogram formed from two RSLCs (the current scene and the nearest-in-time compatible scene, normally 12 days earlier), in the radar geometry of the earlier scene, with ellipsoid and topographic phase removed; phase is still wrapped. Mainly for grounding lines; generated for Antarctica, Greenland and selected mountain glaciers."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The RIFG product represents the topographic and ellipsoid flattened wrapped interferogram generated from two L1 range-Doppler Single Look Complex (RSLC) products" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The RIFG product is primarily meant for detecting grounding lines" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Nearest Pair are those scenes (Track-Frame) which has compatible mode acquired 12 days (1 cycles) apart." },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "L1-RIFG Nearest-Time Interferogram Multi-looked flattened (WGS84 ellipsoid) interferogram with topographic fringes in range-Doppler coordinates." },
+]
+
+[[product]]
+product = "RUNW"
+meaning = "Level-1 Range-Doppler Unwrapped Interferogram: the nearest-time interferogram after phase unwrapping, multi-looked and in radar coordinates."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The RUNW product represents the unwrapped, ellipsoid- and topography-flattened, multi- looked interferogram generated from two L1 Range Doppler Single Look Complex (RSLC) products" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "L1-RUNW Nearest-Time Unwrapped Interferogram Multi-looked, unwrapped differential Interferogram in Range-Doppler coordinates." },
+]
+
+[[product]]
+product = "ROFF"
+meaning = "Level-1 Range-Doppler Pixel Offsets: layers of pixel offsets between two dates, measured by incoherent cross-correlation in radar coordinates, used for large surface motions (for example glaciers)."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The ROFF product contains a collection of dense pixel offsets layers obtained from applying incoherent cross-correlation on a pair of coarsely coregistered Level-1 Range Doppler Single Look Complex (RSLC) products" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "L1-ROFF Range Doppler Pixel Offsets Unfiltered layers of pixel offsets in Range Doppler coordinates with different resolutions obtained from incoherent cross correlation." },
+]
+
+[[product]]
+product = "GSLC"
+meaning = "Level-2 Geocoded Single Look Complex: the RSLC resampled onto a map grid (UTM or polar stereographic) using a DEM and orbit data, keeping amplitude and phase; image layers are radiometrically terrain corrected gamma-naught."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Single Look Complex SAR image on geocoded map coordinate system." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "NISAR GSLC product is a radiometric terrain corrected (RTC) Level 2 product derived from the Level-1 RSLC product by geocoding the input RSLC into a geocoded map coordinate system such as UTM/ Polar stereographic projection system." },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "L2-GSLC Geocoded SLC Geocoded L1 SLC product using the MOE (Medium Orbit Ephemeris) state vectors and a DEM" },
+]
+
+[[product]]
+product = "GUNW"
+meaning = "Level-2 Geocoded Unwrapped Interferogram: the unwrapped nearest-time interferogram with coherence and ionospheric phase layers, geocoded with orbit and DEM onto a UTM or polar stereographic grid at 80 m posting; generated globally except over oceans."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The GUNW product is a L2 product derived from the RIFG and RUNW products by geocoding the unwrapped phase and its associated data layers (i.e., coherence magnitude, ionospheric phase screen) on a geographical grid at 80 m posting." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "GUNW prodcuts will be generated globally except oceans." },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "L2-GUNW Geocoded Nearest-Time Unwrapped Interferogram Geocoded multi-looked unwrapped differential Interferogram. Same as UNW but resampled onto a UTM / UPS grid" },
+]
+
+[[product]]
+product = "GCOV"
+meaning = "Level-2 Geocoded Polarimetric Covariance: multi-looked polarimetric covariance matrix (1, 3 or 6 layers) on a map grid, radiometrically terrain corrected; the real (diagonal) layers are backscatter power as gamma-naught, with a layer to convert to sigma-naught."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The GCOV product is a Level-2 product derived from the Level-1 Range Doppler Single Look Complex (RSLC) product providing terrain-corrected polarimetric covariance projected onto a predefined UTM or Polar stereographic system map grid" },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The real layers contain the power for each polarization and hence they are representing the absolute Gamma0 for each pixel" },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "L2-GCOV Geocoded Polarimetric Covariance Matrix Geocoded polarimetric covariance matrix (1, 3, or 6 layers) using the MOE state vectors and a DEM" },
+]
+
+[[product]]
+product = "GOFF"
+meaning = "Level-2 Geocoded Pixel Offsets: the ROFF pixel-offset layers (from incoherent cross-correlation between two dates) and their SNR, geocoded onto a UTM or polar stereographic grid at 80 m posting; generated for Antarctica, Greenland and selected mountain glaciers."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "The GOFF product is a L2 product derived from the ROFF product by geocoding the pixel offsets layers and its associated data layers (i.e., SNR) on a geographical grid at 80 m posting." },
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "In Antarctica, green land and selected mountain glaciers, Level-1 InSAR and offset products will be generated (RIFG/RUNW/ROFF/GOFF)." },
+  { source = "nrsc-bhoonidhi-nisar-portal", quote = "L2-GOFF Geocoded Pixel Offset Product Unfiltered layers of pixel offsets with different resolutions obtained from incoherent cross correlation and geocoded on map coordinate system." },
+]
+
+[[note]]
+text = "NASA's NISAR page says the L-band data from the same acquisitions are also available through Bhoonidhi; the NISAR products this catalogue lists are the S-band ones."
+cite = [{ source = "nasa-nisar-mission", quote = "S-band data (and L-band data from the same acquisitions), are available through ISRO's Bhoonidhi portal" }]

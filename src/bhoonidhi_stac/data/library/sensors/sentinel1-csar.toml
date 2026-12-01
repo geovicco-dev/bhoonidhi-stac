@@ -1,0 +1,117 @@
+id = "sentinel1-csar"
+title = "C-band SAR on Sentinel-1"
+kind = "radar"
+collections = ["sentinel-1a-sar-iw", "sentinel-1b-sar-iw", "sentinel-1c-sar-iw", "sentinel-1d-sar-iw"]
+read_more = ["sentiwiki-s1-mission", "esa-sentinel-1-facts-and-figures", "sentiwiki-s1-products"]
+
+[summary]
+text = "Sentinel-1 is the radar mission of Europe's Copernicus programme: its C-band synthetic aperture radar sends out its own microwave signal, so it can image the ground by day or night and whatever the weather."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "The Sentinel-1 mission is the European Radar Observatory for the Copernicus joint initiative of the European Commission (EC) and the European Space Agency (ESA)." },
+  { source = "sentiwiki-s1-mission", quote = "The C-SAR instrument is designed and developed by EADS Astrium GmbH of Germany." },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Mission: Developed, operated and managed by various ESA establishments" },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Launch: Sentinel-1A on 3 April 2014 (ended in June 2026)" },
+  { source = "sentiwiki-s1-mission", quote = "Unlike passive optical sensors that require the sun's illumination, an active SAR instrument transmits its own microwave signal to illuminate the Earth's surface at an angle." },
+  { source = "sentiwiki-s1-mission", quote = "Copernicus Sentinel-1's C-band SAR active sensor can observe the Earth's surface at any time of the day or night, regardless of weather and environmental conditions." },
+]
+
+[instrument]
+name = "C-band Synthetic Aperture Radar (C-SAR)"
+acronym = "C-SAR"
+operator = "ESA, for the Copernicus programme of the European Commission and ESA"
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "The Sentinel-1 mission is the European Radar Observatory for the Copernicus joint initiative of the European Commission (EC) and the European Space Agency (ESA)." },
+  { source = "sentiwiki-s1-mission", quote = "The C-SAR instrument is designed and developed by EADS Astrium GmbH of Germany." },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Mission: Developed, operated and managed by various ESA establishments" },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Launch: Sentinel-1A on 3 April 2014 (ended in June 2026)" },
+]
+
+[radar]
+frequency_band = "C"
+center_frequency_ghz = 5.405
+wavelength_cm = 5.55
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "Centre frequency 5.405 GHz (corresponding to a wavelength of ~5.55 cm)" },
+  { source = "sentiwiki-s1-mission", quote = "Polarisation HH+HV, VV+VH, VV, HH" },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Instrument: C-band synthetic aperture radar (SAR) at 5.405 GHz" },
+]
+
+[[radar.mode]]
+name = "Interferometric Wide swath (IW)"
+collections = ["sentinel-1a-sar-iw", "sentinel-1b-sar-iw", "sentinel-1c-sar-iw", "sentinel-1d-sar-iw"]
+short = "IW"
+resolution = "5 x 20 (single look, range x azimuth); IW GRD High Resolution product: 20 x 22 m resolution at 10 x 10 m pixel spacing; IW SLC: 2.7 x 22 to 3.5 x 22 m"
+swath = "250 km"
+polarisation_note = "HH+HV; VV+VH; HH; VV"
+incidence = "29.1 to 46.0 degrees"
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "It acquires data with a 250 km swath at 5 m by 20 m spatial resolution (single look). IW mode captures three sub-swaths using Terrain Observation with Progressive Scans SAR (TOPSAR)." },
+  { source = "sentiwiki-s1-mission", quote = "| Incidence angle range | 29.1° - 46.0° |" },
+  { source = "sentiwiki-s1-mission", quote = "The primary mode over land is IW, with VV+VH polarisation" },
+  { source = "sentiwiki-s1-mission", quote = "SM, IW and EW products are available in single (HH or VV) or dual polarisation (HH+HV or VV+VH)." },
+  { source = "sentiwiki-s1-mission", quote = "HH-HV or HH polarization for the monitoring of polar environments, sea-ice zones" },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Operational modes: Interferometric wide-swath mode at 250 km and 5×20 m spatial resolution" },
+  { source = "sentiwiki-s1-products", quote = "| | GRD | HR | 20x22 | 10x10 | 5x1 | 4.4 |" },
+  { source = "sentiwiki-s1-products", quote = "| IW | SLC | - | 2.7x22 to | 2.3x14.1 | 1x1 | 1 |" },
+]
+
+[[swath]]
+text = "Swath, IW: 250 km."
+cite = [{ source = "sentiwiki-s1-mission", quote = "| Swath width | 250 km |" }]
+
+[[swath]]
+text = "Swath, IW GRD High Resolution product ground range coverage: 251.8 km."
+cite = [{ source = "sentiwiki-s1-products", quote = "| Ground range coverage km | 251.8 |" }]
+
+[revisit]
+text = "Repeat cycle: 12 days. Revisit: 6 days. 12-day repeat cycle for one satellite (175 orbits per cycle); 6-day exact repeat with two satellites in the same plane 180 degrees apart. ESA says revisit is under 1 day in the Arctic and about 3 days at the equator counting ascending and descending passes. From 2022 to April 2025 only Sentinel-1A flew. The C/D pair shifts the 6-day pattern by one day."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "Sentinel-1 is in a near-polar, sun-synchronous orbit with a 12 day repeat cycle and 175 orbits per cycle for a single satellite." },
+  { source = "sentiwiki-s1-mission", quote = "The two-satellite constellation offers a 6 day exact repeat cycle." },
+  { source = "sentiwiki-s1-mission", quote = "less than 1 day at the Arctic and provides coverage over Europe and Canada, main shipping routes in 1-3 days and in 3 days at the equator." },
+  { source = "sentiwiki-s1-mission", quote = "The C/D configuration differs slightly from the original A/B pair, introducing a one-day shift in the six-day revisiting pattern of the Sentinel-1 observation timeline." },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Revisit time: Six days (at the equator) from two-satellite constellation" },
+]
+
+[orbit]
+text = "Orbit: near-polar, sun-synchronous, about 693 km up. Equator crossing, local time: 18:00 at the ascending node (so about 06:00 at the descending node)."
+cite = [
+  { source = "sentiwiki-s1-mission", quote = "693 km 98.18° 98.6 minutes 12 days +- 120 m 18:00 hours" },
+  { source = "esa-sentinel-1-facts-and-figures", quote = "Orbit: Polar, Sun-synchronous at an altitude of 693 km" },
+]
+
+[[use]]
+text = "Monitoring sea ice, glacier velocity, oil spills, marine winds, waves and currents, land-use change and land deformation, and responding to emergencies such as floods and earthquakes"
+cite = [{ source = "esa-sentinel-1-facts-and-figures", quote = "Main applications: Monitoring sea ice, glacier velocity, oil spills, marine winds, waves & currents, land-use change, land deformation among others, and to respond to emergencies such as floods and earthquakes and support humanitarian aid and crisis situations" }]
+
+[[use]]
+text = "Tracking land subsidence and structural damage with interferometry"
+cite = [{ source = "sentiwiki-s1-applications", quote = "SAR images are the best way of tracking land subsidence and structural damage" }]
+
+[[use]]
+text = "Agriculture, forestry and land cover classification from dual-polarisation products"
+cite = [{ source = "sentiwiki-s1-applications", quote = "The mission’s dual polarimetric products benefit users interested in agriculture, forestry and land cover classification." }]
+
+[[use]]
+text = "Earthquakes, volcanoes and landslides, subsidence, glacier motion and elevation mapping (InSAR)"
+cite = [{ source = "sentiwiki-s1-mission", quote = "geophysical monitoring of natural hazards: earthquakes, volcanoes and landslides" }]
+
+[[product]]
+product = "GRD"
+meaning = "Level-1 Ground Range Detected, High Resolution: focused SAR data that has been detected, multi-looked and projected to ground range on the WGS84 ellipsoid; pixels hold detected amplitude (16-bit), phase is lost; IW GRD HR has about 20 x 22 m resolution on a 10 m pixel grid, one image per polarisation."
+cite = [
+  { source = "sentiwiki-s1-processing", quote = "Level-1 Ground Range Detected (GRD) products consist of focused SAR data that has been detected, multi-looked and projected to ground range using the Earth ellipsoid model WGS84." },
+  { source = "sentiwiki-s1-processing", quote = "Pixel values represent detected amplitude. Phase information is lost." },
+  { source = "sentiwiki-s1-products", quote = "| | GRD | HR | 20x22 | 10x10 | 5x1 | 4.4 |" },
+  { source = "sentiwiki-s1-products", quote = "- IW: High resolution (with IPF being able to generate High and Medium resolution products)" },
+]
+
+[[product]]
+product = "SLC"
+collections = ["sentinel-1a-sar-iw", "sentinel-1c-sar-iw", "sentinel-1d-sar-iw"]
+meaning = "Level-1 Single Look Complex: focused SAR data in slant-range geometry, geo-referenced with orbit and attitude data, one look in each direction, complex (real and imaginary) samples that keep the phase for interferometry; an IW SLC holds one image per sub-swath per polarisation (three or six images), made of bursts."
+cite = [
+  { source = "sentiwiki-s1-processing", quote = "Level-1 Single Look Complex (SLC) products consist of focused SAR data, geo-referenced using orbit and attitude data from the satellite, and provided in slant-range geometry." },
+  { source = "sentiwiki-s1-processing", quote = "The products include a single look in each dimension using the full available signal bandwidth and complex samples (real and imaginary) preserving the phase information." },
+  { source = "sentiwiki-s1-processing", quote = "IW, having three sub-swaths, has three images in single polarisation and six images for dual polarisation." },
+]

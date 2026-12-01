@@ -1,0 +1,86 @@
+id = "coasts-and-oceans"
+kind = "use"
+title = "Coasts and oceans"
+summary = "Ocean colour, chlorophyll and coastal monitoring, including fishing zone advisories."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Ocean colour is a measure of the sunlight reflected by the water and what is in it, such as phytoplankton, sediment and dissolved organic matter."
+cite = [{ source = "nasa-earthdata-ocean-color", quote = "Ocean color is a measure of sunlight that is reflected by the water and its components, such as phytoplankton, sediments, and colored dissolved organic matter (CDOM)." }]
+
+[[section.sentence]]
+text = "Chlorophyll changes how water reflects and absorbs sunlight, so satellites can map where phytoplankton, the base of the ocean food web, are growing."
+cite = [{ source = "nasa-earth-observatory-chlorophyll", quote = "Chlorophyll in the water changes the way it reflects and absorbs sunlight, allowing scientists to map the amount and location of phytoplankton." }]
+
+[[section.sentence]]
+text = "In India, INCOIS uses satellite sea surface temperature and chlorophyll to issue daily Potential Fishing Zone advisories for fishers along the coast."
+cite = [{ source = "incois-pfz-advisory", quote = "Utilizing the remotely sensed data available from various satellites, ESSO-Indian National Centre for Ocean Information Services (INCOIS), provides these advisories to the fishermen on a daily basis with specific references to 586 fish landing centers along the Indian coast." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "The PFZ advisories combine sea surface temperature from thermal infrared channels (NOAA-AVHRR, Metop) with chlorophyll from optical bands (Oceansat-2, MODIS Aqua)."
+cite = [{ source = "incois-pfz-advisory", quote = "The data on Sea Surface Temperature (SST) and Chlorophyll retrieved regularly from thermal-infrared channels of NOAA-AVHRR (USA) and Eumetsat (ESA)’s Met-Op series satellites along with optical bands of Oceansat-II (India) and MODIS Aqua (USA) satellites are used for the identification of Potential Fishing Zones (PFZ) along the Indian coastline." }]
+
+[[section.sentence]]
+text = "INCOIS also publishes ocean colour products in near real time, including chlorophyll, light attenuation at 490 nm, aerosol optical thickness, sea surface temperature and total suspended matter."
+cite = [{ source = "incois-ocean-colour-products", quote = "The standard data products that are being disseminated presently are: chlorophyll (CHL), diffuse attenuation coefficient at 490 nm (Kd490), aerosol optical thickness at 869 nm (AOT), sea surface temperature (SST) and quasi-true colour composites (BRS)." }]
+
+[[section.sentence]]
+text = "Ocean colour estimates of chlorophyll-a are used as an indicator of harmful algal blooms and can stand in for direct sampling of water quality."
+cite = [{ source = "nasa-earthdata-ocean-color", quote = "Remotely collected ocean color data can be used as a substitute for directly sampling and examining water quality in any body of water." }]
+
+[[section.sentence]]
+text = "INCOIS also monitors phytoplankton and suspended sediment, for example from river runoff, for fisheries and coastal sediment studies."
+cite = [{ source = "incois-about-remote-sensing", quote = "Monitoring ocean phytoplankton and suspended sediment applications (e.g., river runoff) to provide information on the ocean's biological productivity and sediment transport, which are important for fisheries, carbon cycling, and coastal sediment dynamics." }]
+
+[[section.sentence]]
+text = "ISRO's Ocean Colour Monitor on EOS-6 (Oceansat-3) is designed to provide chlorophyll-a, light attenuation and suspended matter in coastal waters."
+cite = [{ source = "nrsc-atbd-eos06-ocm3-ocean-products", quote = "The objective of EOS-6 Ocean Colour Monitor (OCM-3) is to carry forward the legacy of OCEANSAT: OCM-1 and 2 by providing the quantitative information on bio-optical constituents such as chlorophyll-a concentration, vertical diffuse attenuation coefficient of light (Kd) at 490nm, concentration of total suspended matter in coastal waters etc. to the user community." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Ocean colour needs optical sensors with many narrow visible and near-infrared bands, a wide swath and frequent passes: OCM-3 has 13 bands from 400 to 1010 nm over a 1440 km swath, at 360 m or 1 km."
+cite = [
+  { source = "nrsc-atbd-eos06-ocm3-ocean-products", quote = "OCM-3 has 13 bands in VNIR (400-1010 nm range) with 1440 km swath for ocean colour monitoring." },
+  { source = "nrsc-atbd-eos06-ocm3-ocean-products", quote = "Local Area Coverage (LAC) mode, to cater mainly for user’s real-time requirement of high resolution data (360 m)." },
+  { source = "nrsc-atbd-eos06-ocm3-ocean-products", quote = "Global Area Coverage (GAC) mode, to cover the global ocean at regular cycles in low resolution mode (1 km)." },
+]
+
+[[section.sentence]]
+text = "The main global ocean colour instruments are MODIS, VIIRS and PACE; higher resolution land sensors such as Landsat and Sentinel-2 can also be used for coastal waters and lakes."
+cite = [
+  { source = "nasa-earthdata-ocean-color", quote = "The primary instruments for measuring ocean color include the Moderate Resolution Imaging Spectroradiometers (MODIS) aboard NASA’s Terra and Aqua satellites, the Visible Infrared Imaging Radiometer Suite (VIIRS) on the joint NASA/NOAA Suomi National Polar-orbiting Partnership (Suomi NPP) and NOAA-20 satellites, and the Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) satellite." },
+  { source = "nasa-earthdata-ocean-color", quote = "The joint NASA/USGS Landsat series of satellites and the ESA Sentinel-2 satellites can also be used for observations of coastal waters and lakes." },
+]
+
+[[section.sentence]]
+text = "Sea surface temperature comes from thermal infrared channels; INCOIS receives such wide-swath, frequent data in real time over the northern Indian Ocean."
+cite = [{ source = "incois-about-remote-sensing", quote = "These Satellites provide wide swath and frequent observations, and INCOIS ground stations acquire data over the Northern Indian Ocean domain (0°N - 30°N; 40°E - 110°E) in real-time." }]
+
+[[read_more]]
+source = "incois-pfz-advisory"
+what = "How INCOIS makes and delivers its daily Potential Fishing Zone advisories, and which satellites it uses."
+
+[[read_more]]
+source = "incois-ocean-colour-products"
+what = "INCOIS's near real-time ocean colour products for the Indian Ocean."
+
+[[read_more]]
+source = "nasa-earthdata-ocean-color"
+what = "NASA Earthdata's ocean colour overview, with links to data, tools and learning resources."
+
+[[read_more]]
+source = "nrsc-atbd-eos06-ocm3-ocean-products"
+what = "ISRO SAC's technical document on how OCM-3 ocean products such as chlorophyll are retrieved."
+
+[[read_more]]
+source = "nasa-arset-coastal-ocean-applications-training"
+what = "A NASA ARSET introductory training on remote sensing for coastal and ocean applications."

@@ -1,0 +1,87 @@
+id = "water-bodies-and-wetlands"
+kind = "use"
+title = "Water bodies and wetlands"
+summary = "Mapping surface water, reservoirs and wetlands."
+related_keywords = ["optical", "radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Satellites record where surface water is found and how it changes from month to month and year to year, including reservoirs filling and lakes shrinking."
+cite = [
+  { source = "nature-pekel-2016-global-surface-water", quote = "We record the months and years when water was present, where occurrence changed and what form changes took in terms of seasonality and persistence." },
+  { source = "nature-pekel-2016-global-surface-water", quote = "Much of the increase is from reservoir filling" },
+]
+
+[[section.sentence]]
+text = "India's National Wetland Inventory and Assessment maps every wetland, inland or coastal, natural or man-made, from satellite images of two seasons."
+cite = [
+  { source = "sac-nwia-wetland-technical-guideline", quote = "It takes into account all wetlands whether inland or coastal, natural or man-made." },
+  { source = "sac-nwia-wetland-technical-guideline", quote = "It provides information on the extent of vegetation present in the wetlands, both in pre-monsoon and post-monsoon seasons, wherever discernible on satellite imagery." },
+]
+
+[[section.sentence]]
+text = "Monitoring surface water supports farming, ecosystems and water management."
+cite = [{ source = "nasa-arset-surface-water-sar", quote = "Monitoring surface water is critical for supporting agriculture, sustaining ecosystem health, and managing water resources." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "The JRC Global Surface Water dataset maps water from the Landsat archive since 1984 and is free to use."
+cite = [
+  { source = "jrc-global-surface-water-data-access", quote = "All data here is produced under the Copernicus Programme and is provided free of charge, without restriction of use." },
+  { source = "nature-pekel-2016-global-surface-water", quote = "Between 1984 and 2015 permanent surface water has disappeared from an area of almost 90,000 square kilometres, roughly equivalent to that of Lake Superior, though new permanent bodies of surface water covering 184,000 square kilometres have formed elsewhere." },
+]
+
+[[section.sentence]]
+text = "India's wetland inventory at 1:50,000 scale uses Resourcesat LISS-III images and also rates turbidity and aquatic vegetation."
+cite = [
+  { source = "sac-nwia-wetland-technical-guideline", quote = "Inventory of wetlands on 1:50 000 scale will involve analysis of Resourcesat LISS III" },
+  { source = "sac-nwia-wetland-technical-guideline", quote = "Qualitative turbidity ratings (low, moderate, high) to be given, wherever possible." },
+]
+
+[[section.sentence]]
+text = "Radar can separate open water from flooded vegetation by its backscatter."
+cite = [{ source = "nasa-arset-surface-water-sar", quote = "Differentiate radar backscatter characteristics in order to identify open water and inundated vegetation." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Optical sensors with a long archive, such as Landsat at 30 m, are used for long records of where water has been."
+cite = [{ source = "nature-pekel-2016-global-surface-water", quote = "we quantify changes in global surface water over the past 32 years at 30-metre resolution" }]
+
+[[section.sentence]]
+text = "Radar is used where cloud and poor light limit optical images, for example in the tropics and during floods; NISAR now gives radar views every 12 days."
+cite = [
+  { source = "nasa-arset-surface-water-sar", quote = "These observations are particularly valuable in tropical and flood-prone regions, where frequent cloud cover and varying illumination often limit the effectiveness of optical remote sensing." },
+  { source = "nasa-arset-surface-water-sar", quote = "The recent availability of Synthetic Aperture Radar (SAR) data from the NASA-ISRO Synthetic Aperture Radar (NISAR) mission provides users with high-resolution, consistent observations of Earth's surface every 12 days." },
+]
+
+[[section.sentence]]
+text = "Images from two seasons (pre-monsoon and post-monsoon) are needed because wetlands change in extent with the monsoon."
+cite = [{ source = "sac-nwia-wetland-technical-guideline", quote = "It provides information on the extent of vegetation present in the wetlands, both in pre-monsoon and post-monsoon seasons, wherever discernible on satellite imagery." }]
+
+[[read_more]]
+source = "nature-pekel-2016-global-surface-water"
+what = "The peer-reviewed paper behind the global surface water maps: methods, accuracy and 1984 to 2015 changes."
+
+[[read_more]]
+source = "jrc-global-surface-water-data-access"
+what = "Where to download the JRC Global Surface Water layers, their licence and the users' guide."
+
+[[read_more]]
+source = "nasa-arset-surface-water-sar"
+what = "A NASA training on mapping surface water with NISAR radar and the OPERA surface water product."
+
+[[read_more]]
+source = "sac-nwia-wetland-technical-guideline"
+what = "SAC's technical guidelines for India's national wetland inventory: classes, satellite data, seasons and scale."
+
+[[read_more]]
+source = "sac-vedas-nwia-atlas"
+what = "SAC's download page for the national and state wetland atlases of India, including Ramsar sites and high altitude lakes."

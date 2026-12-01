@@ -1,0 +1,195 @@
+id = "awifs-resourcesat"
+title = "AWiFS on ResourceSat-1, -2 and -2A"
+kind = "optical"
+collections = ["resourcesat-1-awifs", "resourcesat-2-awifs", "resourcesat-2a-awifs"]
+not_found = ["No NRSC document gives the resolution, correction level or format of the AWiFS 1 x 1 degree tiles.", "No NRSC document explains the word Archives in the product name BOA-Archives."]
+read_more = ["nrsc-resourcesat-1-handbook", "nrsc-rs2-awifs-ndvi-composite", "isro-pslv-c36-resourcesat-2a-brochure"]
+
+[summary]
+text = "AWiFS, the Advanced Wide Field Sensor, is the wide swath camera on ResourceSat-1, -2 and -2A; it is split into two cameras, AWiFS-A and AWiFS-B, to cover its swath."
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "It has three sensors on-board : a Linear Imaging and Self Scanning sensor (LISS-III), an Advanced Wide Field Sensor (AWiFS) and a high resolution multi-spectral camera LISS-IV along with an On-Board Solid State Recorder (OBSSR)." },
+  { source = "isro-resourcesat-2a", quote = "RESOURCESAT-2A carries three payloads which are similar to those of RESOURCESAT-1 and RESOURCESAT-2." },
+  { source = "isro-resourcesat-1", quote = "Owner: ISRO" },
+  { source = "nrsc-resourcesat-1-handbook", quote = "To cover this wide swath, the AWiFS camera is split into two separate electro-optic modules, AWiFS-A and AWiFS-B." },
+  { source = "nrsc-resourcesat-1-handbook", quote = "AWiFS operates in four spectral bands identical to LISS-III, providing a spatial resolution of 56 m and covering a swath of 737 Km." },
+]
+
+[instrument]
+name = "Advanced Wide Field Sensor (AWiFS), two cameras AWiFS-A and AWiFS-B"
+acronym = "AWiFS"
+operator = "ISRO"
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "It has three sensors on-board : a Linear Imaging and Self Scanning sensor (LISS-III), an Advanced Wide Field Sensor (AWiFS) and a high resolution multi-spectral camera LISS-IV along with an On-Board Solid State Recorder (OBSSR)." },
+  { source = "isro-resourcesat-2a", quote = "RESOURCESAT-2A carries three payloads which are similar to those of RESOURCESAT-1 and RESOURCESAT-2." },
+  { source = "isro-resourcesat-1", quote = "Owner: ISRO" },
+  { source = "nrsc-resourcesat-1-handbook", quote = "To cover this wide swath, the AWiFS camera is split into two separate electro-optic modules, AWiFS-A and AWiFS-B." },
+]
+
+[[band]]
+name = "B2"
+min_um = 0.52
+max_um = 0.59
+resolution_m = 56
+cite = [
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "Spectral Bands (micron) B2 0.52 – 0.59" },
+  { source = "nrsc-resourcesat-2-handbook", quote = "IGFOV (across track) (m) 56 at nadir , 70 m (at field edge)" },
+]
+
+[[band]]
+name = "B3"
+min_um = 0.62
+max_um = 0.68
+resolution_m = 56
+cite = [
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "B3 0.62 – 0.68" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "0.62-0.68 0.62-0.68 0.62-0.68" },
+]
+
+[[band]]
+name = "B4"
+min_um = 0.77
+max_um = 0.86
+resolution_m = 56
+cite = [
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "B4 0.77 – 0.86" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "0.77-0.86 0.77-0.86 0.77-0.86" },
+]
+
+[[band]]
+name = "B5 (SWIR)"
+min_um = 1.55
+max_um = 1.7
+resolution_m = 56
+cite = [
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "B5 1.55 – 1.70" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "1.55-1.70 1.55-1.70" },
+]
+
+[[swath]]
+text = "Swath, AWiFS-A and AWiFS-B combined (ResourceSat-1): 737 km."
+cite = [{ source = "nrsc-resourcesat-1-handbook", quote = "Swath 737 Km (combined)" }]
+
+[[swath]]
+text = "Swath, each AWiFS head (ResourceSat-1): 370 km."
+cite = [{ source = "nrsc-resourcesat-1-handbook", quote = "370 Km each head" }]
+
+[[swath]]
+text = "Swath, AWiFS-A and AWiFS-B combined (ResourceSat-2 and -2A): 740 km."
+cite = [
+  { source = "nrsc-resourcesat-2-handbook", quote = "Swath (km) 740" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "Swath (km) 70.0 in MX mode 141 740" },
+]
+
+[[swath]]
+text = "Swath, ResourceSat-2 as stated in ISRO Annual Report 2016-17 (conflicting value): 700 km."
+cite = [{ source = "isro-annual-report-2016-17", quote = "AWiFS: 4 Bands, 56 m resolution, 700 km swath" }]
+
+[revisit]
+text = "Repeat cycle: 24 days. Revisit: 5 days. The wide swath covers India every 5 days (one 'cycle' in NRSC's composite products)."
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "Revisit 5 days (LISS-IV Mono & AWiFS)" },
+  { source = "nrsc-uim2024-awifs-rs-2-composites", quote = "Full India is covered for every 5 days which is called a cycle." },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "The Advanced Wide Field Sensor (AWIFS) provides images with a resolution of 56 m in 4 bands, has a swath of 740 km and a revisit of 5 days whereas the Linear Imaging Self Scanning Sensor (LISS) -3 provides 23.5 m resolution images in 4 bands with 141 km swath and a repitivity of 24 days." },
+]
+
+[orbit]
+text = "Orbit: circular sun-synchronous near-polar, about 817 km up. Equator crossing, local time: 10:30 descending node."
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "Orbit Near polar, sun-synchronous, 817 Km with ECT of 10.30 a.m, descending node" },
+  { source = "nrsc-resourcesat-2-handbook", quote = "The mean equatorial crossing time at descending node is 10:30 a.m. ± 5 minutes." },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "Orbit height 817 km" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "Local Time of Equator crossing 10.30 AM" },
+  { source = "isro-resourcesat-2", quote = "822 km + 20 km (3 Sigma)" },
+]
+
+[[use]]
+text = "integrated land and water resources management at micro level"
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "Resourcesat-2 Mission is planned to provide continuity of services to the Resourceast-1 (IRS-P6) data users for integrated land and water resources management at micro level with enhanced multi-spectral and spatial coverage." }]
+
+[[use]]
+text = "crop discrimination, crop yield, crop stress, pest/disease surveillance, disaster management and urban management"
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "To further carry out studies in advanced areas of user applications like improved crop discrimination, crop yield, crop stress, pest/disease surveillance, disaster management and urban management." }]
+
+[[use]]
+text = "resource monitoring"
+cite = [{ source = "isro-resourcesat-2a", quote = "RESOURCESAT-2A is a Remote Sensing satellite intended for resource monitoring." }]
+
+[[use]]
+text = "crop monitoring"
+cite = [{ source = "nrsc-resourcesat-1-handbook", quote = "AWiFS sensor is envisaged for extensive use in crop monitoring." }]
+
+[[use]]
+text = "local vegetation monitoring around India (NDVI composites)"
+cite = [{ source = "nrsc-rs2-awifs-ndvi-composite", quote = "The Surface Reflectance (SR) products can be utilized to generate time composite NDVI mosaic for the entire Indian region which helps in local vegetation monitoring studies around India." }]
+
+[[product]]
+product = "1x1deg-tiles"
+collections = ["resourcesat-1-awifs"]
+meaning = "AWiFS data delivered as 1 x 1 degree tiles, announced by NRSC for ResourceSat-1 and -2 in 2024; the ResourceSat-1 handbook describes a fixed 1 x 1 degree template grid over India used to register AWiFS scenes. No tile specification document was found."
+cite = [
+  { source = "isro-bhoonidhi-newsletter-2024-1", quote = "Resourcesat 1&2 AWiFS 1deg x 1deg Tiles, Liss3 15min x 15min tiles" },
+  { source = "nrsc-resourcesat-1-handbook", quote = "Full India space is overlaid with 1 deg X 1 deg template grid and each grid can be uniquely identified by a number." },
+]
+
+[[product]]
+product = "BOA-Archives"
+collections = ["resourcesat-2-awifs"]
+meaning = "AWiFS surface reflectance (bottom of atmosphere) products; NRSC's NDVI document states it uses ResourceSat-2 AWiFS surface reflectance products as input, and the detailed SR guide (6S model, terrain corrected, 16-bit, scale 0.0001, 56 m, LCC projection) is written for ResourceSat-2A. No document explains 'Archives'."
+cite = [
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "The input files for this application are AWiFS Surface Reflectance (SR) products in GeoTIFF format from SAN OTS." },
+  { source = "nrsc-rs2a-surface-reflectance-guide", quote = "Products which are corrected for atmospheric perturbations are called Surface Reflectance (SR) or Bottom of Atmosphere (BOA) products." },
+]
+
+[[product]]
+product = "L2"
+collections = ["resourcesat-2-awifs", "resourcesat-2a-awifs"]
+meaning = "Level-2 standard product: radiometrically and geometrically corrected."
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "LEVEL-2 Radiometric and Geometric correction (STANDARD)" }]
+
+[[product]]
+product = "NDVI-10x10deg-tiles_15day_100m"
+collections = ["resourcesat-2-awifs"]
+meaning = "15-day maximum value NDVI composite over India, computed from AWiFS surface reflectance bands 3 and 4, in 10 x 10 degree tiles at 100 m, geographic WGS-84, 8-bit values 0 to 200 (NDVI = DN x 0.005), Level 3."
+cite = [
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "The RS2 AWiFS SR NDVI Time Composite application is developed to generate Temporal (15 Days) NDVI 10 Degree x 10 Degree tiles for India region using AWiFS SR data." },
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "Resourcesat-2 AWiFS NDVI Time Composite products are in Byte format with pixel values ranging from 0 to 200 (scale factor 0.005)." },
+  { source = "nrsc-rs2-awifs-ndvi-composite", quote = "Correction Level : Level 3" },
+]
+
+[[product]]
+product = "1x1deg-tiles"
+collections = ["resourcesat-2-awifs"]
+meaning = "AWiFS 1 x 1 degree tiles announced by NRSC for ResourceSat-1 and -2; no tile specification document was found."
+cite = [{ source = "isro-bhoonidhi-newsletter-2024-1", quote = "Resourcesat 1&2 AWiFS 1deg x 1deg Tiles, Liss3 15min x 15min tiles" }]
+
+[[product]]
+product = "10x10deg-tiles_15day_100m"
+collections = ["resourcesat-2-awifs"]
+meaning = "Fortnight (15-day, three 5-day cycles) maximum cloud-free composite of top-of-atmosphere reflectance over India, 10 x 10 degree tiles at 100 m, 4 bands, geographic WGS-84, terrain corrected, available since April 2023."
+cite = [
+  { source = "nrsc-uim2024-awifs-rs-2-composites", quote = "Data from three cycles are used to generate fortnight maximum cloud-free composite." },
+  { source = "nrsc-uim2024-awifs-rs-2-composites", quote = "Radiometric Correction : Top of Atmosphere (TOA)" },
+  { source = "isro-bhoonidhi-newsletter-2024-1", quote = "Resourcesat-2 AWiFS 10deg x 10deg Tiles (5-day, 15-day composites) @100m" },
+]
+
+[[product]]
+product = "10x10deg-tiles_5day_100m"
+collections = ["resourcesat-2-awifs"]
+meaning = "Cycle (5-day) full-India mosaic of top-of-atmosphere reflectance from AWiFS, 10 x 10 degree tiles at 100 m, 4 bands, geographic WGS-84, terrain corrected."
+cite = [
+  { source = "nrsc-uim2024-awifs-rs-2-composites", quote = "Digital Numbers are converted to top-of-atmosphere (TOA) reflectance from each sub scene within the cycle and all such scenes are stitched to generate cycle wise full mosaic." },
+  { source = "isro-bhoonidhi-newsletter-2024-1", quote = "Resourcesat-2 AWiFS 10deg x 10deg Tiles (5-day, 15-day composites) @100m" },
+]
+
+[[product]]
+product = "BOA-Archives"
+collections = ["resourcesat-2a-awifs"]
+meaning = "Surface reflectance (bottom of atmosphere) product: atmospherically corrected with the 6S radiative transfer model using MODIS aerosol, water vapour and ozone, terrain corrected, GeoTIFF, 4 bands, unsigned 16-bit integers with scale factor 0.0001 (valid range 0-10000), ordered as priced data on Bhoonidhi. Spatial resolution 56 m, Lambert conformal conic projection for AWiFS."
+cite = [
+  { source = "nrsc-rs2a-surface-reflectance-guide", quote = "Products which are corrected for atmospheric perturbations are called Surface Reflectance (SR) or Bottom of Atmosphere (BOA) products." },
+  { source = "nrsc-rs2a-surface-reflectance-guide", quote = "Scale factor : 0.0001" },
+  { source = "nrsc-rs2a-surface-reflectance-guide", quote = "Correction Level : Terrain corrected" },
+  { source = "nrsc-rs2a-surface-reflectance-guide", quote = "Step1:User has to select the satellite-sensor-product combination tagged with “BOA” under Priced data category as in the screen below" },
+  { source = "nrsc-rs2a-surface-reflectance-guide", quote = "Spatial Resolution : 56m for AWiFS, 24m for L-3" },
+]

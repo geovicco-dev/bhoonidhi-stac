@@ -1,0 +1,59 @@
+id = "downloading-with-bhd"
+kind = "guide"
+title = "Downloading scenes with bhd"
+summary = "bhd is the command line tool and Python library that searches the live Bhoonidhi portal and downloads scenes with your own account."
+
+[[section]]
+heading = "What it is"
+
+[[section.sentence]]
+text = "bhd is a command line tool and Python library for searching ISRO's Bhoonidhi portal and downloading its satellite scenes."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "CLI and Python SDK for ISRO's Bhoonidhi Browse & Order portal (NRSC) — programmatic search and download of satellite imagery" }]
+
+[[section.sentence]]
+text = "Installing the bhoonidhi-downloader package gives the bhd command."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "This installs two equivalent commands — `bhoonidhi-downloader` and the shorter `bhd`." }]
+
+[[section.sentence]]
+text = "Everything the command does can also be done from Python, for scripts and pipelines."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "Everything the `bhd` command does is also a method on the Python SDK, for scripting and pipelines." }]
+
+[[section]]
+heading = "From a search to a download"
+
+[[section.sentence]]
+text = "Each search is saved under a short name, so you can come back to it, refresh it for new scenes, or download from it later."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "every search is saved under a short slug (`misty-falcon`), so you can come back to it later, refresh it for new scenes, or download from it without re-querying the portal." }]
+
+[[section.sentence]]
+text = "Scenes the portal marks as open data for direct download go straight to disk."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "Scenes marked `OpenData_DirectDownload` can be pulled straight to disk with `query download`." }]
+
+[[section.sentence]]
+text = "Priced, on-order and archived scenes cannot be downloaded directly: bhd adds them to your Bhoonidhi cart, and you finish the order, and any payment, on the portal."
+cite = [
+  { source = "bhoonidhi-downloader-readme", quote = "The other access types — priced, on-order, and open-but-archived — can't be fetched directly by the CLI, but all of them, including the direct-download ones, can be staged with `bhd cart add` and finished in the Browse &amp; Order portal." },
+  { source = "bhoonidhi-downloader-readme", quote = "Placing the order — and any payment for priced data — is finished in the Browse &amp; Order portal; there's no order-placement step in the CLI." },
+]
+
+[[section]]
+heading = "Using the data"
+
+[[section.sentence]]
+text = "The imagery belongs to ISRO/NRSC and comes under the Bhoonidhi licence agreement, which grants each registered user a single-user licence."
+cite = [
+  { source = "bhoonidhi-downloader-readme", quote = "The imagery this tool downloads belongs to ISRO/NRSC and is governed by Bhoonidhi EULA" },
+  { source = "nrsc-bhoonidhi-eula", quote = "NRSC/ISRO grants only single user license for the use of Earth Observation data and products downloaded from this web application, after appropriate registration in the web application." },
+]
+
+[[section.sentence]]
+text = "Anything you publish from the data carries the caption ISRO-IRS."
+cite = [{ source = "bhoonidhi-downloader-readme", quote = "Anything you publish from this data must carry the caption **ISRO-IRS**." }]
+
+[[read_more]]
+source = "bhoonidhi-downloader-readme"
+what = "Installing bhd, every command, and the Python SDK."
+
+[[read_more]]
+source = "nrsc-bhoonidhi-eula"
+what = "The licence terms every Bhoonidhi user agrees to."

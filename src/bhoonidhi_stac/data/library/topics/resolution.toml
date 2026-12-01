@@ -1,0 +1,122 @@
+id = "resolution"
+kind = "concept"
+title = "Spatial, spectral, radiometric and temporal resolution"
+summary = "The four kinds of resolution and the trade-off between a wide swath and fine detail."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Every sensor has four kinds of resolution: spatial (how small a thing it can see), spectral (how many and how narrow its bands are), radiometric (how finely it measures brightness) and temporal (how often it looks again)."
+cite = [
+  { source = "nrcan-temporal-resolution", quote = "In addition to spatial, spectral, and radiometric resolution, the concept of temporal resolution is also important to consider in a remote sensing system." },
+  { source = "nasa-earthdata-resolution", quote = "Spectral resolution is the ability of an instrument to discern finer wavelengths, that is, having more and narrower bands." },
+]
+
+[[section.sentence]]
+text = "No sensor is best at all four; designers trade one against another."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "It is difficult to combine all of the desirable features into one remote instrument." },
+  { source = "nrcan-radiometric-resolution", quote = "Thus, these three types of resolution must be balanced against the desired capabilities and objectives of the sensor." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Spatial resolution is the size of the ground area one pixel represents; a 30-metre pixel covers 30 by 30 metres."
+cite = [{ source = "nasa-earthdata-resolution", quote = "Spatial resolution is defined by the size of each pixel within a digital image and the area on Earth's surface represented by that pixel." }]
+
+[[section.sentence]]
+text = "Strictly, spatial resolution is the size of the smallest feature the sensor can detect, which is not always the same as the pixel size of the delivered image."
+cite = [
+  { source = "nrcan-spatial-resolution-pixel-size-scale", quote = "The detail discernible in an image is dependent on the spatial resolution of the sensor and refers to the size of the smallest possible feature that can be detected." },
+  { source = "nrcan-spatial-resolution-pixel-size-scale", quote = "It is important to distinguish between pixel size and spatial resolution - they are not interchangeable." },
+]
+
+[[section.sentence]]
+text = "Product pixel spacing is often given as ground sampling distance (GSD); Sentinel-2 Level-1C, for example, is resampled to 10, 20 or 60 metres depending on the band."
+cite = [{ source = "sentiwiki-s2-products", quote = "Level-1C products are resampled with a constant Ground Sampling Distance (GSD) of 10, 20 and 60 m depending on the native resolution of the different spectral bands." }]
+
+[[section.sentence]]
+text = "Radiometric resolution is the number of bits used for each value: 8 bits give 256 levels (0 to 255), and more bits allow finer differences to be told apart."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "Radiometric resolution is the amount of information in each pixel, that is, the number of bits representing the energy recorded." },
+  { source = "nasa-earthdata-resolution", quote = "For example, an 8 bit resolution is 2⁸, which indicates that the instrument has 256 potential digital values (0-255) to store information." },
+]
+
+[[section.sentence]]
+text = "Temporal resolution is how long before the sensor sees the same place again; for polar-orbiting satellites it ranges from about 1 to 16 days."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "Temporal resolution is the time it takes for a space-based platform to complete an orbit and revisit the same observation area." },
+  { source = "nasa-earthdata-resolution", quote = "Polar orbiting platforms have a temporal resolution that can vary from 1 day to 16 days." },
+]
+
+[[section.sentence]]
+text = "Swath and detail trade off: finer pixels usually mean a narrower swath, and a narrower swath means a longer wait between looks at the same place."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "For example, to acquire observations with high spatial resolution (like the OLI, aboard Landsat 8) a narrower swath is required, which requires more time between observations of a given area resulting in a lower temporal resolution." },
+  { source = "nrcan-spatial-resolution-pixel-size-scale", quote = "Generally speaking, the finer the resolution, the less total ground area can be seen." },
+]
+
+[[section.sentence]]
+text = "MODIS, with a wide swath and pixels of 250 metres to 1 kilometre, sees most places every 1 to 2 days; Landsat 8's OLI, with a narrower swath and 30-metre pixels, repeats every 16 days."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "For example, the MODIS instrument aboard NASA's Terra and Aqua platforms has a temporal resolution of 1-2 days, allowing the instrument to visualize Earth as it changes day by day." },
+  { source = "nasa-earthdata-resolution", quote = "The Operational Land Imager (OLI) aboard the joint NASA/USGS Landsat 8 platform, on the other hand, has a narrower swath width and a temporal resolution of 16 days, meaning the imagery it acquires is best for showing bi-monthly changes." },
+]
+
+[[section.sentence]]
+text = "Smaller pixels also collect less energy, which costs radiometric or spectral resolution unless the band is widened."
+cite = [{ source = "nrcan-radiometric-resolution", quote = "However, this reduces the amount of energy that can be detected as the area of the ground resolution cell within the IFOV becomes smaller." }]
+
+[[section.sentence]]
+text = "Words like 'high' and 'very high' resolution have no single standard. ESA's Copernicus Contributing Missions programme uses these classes: very high resolution 1 (1 metre or finer), very high resolution 2 (over 1 to 4 metres), high resolution 1 (over 4 to 10 metres), high resolution 2 (over 10 to 30 metres), medium resolution (over 30 to 100 metres, and over 100 to 300 metres) and low resolution (coarser than 300 metres)."
+cite = [
+  { source = "esa-copernicus-ccm-data-access-portfolio", quote = "VHR1 Very High Resolution 1 where resolution <=1m" },
+  { source = "esa-copernicus-ccm-data-access-portfolio", quote = "VHR2 Very High Resolution 2 where 1m < resolution <=4m" },
+  { source = "esa-copernicus-ccm-data-access-portfolio", quote = "HR1 High Resolution 1 where 4m <resolution<=10m" },
+  { source = "esa-copernicus-ccm-data-access-portfolio", quote = "HR2 High Resolution 1 where 10m <resolution<=30m" },
+  { source = "esa-copernicus-ccm-data-access-portfolio", quote = "MR1 Medium Resolution where 30m <resolution<=100m" },
+  { source = "esa-copernicus-ccm-data-access-portfolio", quote = "MR2 Medium Resolution where 100m <resolution<=300m" },
+  { source = "esa-copernicus-ccm-data-access-portfolio", quote = "LR Low Resolution where resolution >300m" },
+]
+
+[[section.sentence]]
+text = "Other sources use the words loosely: MODIS has 'Moderate Resolution' in its name with mostly 1-kilometre pixels, which ESA's scheme would call low resolution, and Natural Resources Canada uses only relative terms."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "For example, the majority of the bands observed by the Moderate Resolution Imaging Spectroradiometer (MODIS) have a spatial resolution of 1km; each pixel represents a 1 km x 1km area on the ground." },
+  { source = "nrcan-spatial-resolution-pixel-size-scale", quote = "Images where only large features are visible are said to have coarse or low resolution." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "For fast-changing things like weather, choose a sensor with frequent revisits; for slow changes like seasonal vegetation, finer spatial or spectral detail can matter more than frequency."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "When researching weather, which is dynamic over time, a high temporal resolution is critical." },
+  { source = "nasa-earthdata-resolution", quote = "When researching seasonal vegetation changes, on the other hand, a high temporal resolution may be sacrificed for a higher spectral or spatial resolution." },
+]
+
+[[read_more]]
+source = "nasa-earthdata-resolution"
+what = "NASA's definitions of the four resolutions, with MODIS, Landsat and AVIRIS examples and the trade-offs."
+
+[[read_more]]
+source = "nrcan-spatial-resolution-pixel-size-scale"
+what = "Spatial resolution, the instantaneous field of view, pixel size and map scale."
+
+[[read_more]]
+source = "nrcan-radiometric-resolution"
+what = "Bits, brightness levels and the trade-off between spatial, spectral and radiometric resolution."
+
+[[read_more]]
+source = "nrcan-temporal-resolution"
+what = "Temporal resolution and why repeat imaging matters (clouds, floods, crop change)."
+
+[[read_more]]
+source = "esa-copernicus-ccm-data-access-portfolio"
+what = "ESA's Copernicus Contributing Missions data offer, including the resolution classes VHR1 to LR (section 4.3)."

@@ -1,0 +1,158 @@
+id = "avhrr3-metop"
+title = "AVHRR/3 on Metop-B and Metop-C"
+kind = "optical and thermal"
+collections = ["metop-b-avhrr", "metop-c-avhrr"]
+not_found = ["No primary source gives Metop-C's equator crossing time; EUMETSAT says only that it flies a morning orbit.", "The EUMETSAT pages give no repeat cycle."]
+read_more = ["eumetsat-avhrr-factsheet", "nrsc-bhoonidhi-metop-avhrr-l1c-guide", "eumetsat-metop-instruments"]
+
+[summary]
+text = "Metop-B and Metop-C, run by EUMETSAT, carry the six-channel AVHRR/3 radiometer: three solar channels in the visible and near infrared and three thermal infrared channels."
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "The AVHRR/3 is a six-channel scanning radiometer providing three solar channels in the visible/ near-infrared region and three thermal infrared channels." },
+  { source = "eumetsat-metop", quote = "Metop-B (launched 17 September 2012) and Metop-C (launched 7 November 2018) operate in a sun-synchronous polar orbit, at an altitude of 817km." },
+  { source = "eumetsat-metop-series", quote = "EUMETSAT operates two satellites, Metop-B and Metop-C, that increase the accuracy of life-saving weather predictions by providing essential worldwide observations of the atmosphere, ocean, and land." },
+  { source = "eumetsat-metop-instruments", quote = "This instrument is manufactured by ITT Exelis in Fort Wayne, Indiana, USA under contract to NASA." },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "MetOp-B Launch date: September 17, 2012 Operational dates: April 24, 2013 to present Morning orbit: 2130 LST ascending node, 0930 LST descending node" },
+  { source = "eumetsat-avhrr-factsheet", quote = "The AVHRR/3 is a six-channel scanning radiometer providing three solar channels in the visible/ near-infrared region and three thermal infrared channels." },
+  { source = "eumetsat-user-portal-avhrr-l1b-metop", quote = "Channel 3 switches between 3a and 3b for daytime and nighttime." },
+  { source = "eumetsat-avhrr-factsheet", quote = "Although AVHRR/3 is a six-channel radiometer, only five channels are transmitted to the ground at any given time because channels 3a and 3b cannot operate simultaneously." },
+]
+
+[instrument]
+name = "Advanced Very High Resolution Radiometer/3"
+acronym = "AVHRR/3"
+operator = "EUMETSAT (instrument built under contract to NASA for NOAA)"
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "The AVHRR/3 is a six-channel scanning radiometer providing three solar channels in the visible/ near-infrared region and three thermal infrared channels." },
+  { source = "eumetsat-metop", quote = "Metop-B (launched 17 September 2012) and Metop-C (launched 7 November 2018) operate in a sun-synchronous polar orbit, at an altitude of 817km." },
+  { source = "eumetsat-metop-series", quote = "EUMETSAT operates two satellites, Metop-B and Metop-C, that increase the accuracy of life-saving weather predictions by providing essential worldwide observations of the atmosphere, ocean, and land." },
+  { source = "eumetsat-metop-instruments", quote = "This instrument is manufactured by ITT Exelis in Fort Wayne, Indiana, USA under contract to NASA." },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "MetOp-B Launch date: September 17, 2012 Operational dates: April 24, 2013 to present Morning orbit: 2130 LST ascending node, 0930 LST descending node" },
+]
+
+[[band]]
+name = "Channel 1"
+min_um = 0.58
+max_um = 0.68
+resolution_m = 1080
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "1 0.630 0.580 - 0.680 9:1 -" },
+  { source = "eumetsat-avhrr-factsheet", quote = "leading to a square instantaneous field of view size of 1.08 km at nadir for a nominal altitude of 833 km." },
+]
+
+[[band]]
+name = "Channel 2"
+min_um = 0.725
+max_um = 1.0
+resolution_m = 1080
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "2 0.865 0.725 - 1.000 9:1 -" },
+  { source = "eumetsat-avhrr-factsheet", quote = "leading to a square instantaneous field of view size of 1.08 km at nadir for a nominal altitude of 833 km." },
+]
+
+[[band]]
+name = "Channel 3A"
+min_um = 1.58
+max_um = 1.64
+resolution_m = 1080
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "3a 1.610 1.580 - 1.640 20:1 -" },
+  { source = "eumetsat-avhrr-factsheet", quote = "leading to a square instantaneous field of view size of 1.08 km at nadir for a nominal altitude of 833 km." },
+]
+
+[[band]]
+name = "Channel 3B"
+min_um = 3.55
+max_um = 3.93
+resolution_m = 1080
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "3b 3.740 3.550 - 3.930 - <0.12 K, 0.0031 mW/(m2 sr cm-1 )" },
+  { source = "eumetsat-avhrr-factsheet", quote = "leading to a square instantaneous field of view size of 1.08 km at nadir for a nominal altitude of 833 km." },
+]
+
+[[band]]
+name = "Channel 4"
+min_um = 10.3
+max_um = 11.3
+resolution_m = 1080
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "4 10.800 10.300 - 11.300 - <0.12 K, 0.20 mW/(m2 sr cm-1 )" },
+  { source = "eumetsat-avhrr-factsheet", quote = "leading to a square instantaneous field of view size of 1.08 km at nadir for a nominal altitude of 833 km." },
+]
+
+[[band]]
+name = "Channel 5"
+min_um = 11.5
+max_um = 12.5
+resolution_m = 1080
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "5 12.000 11.500 - 12.500 - <0.12 K, 0.21 mW/(m2 sr cm-1 )" },
+  { source = "eumetsat-avhrr-factsheet", quote = "leading to a square instantaneous field of view size of 1.08 km at nadir for a nominal altitude of 833 km." },
+]
+
+[[swath]]
+text = "Swath, AVHRR/3 on Metop (2 x 1446.58 km): 2893 km."
+cite = [
+  { source = "eumetsat-avhrr-l1b-product-guide", quote = "Swath width ±1446.58 km" },
+  { source = "eumetsat-avhrr-factsheet", quote = "There are 2048 Earth views per scan and per channel for a swath width of about ±1447 km (sampling time of 0.025 ms)." },
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "2893 km" },
+]
+
+[revisit]
+text = "Revisit: twice daily. About 14 orbits a day, around 100 minutes each."
+cite = [
+  { source = "eumetsat-metop", quote = "The satellites, which are identical, have an orbital period of around 100 minutes. They circle the planet 14 times a day covering every point of the Earth twice a day, continuously providing accurate, high-resolution observations of our planet and its atmosphere." },
+  { source = "eumetsat-metop-instruments", quote = "AVHRR provides global imagery twice a day, at 1km resolution (at nadir), in the visible and infrared bands of the electromagnetic spectrum." },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous polar, morning, about 817 km up. Equator crossing, local time: Metop-B 09:30 descending / 21:30 ascending (NOAA KLM Guide); Metop-C morning orbit; exact time not found in a primary source."
+cite = [
+  { source = "eumetsat-metop", quote = "operate in a sun-synchronous polar orbit, at an altitude of 817km." },
+  { source = "eumetsat-metop", quote = "The Metop satellites fly in a complementary orbit to the US NOAA (National Oceanic and Atmospheric Administration) satellites, with EUMETSAT taking operational responsibility for the morning orbit and NOAA for the afternoon orbit." },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "Morning orbit: 2130 LST ascending node, 0930 LST descending node" },
+]
+
+[[use]]
+text = "land and sea surface temperature, cloud cover, snow and ice cover, soil moisture, and vegetation"
+cite = [{ source = "eumetsat-metop-instruments", quote = "The AVHRR multi-purpose imaging instrument is used for global monitoring of land and sea surface temperature, cloud cover, snow and ice cover, soil moisture, and vegetation." }]
+
+[[use]]
+text = "vegetation change, active wildfires, flooding risk and volcanic eruptions"
+cite = [{ source = "eumetsat-metop-instruments", quote = "Due to its quick revisit times, the AVHRR has several applications such as monitoring vegetation change, active wildfires, flooding risk, and even volcanic eruptions." }]
+
+[[use]]
+text = "day and night cloud mapping, cloud top temperature, polar winds"
+cite = [{ source = "eumetsat-avhrr-factsheet", quote = "Day and night cloud mapping is the main application of AVHRR data in meteorology, especially at high latitudes where data from geostationary satellites are severely distorted due to Earth curvature." }]
+
+[[product]]
+product = "L1C"
+meaning = "NRSC Level-1C: each HRPT pass received in LAC mode at Shadnagar (around 09:30 and 21:30 IST) is processed with the AAPP package, radiometrically calibrated and geo-tagged into one HDF5 file in geographic latitude/longitude (WGS-84) at 1.1 km, holding top-of-atmosphere reflectance or brightness temperature for 5 channels, a lat/long grid, quality flags, sun-sensor angles and scan times, plus a JPEG quick-look and a .meta file."
+cite = [
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "The processing involves radiometric calibration and geo- tagging, resulting in a Level-1C (L1C) product." },
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "The ATOVS and AVHRR Pre-processing Package (AAPP) is used to process AVHRR Level-1B data and generate Level-1C products in HDF5 format." },
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "TOA/BT for 5 spectral channels" },
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "Data is acquired around 9.30 IST AND 21.30 IST every day." },
+]
+
+[[note]]
+text = "Sources differ on resolution at nadir: 1.08 km (EUMETSAT); about 1.1 km (EUMETSAT); 1 km (EUMETSAT)."
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "square instantaneous field of view size of 1.08 km at nadir" },
+  { source = "eumetsat-user-portal-avhrr-l1b-metop", quote = "As a high-resolution imager (about 1.1 km near nadir) its main purpose is to provide cloud and surface information" },
+  { source = "eumetsat-metop-instruments", quote = "with a spatial resolution of 1km at nadir" },
+]
+
+[[note]]
+text = "Sources differ on the swath (the NRSC guide gives two figures): ~2,700 km (NRSC/ISRO); 2893 km (NRSC/ISRO)."
+cite = [
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "covering a swath of ~2,700 km using a rotating mirror scan mechanism." },
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "2893 km" },
+]
+
+[[note]]
+text = "Sources differ on channel 2 lower limit: 0.725 um (EUMETSAT); 0.727 um (NRSC/ISRO)."
+cite = [
+  { source = "eumetsat-avhrr-factsheet", quote = "2 0.865 0.725 - 1.000 9:1 -" },
+  { source = "nrsc-bhoonidhi-metop-avhrr-l1c-guide", quote = "Band 2 0.727-1.0" },
+]

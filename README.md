@@ -27,6 +27,7 @@ needs your own free Bhoonidhi account.
 - Scenes from 1988 onwards. A weekly update adds the latest week of every
   product still being acquired, so the API runs up to a week behind
   the portal.
+- A reference library at `/library`: a fact sheet for every sensor in the archive and pages on remote sensing basics, its uses and the tools around the API, with every fact quoting its source. [docs/library.md](docs/library.md) explains how it is checked and how to add to it.
 
 ## Search it
 

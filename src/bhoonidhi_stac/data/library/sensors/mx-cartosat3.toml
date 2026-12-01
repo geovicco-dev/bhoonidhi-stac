@@ -1,0 +1,111 @@
+id = "mx-cartosat3"
+title = "Multispectral camera on CartoSat-3"
+kind = "optical"
+collections = ["cartosat-3-mx-spot"]
+not_found = ["No primary source gives a revisit time in days."]
+read_more = ["nrsc-cartosat-3-brochure-2021", "isro-cartosat-3", "nrsc-uim2024-cartosat-3-products"]
+
+[summary]
+text = "CartoSat-3's multispectral camera records four bands at 1.12 m over a swath of about 17 km, beside its 0.28 m panchromatic camera."
+cite = [
+  { source = "isro-cartosat-3", quote = "Cartosat-3 satellite is a third generation agile advanced satellite having high resolution imaging capability." },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Cartosat-3 provides Panchromatic imagery with a resolution of 0.28m and Multispectral imagery in four spectral bands with a spatial resolution 1.12 m, with a nominal swath of ~17 Km." },
+  { source = "isro-cartosat-3", quote = "Owner: ISRO" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Cartosat-3 provides Panchromatic imagery with a resolution of 0.28m and Multispectral imagery in four spectral bands with a spatial resolution 1.12 m, with a nominal swath of ~17 Km." },
+]
+
+[instrument]
+name = "Multispectral (MX) camera"
+acronym = "MX"
+operator = "ISRO"
+cite = [
+  { source = "isro-cartosat-3", quote = "Cartosat-3 satellite is a third generation agile advanced satellite having high resolution imaging capability." },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Cartosat-3 provides Panchromatic imagery with a resolution of 0.28m and Multispectral imagery in four spectral bands with a spatial resolution 1.12 m, with a nominal swath of ~17 Km." },
+  { source = "isro-cartosat-3", quote = "Owner: ISRO" },
+]
+
+[[band]]
+name = "B1"
+min_um = 0.45
+max_um = 0.52
+resolution_m = 1.12
+cite = [
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "B1:0.45 - 0.52" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Ground Sampling 0.28 m 1.12 m" },
+  { source = "ceos-instrument-1611", quote = "1.12 m" },
+]
+
+[[band]]
+name = "B2"
+min_um = 0.52
+max_um = 0.59
+resolution_m = 1.12
+cite = [{ source = "nrsc-cartosat-3-brochure-2021", quote = "B2:0.52 - 0.59" }]
+
+[[band]]
+name = "B3"
+min_um = 0.62
+max_um = 0.68
+resolution_m = 1.12
+cite = [{ source = "nrsc-cartosat-3-brochure-2021", quote = "B3:0.62 - 0.68" }]
+
+[[band]]
+name = "B4"
+min_um = 0.77
+max_um = 0.86
+resolution_m = 1.12
+cite = [{ source = "nrsc-cartosat-3-brochure-2021", quote = "B4:0.77 - 0.86" }]
+
+[[swath]]
+text = "Swath, MX nominal: 17 km."
+cite = [
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Swath ~17 Km ~17 Km" },
+  { source = "nrsc-cartosat-3-sample-specs", quote = "Swath: 17 X 17 km" },
+]
+
+[[swath]]
+text = "Swath, MX 10 km sub-swath product: 10 km."
+cite = [{ source = "nrsc-uim2024-cartosat-3-products", quote = "MX 1.1m Standard Georeferenced product, 10 km swath: Product Code STUCMSOTD, 10km swath is constituted from the center of the array approximately, 4Km/6Km towards west and East (right and left side extreme swath pixels are omitted accordingly)." }]
+
+[revisit]
+text = "Agile satellite steerable up to 45 degrees along track and 26 degrees across track; no primary source found gives a revisit in days."
+cite = [{ source = "nrsc-cartosat-3-brochure-2021", quote = "The satellite is capable of steering up to +45° and +26 ° along and across the track respectively." }]
+
+[orbit]
+text = "Orbit: polar sun-synchronous, about 505 km up. Equator crossing, local time: 09:30."
+cite = [
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Orbit Height (Km) 505 Km" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Local Time of Equator Crossing 9:30 am" },
+  { source = "isro-pslv-c47-cartosat-3-launch-kit", quote = "Mean Altitude - 509 km" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Orbit Type Polar, Sun Synchronous (SSO)" },
+  { source = "isro-mission-pslv-c47", quote = "About 17 minutes and 38 seconds after lift-off, Cartosat-3 was injected into an orbit of 509 km at an inclination of 97.5 degree to the equator." },
+]
+
+[[use]]
+text = "large scale urban planning, rural resource and infrastructure development, coastal land use and land cover"
+cite = [{ source = "isro-cartosat-3", quote = "Cartosat-3 will address the increased user’s demands for large scale urban planning, rural resource and infrastructure development, coastal land use and land cover etc." }]
+
+[[use]]
+text = "cartographic applications at cadastral level, precision farming, crop insurance, taxation, disasters at micro level, utility mapping and GIS"
+cite = [{ source = "nrsc-cartosat-3-brochure-2021", quote = "Cartosat-3 data will meet the increasing user demands for cartographic applications at cadastral level, Precision farming, crop insurance, taxation, disasters at micro level, urban and rural resource management, coastal land use and regulation, utility mapping and GIS applications." }]
+
+[[use]]
+text = "small area of interest or point of interest studies (sub-swath products)"
+cite = [{ source = "nrsc-uim2024-cartosat-3-products", quote = "Suitable for small AOI or Point of Interest based studies" }]
+
+[[product]]
+product = "17km-swath"
+meaning = "Full-swath (~17 km) Cartosat-3 MX product at 1.1 m; NRSC lists MX 1.1 m ortho-rectified and geo ortho kit products as operational. The disclaimer notes that about 370 m of Band 3 to the right of swath centre is synthesised."
+cite = [
+  { source = "nrsc-uim2024-cartosat-3-products", quote = "Currently operational products from Cartosat-3 Mission are PAN 0.28m & MX 1.1m Ortho rectified and Geo Ortho kit products." },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Swath ~17 Km ~17 Km" },
+  { source = "nrsc-cartosat-3-products-disclaimer", quote = "For Band3, ~370m equivalent pixels from the center of the swath towards right side of the swath are synthesized using synchronously acquired data." },
+]
+
+[[product]]
+product = "10km-swath"
+meaning = "MX 1.1 m standard georeferenced product cut to a ~10 km sub-swath from the centre of the array (product code STUCMSOTD), dropping the edge pixels to give uniform radiometric quality across the swath."
+cite = [
+  { source = "nrsc-uim2024-cartosat-3-products", quote = "MX 1.1m Standard Georeferenced product, 10 km swath: Product Code STUCMSOTD, 10km swath is constituted from the center of the array approximately, 4Km/6Km towards west and East (right and left side extreme swath pixels are omitted accordingly)." },
+  { source = "isro-bhoonidhi-newsletter-2024-1", quote = "MX 1.1m Standard Georeferenced product, 10km swath : This product enables uniform radiometric quality across the complete swath." },
+]

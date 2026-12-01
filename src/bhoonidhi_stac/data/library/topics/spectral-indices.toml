@@ -1,0 +1,114 @@
+id = "spectral-indices"
+kind = "concept"
+title = "Spectral indices: NDVI and NDWI"
+summary = "What an index is for, and how NDVI and NDWI are worked out from two bands."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "A spectral index combines two or more bands into one number per pixel that highlights something, such as green vegetation or open water."
+cite = [{ source = "usgs-lpdaac-hls-vegetation-indices-user-guide-v2", quote = "These indices combine specific bands of satellite data to quantify various aspects of vegetation, such as the overall biomass." }]
+
+[[section.sentence]]
+text = "Indices work because surfaces differ in how they reflect at different wavelengths; a ratio of two bands brings out those differences."
+cite = [{ source = "nrcan-image-transformations", quote = "Image ratioing serves to highlight subtle variations in the spectral responses of various surface covers." }]
+
+[[section.sentence]]
+text = "Because a ratio uses relative rather than absolute brightness, it also reduces the effect of uneven lighting on slopes."
+cite = [{ source = "nrcan-image-transformations", quote = "Another benefit of spectral ratioing is that, because we are looking at relative values (i.e. ratios) instead of absolute brightness values, variations in scene illumination as a result of topographic effects are reduced." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "NDVI, the Normalized Difference Vegetation Index, is near infrared minus red, divided by near infrared plus red: NDVI = (NIR - Red) / (NIR + Red)."
+cite = [
+  { source = "nasa-earth-observatory-measuring-vegetation", quote = "Nearly all satellite Vegetation Indices employ this difference formula to quantify the density of plant growth on the Earth — near-infrared radiation minus visible radiation divided by near-infrared radiation plus visible radiation." },
+  { source = "nasa-earth-observatory-measuring-vegetation", quote = "The result of this formula is called the Normalized Difference Vegetation Index (NDVI)." },
+  { source = "usgs-lpdaac-hls-vegetation-indices-user-guide-v2", quote = "and red reflectance, NDVI provides indications of vegetation density and stress levels, proving invaluable for environmental monitoring and vegetation assessment (Tucker 1979)." },
+]
+
+[[section.sentence]]
+text = "It works because healthy leaves absorb red light and reflect near infrared strongly, while soil and water reflect the two about equally."
+cite = [
+  { source = "nrcan-image-transformations", quote = "Healthy vegetation reflects strongly in the near-infrared portion of the spectrum while absorbing strongly in the visible red." },
+  { source = "nrcan-image-transformations", quote = "Other surface types, such as soil and water, show near equal reflectances in both the near-infrared and red portions." },
+]
+
+[[section.sentence]]
+text = "The normalised difference of the red and near-infrared bands goes back to Rouse and colleagues (1974), who used ERTS-1 (Landsat 1) MSS bands 5 and 7 to monitor rangeland vegetation; they called it the Band Ratio Parameter, not NDVI."
+cite = [
+  { source = "nasa-ntrs-rouse-1974-monitoring-vegetation-great-plains-erts", quote = "The specific parameter employed is the Band Ratio Parameter (BRP) defined as the difference in the ERTS radiance value measured in bands 5 and 7, divided by their sum." },
+  { source = "nasa-ntrs-rouse-1974-record", quote = "Radiance values recorded in ERTS-1 spectral bands 5 and 7, corrected for sun angle, are used to compute a band ratio parameter which is shown to be correlated with aboveground green biomass on rangelands." },
+]
+
+[[section.sentence]]
+text = "On that sensor band 5 is red (0.6 to 0.7 micrometres) and band 7 is near infrared (0.8 to 1.1 micrometres)."
+cite = [{ source = "nrcan-image-transformations", quote = "Thus, a ratio image of Landsat MSS Band 7 (Near-Infrared - 0.8 to 1.1 mm) divided by Band 5 (Red - 0.6 to 0.7 mm) would result in ratios much greater than 1.0 for vegetation, and ratios around 1.0 for soil and water." }]
+
+[[section.sentence]]
+text = "Rouse and colleagues also took the square root of the parameter plus a constant, which they called the Transformed Vegetation Index."
+cite = [{ source = "nasa-ntrs-rouse-1974-monitoring-vegetation-great-plains-erts", quote = "This parameter, termed the 3 12 Transformed Vegetation Index (TVI), is equal to the square-root of the BRP plus an arbitrary constant." }]
+
+[[section.sentence]]
+text = "NDVI runs from -1 to +1: values of 0.1 and below are bare rock, sand or snow, about 0.2 to 0.3 are shrub and grassland, and 0.6 to 0.8 are dense forest."
+cite = [
+  { source = "nasa-earth-observatory-measuring-vegetation", quote = "Very low values of NDVI (0.1 and below) correspond to barren areas of rock, sand, or snow." },
+  { source = "nasa-earth-observatory-measuring-vegetation", quote = "Moderate values represent shrub and grassland (0.2 to 0.3), while high values indicate temperate and tropical rainforests (0.6 to 0.8)." },
+]
+
+[[section.sentence]]
+text = "NDWI, the Normalized Difference Water Index of McFeeters (1996), is green minus near infrared, divided by green plus near infrared; it was designed to pick out open water."
+cite = [
+  { source = "esa-snap-ndwi2-algorithm-specification", quote = "The second Normalized Difference Water Index algorithm was developed by McFeeters (1996) to detect surface waters in wetland environments and to allow for the measurement of surface water extent ." },
+  { source = "esa-snap-ndwi2-algorithm-specification", quote = "NDWI2 = (green_factor * green - IR_factor * near_IR) / (green_factor * green + IR_factor * near_IR)" },
+  { source = "crossref-mcfeeters-1996-ndwi-metadata", quote = "The use of the Normalized Difference Water Index (NDWI) in the delineation of open water features" },
+]
+
+[[section.sentence]]
+text = "High NDWI values mean water; low values mean soil or vegetation."
+cite = [{ source = "usgs-lpdaac-hls-vegetation-indices-user-guide-v2", quote = "High NDWI values indicate the presence of water, while low values indicate non-water features like soil or vegetation." }]
+
+[[section.sentence]]
+text = "Beware of the name: Gao (1996) published a different index also called NDWI, using near infrared and shortwave infrared to measure water in plants; NASA's HLS products call that one NDMI."
+cite = [
+  { source = "usgs-lpdaac-hls-vegetation-indices-user-guide-v2", quote = "Developed to quantify vegetation moisture content or water stress, the Normalized Difference Moisture Index (NDMI) leverages the difference between NIR and shortwave infrared (SWIR) reflectance (Gao 1996)." },
+  { source = "usgs-lpdaac-hls-vegetation-indices-user-guide-v2", quote = "Gao, B. C. (1996). NDWI—A normalized difference water index for remote sensing of vegetation liquid water from space." },
+]
+
+[[section.sentence]]
+text = "Index thresholds are not universal; the water threshold, for example, changes with the bands used and with how much of a pixel is water."
+cite = [{ source = "usgs-ji-2009-dynamic-thresholds-ndwi", quote = "However, two major problems have been often encountered: (a) NDWIs calculated from different band combinations [visible, nearinfrared, or shortwave-infrared (SWIR)] can generate different results, and (b) NDWI thresholds vary depending on the proportions of subpixel water/non-water components." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Any sensor with red and near-infrared bands can give NDVI, and any with green and near-infrared bands can give NDWI; values are most comparable between dates when computed from surface reflectance."
+cite = [
+  { source = "nasa-earth-observatory-measuring-vegetation", quote = "NDVI is calculated from the visible and near-infrared light reflected by vegetation." },
+  { source = "usgs-landsat-collection-2-surface-reflectance", quote = "Surface reflectance improves comparison between multiple images over the same region by accounting for atmospheric effects such as aerosol scattering and thin clouds, which can help in the detection and characterization of Earth surface change." },
+]
+
+[[read_more]]
+source = "nasa-ntrs-rouse-1974-monitoring-vegetation-great-plains-erts"
+what = "The 1974 ERTS-1 symposium paper by Rouse and colleagues that introduced the normalised red and near-infrared band ratio (scanned PDF)."
+
+[[read_more]]
+source = "nasa-earth-observatory-measuring-vegetation"
+what = "NASA Earth Observatory's explanation of NDVI: why it works, the formula and typical values."
+
+[[read_more]]
+source = "esa-snap-ndwi2-algorithm-specification"
+what = "ESA's algorithm note for the McFeeters (1996) NDWI, with the formula."
+
+[[read_more]]
+source = "usgs-lpdaac-hls-vegetation-indices-user-guide-v2"
+what = "NASA LP DAAC's guide to the HLS vegetation index products, with formulas and original references for NDVI, NDWI, NDMI and others."
+
+[[read_more]]
+source = "nrcan-image-transformations"
+what = "Band ratios and why they bring out vegetation, with a Landsat MSS example."

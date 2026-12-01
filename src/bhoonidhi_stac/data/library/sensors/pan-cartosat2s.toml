@@ -1,0 +1,74 @@
+id = "pan-cartosat2s"
+title = "Panchromatic camera on the CartoSat-2 series (CartoSat-2S)"
+kind = "optical"
+collections = ["cartosat-2s-pan-spot"]
+not_found = ["No ISRO or NRSC document gives a revisit time.", "ISRO calls these satellites the Cartosat-2 series; the name CartoSat-2S is Bhoonidhi's."]
+read_more = ["isro-cartosat-2-series-pslv-c34", "isro-dos-space-in-parliament-monsoon-2017", "nrsc-cartosat-2s-sample-specs"]
+
+[summary]
+text = "The Cartosat-2 series satellites launched from 2016 (CartoSat-2S in this archive) carry a panchromatic camera for black and white images at sub-metre resolution, alongside a multispectral camera."
+cite = [
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "After its injection into a 505 km polar Sun Synchronous Orbit by PSLV-C34, the satellite was brought to operational configuration following which it will begin providing regular remote sensing services using Panchromatic and Multi-spectral cameras." },
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "Owner: ISRO" },
+  { source = "isro-dos-space-in-parliament-monsoon-2017", quote = "The Cartosat-2 series satellite provides high resolution images of earth's surface at sub-meter resolution (Black & White image) and at 2-meter resolution (4-band colored image) for large scale mapping applications." },
+  { source = "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", quote = "The PAN image can take panchromatic (black and white) in a selected portion of the visible and near-infrared spectrum (0.50 - 0.85 μm)." },
+]
+
+[instrument]
+name = "Panchromatic camera (PAN) of the Cartosat-2 series satellites (CartoSat-2S in Bhoonidhi)"
+acronym = "PAN"
+operator = "ISRO"
+cite = [
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "After its injection into a 505 km polar Sun Synchronous Orbit by PSLV-C34, the satellite was brought to operational configuration following which it will begin providing regular remote sensing services using Panchromatic and Multi-spectral cameras." },
+  { source = "isro-cartosat-2-series-pslv-c34", quote = "Owner: ISRO" },
+  { source = "isro-dos-space-in-parliament-monsoon-2017", quote = "The Cartosat-2 series satellite provides high resolution images of earth's surface at sub-meter resolution (Black & White image) and at 2-meter resolution (4-band colored image) for large scale mapping applications." },
+]
+
+[[band]]
+name = "PAN"
+min_um = 0.5
+max_um = 0.85
+panchromatic = true
+resolution_m = 0.6
+cite = [
+  { source = "iieta-ts-2021-pendyala-cartosat-2s-building-footprints", quote = "The PAN image can take panchromatic (black and white) in a selected portion of the visible and near-infrared spectrum (0.50 - 0.85 μm)." },
+  { source = "nrsc-cartosat-2s-sample-specs", quote = "Resolution: 0.6 mtrs" },
+  { source = "oscar-pan-cartosat-2c-d", quote = "0.65 m s.s.p." },
+  { source = "ceos-instrument-1647", quote = "Pan: 450 nm - 900 nm" },
+]
+
+[[swath]]
+text = "Swath, PAN (Bhoonidhi product): 9 km."
+cite = [{ source = "nrsc-cartosat-2s-sample-specs", quote = "Swath: 9 X 9 km" }]
+
+[[swath]]
+text = "Swath, PAN (WMO OSCAR, secondary): 10 km."
+cite = [{ source = "oscar-pan-cartosat-2c-d", quote = "Pushbroom, 12288 pixel/line, swath 10 km." }]
+
+[revisit]
+text = "Scene-specific imaging by an agile satellite; no primary source gives a revisit figure. WMO OSCAR (secondary) gives a repeat for a selected scene of one week minimum."
+cite = [{ source = "oscar-pan-cartosat-2c-d", quote = "Depending on pointing strategy. Repeat cycle for a selected local scene: one week minimum, in daylight" }]
+
+[orbit]
+text = "Orbit: circular polar sun-synchronous, about 505 km up. Equator crossing, local time: 09:30."
+cite = [
+  { source = "isro-pslv-c34-cartosat-2-series-brochure", quote = "Orbit height 505 km" },
+  { source = "isro-pslv-c34-cartosat-2-series-brochure", quote = "Local time of Equator crossing 9:30 am" },
+  { source = "isro-pslv-c34-cartosat-2-series-brochure", quote = "Orbit type Circular polar Sun Synchronous" },
+]
+
+[[use]]
+text = "cartographic applications, urban and rural applications, coastal land use and regulation, utility management, land use maps, change detection, LIS and GIS applications"
+cite = [{ source = "isro-cartosat-2-series-pslv-c34", quote = "The imagery of Cartosat-2 series satellite will be useful cartographic applications, urban and rural applications, coastal land use and regulation, utility management like road network monitoring, water distribution, creation of land use maps, precision study, change detection to bring out geographical and manmade features and various other Land Information System (LIS) and Geographical Information System (GIS) applications." }]
+
+[[use]]
+text = "large scale mapping applications"
+cite = [{ source = "isro-dos-space-in-parliament-monsoon-2017", quote = "The Cartosat-2 series satellite provides high resolution images of earth's surface at sub-meter resolution (Black & White image) and at 2-meter resolution (4-band colored image) for large scale mapping applications." }]
+
+[[product]]
+meaning = "NRSC describes Cartosat-2S PAN standard data products, 0.6 m, 9 x 9 km scenes, noting possible blur, noise or radiometric imbalance in the optical butting zone; data finer than 5 m are free to Indian government entities and priced for others."
+cite = [
+  { source = "nrsc-cartosat-2s-products-disclaimer", quote = "Disclaimer: Cartosat-2S PAN Standard Data Products" },
+  { source = "nrsc-cartosat-2s-sample-specs", quote = "Resolution: 0.6 mtrs" },
+  { source = "nrsc-bhoonidhi-brochure-2025", quote = "Data finer than 5m spatial resolution: Available free of charge to all Government entities through ISRO." },
+]

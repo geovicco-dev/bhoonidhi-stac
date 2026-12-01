@@ -1,0 +1,96 @@
+id = "land-use-and-urban"
+kind = "use"
+title = "Land use, land cover and cities"
+summary = "Mapping land use and land cover and watching cities grow."
+related_keywords = ["optical"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Land use and land cover maps show what covers the ground (forest, crops, water, built-up land) and how it is used, which helps planners understand the landscape."
+cite = [{ source = "nrsc-lulc-overview", quote = "Land Use Land Cover (LULC) maps of an area provide information to help users to understand the current landscape." }]
+
+[[section.sentence]]
+text = "NRSC maps India's land use and land cover at several scales: every year at 1:250,000, and at 1:50,000 for 2005-06, 2011-12 and 2015-16."
+cite = [
+  { source = "nrsc-lulc-applications", quote = "Land Use Land Cover information in 1:50,000 scale is generated in the country using three seasons of IRS LISS-III data from 2005-06, 2011-12, and 2015-16." },
+  { source = "nrsc-lulc-applications", quote = "AWiFS sensor data onboard Resourcesat-1, 2, and 2A is extensively used for this project, and annual maps are generated every year since the 2004-05 crop year." },
+]
+
+[[section.sentence]]
+text = "Comparing maps or images from different years shows land cover change, such as urban growth or forest loss."
+cite = [
+  { source = "nasa-arset-change-detection-land-cover", quote = "These changes can affect deforestation, ecological communities, wildfire extent, and urban growth." },
+  { source = "nasa-landsat-urban-development", quote = "Using Landsat data, people can monitor urban change and also forecast patterns of change in future urban landscapes." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "NRSC's 1:50,000 maps use a 54-class system, and the maps are hosted on Bhuvan as LULC 50K."
+cite = [
+  { source = "nrsc-lulc-applications", quote = "A 54-level classification system is used while mapping the land use / land cover classes." },
+  { source = "nrsc-lulc-applications", quote = "The LULC-50K information is hosted on Bhuvan –LULC 50K." },
+]
+
+[[section.sentence]]
+text = "For village and panchayat planning NRSC mapped land use at 1:10,000 with Resourcesat-2 LISS-IV (5.8 m)."
+cite = [{ source = "nrsc-lulc-applications", quote = "Land Use Land Cover (LULC) mapping was carried out at 1:10000 scale using satellite data of Resourcesat-2 LISS-IV sensor, which has a spatial resolution of 5.8m under the SIS-DP project, and is hosted on the Bhuvan Panchayat portal." }]
+
+[[section.sentence]]
+text = "ESA WorldCover is a free global land cover map at 10 m with 11 classes, made from Sentinel-1 and Sentinel-2."
+cite = [{ source = "esa-worldcover-about", quote = "The key outcome of this project was the release in October 2021 of a freely accessible global land cover product at 10 m resolution for 2020 based on both Sentinel-1 and Sentinel-2 data, containing 11 land cover classes and independently validated with a global overall accuracy of about 75%." }]
+
+[[section.sentence]]
+text = "Common change detection methods are image subtraction and comparing classifications from different dates."
+cite = [{ source = "nasa-arset-change-detection-land-cover", quote = "Attendees learned change detection methods including image subtraction and classification." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Medium resolution optical sensors (Landsat at 30 m, LISS-III at 23.5 m) are the workhorses, and Landsat's long record makes it suited to tracking change over decades."
+cite = [
+  { source = "nasa-landsat-urban-development", quote = "Landsat sensors employ a spatial resolution of 30 m, an ideal scale for observing human impacts on the land." },
+  { source = "usgs-annual-nlcd-fact-sheet", quote = "Annual NLCD was derived primarily from the long Landsat satellite data record, and it includes data from other sources (U.S. Geological Survey, 2024)." },
+]
+
+[[section.sentence]]
+text = "Visible and infrared reflectance separate natural surfaces from impervious ones such as roads and roofs."
+cite = [{ source = "nasa-landsat-urban-development", quote = "Landsat observations of visible and infrared reflectivity are highly effective at quantifying changes in land use from pervious to impervious surfaces." }]
+
+[[section.sentence]]
+text = "Thermal bands show urban heat islands."
+cite = [{ source = "nasa-landsat-urban-development", quote = "Landsat’s thermal imaging capacity clearly indicates where temperatures are heightened by urban landscapes." }]
+
+[[section.sentence]]
+text = "Radar is now being added to optical data for land cover mapping, though its use at large scale is newer."
+cite = [{ source = "esa-worldcover-about", quote = "The use of SAR data such as Sentinel-1 to produce large area land cover maps is still in its infancy." }]
+
+[[read_more]]
+source = "nrsc-lulc-applications"
+what = "NRSC's national land use land cover programme: scales, sensors, years and the Bhuvan portals."
+
+[[read_more]]
+source = "nrsc-lulc-overview"
+what = "NRSC's short overview of its annual, 5-yearly and 1:10,000 land use mapping."
+
+[[read_more]]
+source = "esa-worldcover-about"
+what = "How ESA's 10 m global land cover maps were made from Sentinel-1 and Sentinel-2, and their accuracy."
+
+[[read_more]]
+source = "usgs-annual-nlcd-fact-sheet"
+what = "USGS fact sheet on the Annual National Land Cover Database, a Landsat-based land cover and change record."
+
+[[read_more]]
+source = "nasa-arset-change-detection-land-cover"
+what = "A NASA training on land cover change detection by image subtraction and classification."
+
+[[read_more]]
+source = "nasa-landsat-urban-development"
+what = "NASA's account of how Landsat is used to map urban growth, impervious surfaces and heat islands."

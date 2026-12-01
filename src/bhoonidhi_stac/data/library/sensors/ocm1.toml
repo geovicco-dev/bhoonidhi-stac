@@ -1,0 +1,125 @@
+id = "ocm1"
+title = "Ocean Colour Monitor on OceanSat-1"
+kind = "optical"
+collections = ["oceansat-1-ocm"]
+not_found = ["No NRSC document for OceanSat-1 OCM products was found; the ISRO brochure is a scanned PDF with no readable text."]
+read_more = ["ursc-irs-payload-at-glance", "isro-oceansat-irs-p4"]
+
+[summary]
+text = "The Ocean Colour Monitor on OceanSat-1 (IRS-P4) was an eight-band optical camera for studying the oceans; the mission ended in August 2010 after 11 years."
+cite = [
+  { source = "isro-oceansat-irs-p4", quote = "This satellite carries Ocean Colour Monitor (OCM) and a Multi - frequency Scanning Microwave Radiometer (MSMR) for oceanographic studies." },
+  { source = "isro-oceansat-irs-p4", quote = "Mission completed on August 8, 2010 after serving for 11 years and 2 months." },
+  { source = "ursc-irs-payload-at-glance", quote = "OCM operates in eight spectral bands. The imaging principle of OCM is based on push-broom" },
+]
+
+[instrument]
+name = "Ocean Colour Monitor (OCM) on IRS-P4 (Oceansat-1)"
+acronym = "OCM"
+operator = "ISRO"
+cite = [
+  { source = "isro-oceansat-irs-p4", quote = "This satellite carries Ocean Colour Monitor (OCM) and a Multi - frequency Scanning Microwave Radiometer (MSMR) for oceanographic studies." },
+  { source = "isro-oceansat-irs-p4", quote = "Mission completed on August 8, 2010 after serving for 11 years and 2 months." },
+]
+
+[[band]]
+name = "B1"
+min_um = 0.402
+max_um = 0.422
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B1: 402-422" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[band]]
+name = "B2"
+min_um = 0.433
+max_um = 0.453
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B2: 433-453" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[band]]
+name = "B3"
+min_um = 0.48
+max_um = 0.5
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B3: 480-500" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[band]]
+name = "B4"
+min_um = 0.5
+max_um = 0.52
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B4: 500-520" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[band]]
+name = "B5"
+min_um = 0.545
+max_um = 0.565
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B5: 545-565" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[band]]
+name = "B6"
+min_um = 0.66
+max_um = 0.68
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B6: 660-680" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[band]]
+name = "B7"
+min_um = 0.745
+max_um = 0.785
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B7: 745-785" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[band]]
+name = "B8"
+min_um = 0.845
+max_um = 0.885
+resolution = "360 (across track) x 252 (along track)"
+cite = [
+  { source = "ursc-irs-payload-at-glance", quote = "B8: 845-885" },
+  { source = "ursc-irs-payload-at-glance", quote = "IGFOV 360m (across track) X 252m (along track)" },
+]
+
+[[swath]]
+text = "Swath, OCM: > 1420 km."
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "large field of view (± 43° providing a swath of 1420 km)" }]
+
+[revisit]
+text = "Repeat cycle: 2 days. Revisit: 2 days. Payload tiltable by plus or minus 20 degrees along track to avoid sun glint."
+cite = [
+  { source = "isro-oceansat-irs-p4", quote = "Repetitivity cycle 2 days" },
+  { source = "ursc-irs-payload-at-glance", quote = "Repetivity 2 days (29 orbits)" },
+]
+
+[orbit]
+text = "Orbit: Polar Sun-synchronous, inclination 98.28 degrees, about 720 km up. Equator crossing, local time: 12 noon."
+cite = [
+  { source = "isro-oceansat-irs-p4", quote = "Altitude 720 km" },
+  { source = "isro-oceansat-irs-p4", quote = "Local time of Eq. crossing 12 noon" },
+]
+
+[[use]]
+text = "chlorophyll, yellow substance and suspended sediments in ocean waters; potential fishing zones; coastal zone management"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "chlorophyll content, yellow substance and suspended sediments in ocean waters" }]

@@ -1,0 +1,202 @@
+id = "eos04-sar"
+title = "C-band SAR on EOS-04 (RISAT-1A)"
+kind = "radar"
+collections = ["eos-04-sar-crs", "eos-04-sar-frs1", "eos-04-sar-frs2", "eos-04-sar-mrs"]
+not_found = ["The handbook gives no incidence angle range for each imaging mode, only the radar's overall range of 12.4 to 55.5 degrees and look angles of 11 to 49 degrees in its product tables."]
+read_more = ["nrsc-eos-04-handbook", "nrsc-eos-04-data-products-format", "nrsc-eos-04-brochure"]
+
+[summary]
+text = "EOS-04 (RISAT-1A) is ISRO's radar imaging satellite that followed RISAT-1: it carries a C-band synthetic aperture radar that images in all weather, with stripmap and ScanSAR modes like RISAT-1's."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "EOS-04 (RISAT-1A) Hand Book" },
+  { source = "nrsc-eos-04-data-products-format", quote = "EOS-04 is a follow on mission of RISAT-1 with the imaging modes similar to RISAT-1 viz. STRIPMAP, SCANSAR and SPOTLIGHT." },
+  { source = "nrsc-eos-04-brochure", quote = "EOS-04 carrying a C-band Synthetic Aperture Radar (SAR )is a follow-on mission to RISAT-1 launched in 2012." },
+  { source = "isro-eos-04", quote = "EOS-04 is a Radar Imaging Satellite designed to provide high quality images under all weather conditions" },
+]
+
+[instrument]
+name = "C-band Synthetic Aperture Radar (SAR) on EOS-04 (RISAT-1A)"
+acronym = "SAR"
+operator = "ISRO (data products from NRSC, product software from SAC)"
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "EOS-04 (RISAT-1A) Hand Book" },
+  { source = "nrsc-eos-04-data-products-format", quote = "EOS-04 is a follow on mission of RISAT-1 with the imaging modes similar to RISAT-1 viz. STRIPMAP, SCANSAR and SPOTLIGHT." },
+  { source = "nrsc-eos-04-brochure", quote = "EOS-04 carrying a C-band Synthetic Aperture Radar (SAR )is a follow-on mission to RISAT-1 launched in 2012." },
+]
+
+[radar]
+frequency_band = "C"
+center_frequency_ghz = 5.4
+wavelength_cm = 5.6
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "The EOS-04 SAR operates in C-band at a frequency of 5.4 GHz." },
+  { source = "nrsc-eos-04-handbook", quote = "Frequency 5.4 GHz + 37.5 MHz" },
+  { source = "nrsc-eos-04-handbook", quote = "However, in order to avoid WLAN interference, the centre frequency of payload is shifted from 5.35 GHz to 5.4 GHz." },
+  { source = "nrsc-eos-04-handbook", quote = "stands for wavelength which is 5.6 cm" },
+]
+
+[[radar.mode]]
+name = "Fine Resolution Stripmap Mode-1 (FRS-1)"
+collections = ["eos-04-sar-frs1"]
+short = "FRS-1"
+resolution = "3 m (azimuth 3 m, slant range 2 m)"
+swath = "25 (20 in full-pol) km"
+polarisation_note = "Single; Dual; Circular (hybrid); Full (quad)"
+incidence = "12.4 to 55.5 (payload range) degrees"
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Fine Resolution Stripmap Mode-1 (FRS-1): 3 m resolution, 25 km swath, Single, Dual, Circular/ Full-Pol" },
+  { source = "nrsc-eos-04-brochure", quote = "FRS-1 25 #20 100-650 #100-400 Single, Dual, 3m x 2m" },
+  { source = "nrsc-eos-04-handbook", quote = "Incidence Angle (deg) 12.4-55.5" },
+]
+
+[[radar.mode]]
+name = "Fine Resolution Stripmap Mode-2 (FRS-2)"
+collections = ["eos-04-sar-frs2"]
+short = "FRS-2"
+resolution = "3 m azimuth, 4 m slant range"
+swath = "20 (handbook system overview) or 25 (handbook Table-2, brochure, announcement); 20 in full-pol km"
+polarisation_note = "Single; Dual; Circular (hybrid); Full (quad)"
+incidence = "12.4 to 55.5 (payload range) degrees"
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Fine Resolution Stripmap Mode-2 (FRS-2): 3 m resolution, 20 km swath, Single, Dual, Circular/ Full-Pol." },
+  { source = "nrsc-eos-04-brochure", quote = "FRS-2 25 #20 100-650 #100-400 3m x 4m" },
+  { source = "nrsc-eos-04-data-products-format", quote = "Full – Polarimetry imaging capability has been introduced in EOS-04 thereby the alternate polarization Fine Resolution Stripmap-2 (FRS-2) mode being replaced by Full-polarization FRS-2 mode." },
+]
+
+[[radar.mode]]
+name = "Medium Resolution ScanSAR Mode (MRS), 8 beams"
+collections = ["eos-04-sar-mrs"]
+short = "MRS"
+resolution = "33 m azimuth, 8 m slant range"
+swath = "160 (115 in full-pol; 6-beam variant 115) km"
+polarisation_note = "Single; Dual; Circular (hybrid); Full (quad)"
+incidence = "12.4 to 55.5 (payload range) degrees"
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Medium Resolution scanSAR Mode (MRS): 33 m resolution, 160 km swath, Single, Dual, Circular/ Full-Pol." },
+  { source = "nrsc-eos-04-brochure", quote = "MRS (8-Beam) 160 #115 100-650 #100-400 33m x 8m" },
+]
+
+[[radar.mode]]
+name = "Coarse Resolution ScanSAR Mode (CRS), 12 beams"
+collections = ["eos-04-sar-crs"]
+short = "CRS"
+resolution = "50 m azimuth (48 m in the product specification), 8 m slant range"
+swath = "223 (168 in full-pol) km"
+polarisation_note = "Single; Dual; Circular (hybrid); Full (quad)"
+incidence = "12.4 to 55.5 (payload range) degrees"
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Coarse Resolution scanSAR Mode (CRS): 50 m resolution, 223 km swath, Single, Dual, Circular/ Full-Pol." },
+  { source = "nrsc-eos-04-brochure", quote = "CRS 223 #168 100-650 #100-400 50m x 8m" },
+  { source = "nrsc-eos-04-data-products-format", quote = "L1SLC 11-49 160*223 1/1 48/8.8 26.8/7.2 S/D/C" },
+]
+
+[[swath]]
+text = "Swath, FRS-1: 25 (20 full-pol) km."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "Swath (km) 15 25/20# 25/20# 160/115# 223/168#" }]
+
+[[swath]]
+text = "Swath, FRS-2: 25 (20 full-pol) in Table-3; 20 in the system overview km."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Swath (km) 15 25/20# 25/20# 160/115# 223/168#" },
+  { source = "nrsc-eos-04-handbook", quote = "Fine Resolution Stripmap Mode-2 (FRS-2): 3 m resolution, 20 km swath" },
+]
+
+[[swath]]
+text = "Swath, MRS: 160 (115 full-pol) km."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "Swath (km) 15 25/20# 25/20# 160/115# 223/168#" }]
+
+[[swath]]
+text = "Swath, CRS: 223 (168 full-pol) km."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "Swath (km) 15 25/20# 25/20# 160/115# 223/168#" }]
+
+[revisit]
+text = "Repeat cycle: 17 days. India is covered systematically in MRS mode on descending passes every 17 days (one MRS cycle)."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Repeat cycle 257 orbits in 17 days" },
+  { source = "nrsc-eos-04-data-products-format", quote = "Indian Landmass systematically covered in EOS-04 Medium Resolution ScanSAR (MRS-33 m Resolution) mode every 17 days." },
+  { source = "nrsc-eos-04-brochure", quote = "Descending Passes : Undisturbed systematic coverage in MRS mode with 8 beams everyday" },
+]
+
+[orbit]
+text = "Orbit: Sun-synchronous polar, inclination 97.5 degrees, about 524.87 km up. Equator crossing, local time: 6 AM (descending) / 6 PM."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "Orbit Sun synchronous (6 AM -descending / 6 PM equatorial crossing)" },
+  { source = "nrsc-eos-04-handbook", quote = "Altitude 524.87 km" },
+  { source = "nrsc-eos-04-handbook", quote = "Inclination 97.5 deg" },
+]
+
+[[use]]
+text = "agriculture, forestry and plantations, soil moisture and hydrology, flood mapping"
+cite = [{ source = "isro-eos-04", quote = "for applications such as Agriculture, Forestry & Plantations, Soil Moisture & Hydrology and Flood mapping" }]
+
+[[use]]
+text = "change detection and man-made structure delineation, oceanography"
+cite = [{ source = "nrsc-eos-04-brochure", quote = "Change Detection and man-made structure delineation" }]
+
+[[use]]
+text = "stripmap for reconnaissance, infrastructure and disaster management; ScanSAR for agriculture, forestry, flood mapping and geology"
+cite = [{ source = "nrsc-eos-04-handbook", quote = "Wide swath ScanSAR mode for agriculture, forestry, flood mapping, geological applications etc." }]
+
+[[product]]
+product = "L2B"
+collections = ["eos-04-sar-crs"]
+meaning = "Level-2B Terrain Normalized Analysis Ready Data (Normalized Radar Backscatter, CEOS-ARD NRB compliant): geocoded and orthorectified with the Copernicus 30 m DEM like Level-2A, and additionally normalised for terrain (radiometric terrain correction), delivered as gamma-naught Cloud Optimized GeoTIFF with local incidence angle, layover/shadow mask and illuminated-area layers; made for ScanSAR (MRS and CRS) only."
+cite = [
+  { source = "nrsc-eos-04-data-products-format", quote = "EOS-04 Level-2B data products with geocoding and ortho-rectification process as similar to Level-2A data products are the Normalized Radar Backscatter (NRB) data products" },
+  { source = "nrsc-eos-04-data-products-format", quote = "Currently, EOS-04 Level-2B data products will be made available only for SacnSAR (MRS and CRS) mode acquisitions." },
+  { source = "nrsc-eos-04-data-products-format", quote = "Polarization wise Image Data representation of Beta0 Terrain Normalized Image Data Image Data (tiffs) representation of Gamma0" },
+]
+
+[[product]]
+product = "L2B"
+collections = ["eos-04-sar-mrs"]
+meaning = "Level-2B Terrain Normalized ARD (NRB) scene product, gamma-naught Cloud Optimized GeoTIFF, terrain corrected with the Copernicus 30 m DEM, geolocation better than 30 m."
+cite = [
+  { source = "nrsc-eos-04-data-products-format", quote = "This is an Analysis Ready Data (ARD) product for EOS-04 SAR to allow for immediate analysis with a minimum additional user effort." },
+  { source = "nrsc-eos-04-data-products-format", quote = "Geolocation ~50m (except Orbit Source=1) <30m guaranteed due to registration with" },
+]
+
+[[product]]
+product = "1x1deg-tiles"
+collections = ["eos-04-sar-mrs"]
+meaning = "EOS-04 NRB MRS India Mosaic: a 1 degree x 1 degree tiled composite of Level-2B NRB gamma-naught (HH, HV) made every 17-day MRS cycle, 809 tiles over India, Cloud Optimized GeoTIFF with 0.00016361250 degree (about 18 m) pixel spacing; layers are HH and HV RTC gamma0, local incidence angle, area, layover-shadow mask and acquisition date. CEOS endorsed it as Analysis Ready Data."
+cite = [
+  { source = "nrsc-eos-04-data-products-format", quote = "EOS-04 India Mosaic product is a 1 deg. X 1deg. tiled composite product of CEOS ARD compliant EOS-04 Level-2B NRB Gamma0 data product" },
+  { source = "nrsc-eos-04-data-products-format", quote = "India Mosaic Normalized Radar Backscatter Gamma0 product is generated as a set of 809 tiles for the Indian Landmass coverage." },
+  { source = "nrsc-eos-04-nrb-india-mosaic-note", quote = "EOS-04 MRS India Mosaic ARD product has been endorsed by CEOS as the Analysis Ready Dataset (ARD)" },
+  { source = "nrsc-eos-04-nrb-india-mosaic-note", quote = "Tile Spacing =0.00016361250" },
+  { source = "nrsc-bhoonidhi-brochure-2025", quote = "EOS-04 NRB India Mosaic as 1deg x 1deg Tiles @33m resolution" },
+]
+
+[[product]]
+product = "WaterSpread"
+collections = ["eos-04-sar-mrs"]
+meaning = "Surface water spread layer for each 17-day MRS cycle, extracted from the 1 x 1 degree L2B tiles by a hybrid algorithm (speckle removal, sigma-naught, water extraction); one-band 2-bit GeoTIFF in geographic lat/long, WGS-84, 18 m pixels, coded 2 = water, 0 = no water, 3 = no data, with a JPG snapshot and a metadata text file."
+cite = [
+  { source = "nrsc-eos-04-water-spread-products", quote = "These tiles are used to realize surface water spread layers." },
+  { source = "nrsc-eos-04-water-spread-products", quote = "Spatial Resolution : 18m (0.0001636125)" },
+  { source = "nrsc-eos-04-water-spread-products", quote = "Radiometric resolution : 2 bits per pixel" },
+  { source = "nrsc-eos-04-water-spread-products", quote = "Water Pixel value(coded output) : 2 - Water," },
+  { source = "nrsc-eos-04-water-spread-products", quote = "A hybrid algorithm is developed to delineate water bodies from MRS images." },
+  { source = "nrsc-bhoonidhi-brochure-2025", quote = "EOS-04 water spread as 1deg x 1deg Tiles @33m resolution" },
+]
+
+[[product]]
+product = "SoilMoisture"
+collections = ["eos-04-sar-mrs"]
+meaning = "Surface (about 0 to 5 cm) soil moisture over India at about 500 m, in volumetric units (m3/m3, valid range 0.02 to 0.65), GeoTIFF float32, made by merging EOS-04 MRS dual-pol (HH+HV) backscatter at about 33 m with SMAP L-band radiometer brightness temperature (active/passive method); available every 17 days. The ATBD calls it a level-4 value added product (its running header says L3)."
+cite = [
+  { source = "nrsc-eos-04-soil-moisture-atbd", quote = "Moisture Volumetric ~500m 0.02- Geotiff & Bhoonidhi" },
+  { source = "nrsc-eos-04-soil-moisture-atbd", quote = "This ATBD proposes a high-resolution surface soil moisture by merging the active (EOS-04 C-band SAR) and passive (SMAP radiometer) measurements to derive ~500m soil moisture map as level-4 value added product (L4 SM)" },
+  { source = "nrsc-eos-04-soil-moisture-atbd", quote = "SMAP radiometer measurements in the L-band frequency range are sensitive to surface (~0- 5 cm) soil moisture" },
+]
+
+[[product]]
+collections = ["eos-04-sar-frs1"]
+meaning = "No source names the single default product for this collection. The handbook lists Level-1A slant range (SLC), Level-1B ground range (CEOS and GeoTIFF) and Level-2 terrain geo-referenced (GeoTIFF, DEM-corrected) products for FRS-1."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "Level-2: Terrain Geo-Referenced Product. Level-2 product in EOS-04 is same as the Level-2A Enhanced Terrain Geo-Referenced Product of RISAT-1 as True–Height from Digital Elevation Model (DEM) is used in Geo-Referencing." }]
+
+[[product]]
+collections = ["eos-04-sar-frs2"]
+meaning = "No source names the single default product for this collection. The same Level-1A, Level-1B and Level-2 product levels as FRS-1 apply."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "1. Level-1A : Single Look Complex (SLC); Slant Range products" }]

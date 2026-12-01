@@ -1,0 +1,68 @@
+id = "pan-irs1cd"
+title = "Panchromatic camera on IRS-1C and IRS-1D"
+kind = "optical"
+collections = ["irs-1c-pan", "irs-1d-pan"]
+not_found = ["No operator document lists uses of the IRS-1C and IRS-1D PAN camera beyond making stereo pairs.", "No document describes the current default Bhoonidhi PAN product."]
+read_more = ["nrsc-irs-1c-handbook", "nrsc-irs-1d-handbook", "isro-irs-1c"]
+
+[summary]
+text = "The panchromatic camera (PAN) is one of the three cameras on IRS-1C and IRS-1D, alongside LISS-III and the Wide Field Sensor (WiFS)."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The satellite payload consists of three sensors, namely Panchromatic camera (PAN), Linear Imaging and Self-Scanning Sensor (LISS - III) and Wide Field Sensor (WiFS)." },
+  { source = "isro-irs-1d", quote = "It has 3 payloads viz., PAN, LISS 3 & WiFS." },
+  { source = "isro-irs-1c", quote = "Owner: ISRO" },
+  { source = "nrsc-irs-1c-handbook", quote = "The PAN sensor is configured to provide the imageries of the Earth in visible spectrum, in a panchromatic band (0.5-0.75 m) with a geometric resolution of greater than 10 m and a swath of 70 km." },
+]
+
+[instrument]
+name = "Panchromatic camera (PAN)"
+acronym = "PAN"
+operator = "ISRO"
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The satellite payload consists of three sensors, namely Panchromatic camera (PAN), Linear Imaging and Self-Scanning Sensor (LISS - III) and Wide Field Sensor (WiFS)." },
+  { source = "isro-irs-1d", quote = "It has 3 payloads viz., PAN, LISS 3 & WiFS." },
+  { source = "isro-irs-1c", quote = "Owner: ISRO" },
+]
+
+[[band]]
+name = "PAN"
+min_um = 0.5
+max_um = 0.75
+panchromatic = true
+resolution_m = 5.8
+cite = [
+  { source = "nrsc-irs-1d-handbook", quote = "Spectral Bands 0.50-0.75 microns" },
+  { source = "nrsc-irs-1c-handbook", quote = "The PAN camera provides data with a spatial resolution of 5.8m and a ground swath of 70 km at nadir view." },
+]
+
+[[swath]]
+text = "Swath, PAN at nadir: 70 km."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "The PAN camera provides data with a spatial resolution of 5.8m and a ground swath of 70 km at nadir view." },
+  { source = "nrsc-irs-1d-handbook", quote = "Swath 63 to 70 km" },
+]
+
+[revisit]
+text = "Repeat cycle: 24 days. Revisit: 5 days. The camera can be steered across track by up to 26 degrees, which gives a 5-day revisit and stereo pairs."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "This camera can be steered up to + 26 degrees, which can be used to acquire stereo pairs and this also improves the revisit capability to 5 days." },
+  { source = "nrsc-irs-1d-handbook", quote = "Revisit Five days by tilting the camera" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous polar, about 817 km up. Equator crossing, local time: 10:30."
+cite = [
+  { source = "nrsc-irs-1c-handbook", quote = "Altitude 817 km Polar Sun-synchronous" },
+  { source = "nrsc-irs-1c-handbook", quote = "Local Time 10.30 a.m." },
+  { source = "isro-irs-1c", quote = "817 km Polar Sun-synchronous" },
+  { source = "nrsc-irs-1d-handbook", quote = "Altitude 740 x 817 km" },
+  { source = "nrsc-irs-1d-handbook", quote = "Local Time 10.30 a.m." },
+]
+
+[[use]]
+text = "stereo pair acquisition"
+cite = [{ source = "nrsc-irs-1c-handbook", quote = "This camera can be steered up to + 26 degrees, which can be used to acquire stereo pairs and this also improves the revisit capability to 5 days." }]
+
+[[product]]
+meaning = "The IRS-1D handbook lists PAN data products as 70 x 70 km full scenes at 5.8 m; NRSC's 2024 legacy ortho-product flyer does not list PAN, so the current default product is not documented."
+cite = [{ source = "nrsc-irs-1d-handbook", quote = "PAN 5.8 m / 1 70 X 70 Full Scenes" }]

@@ -1,0 +1,53 @@
+id = "using-the-stac-api"
+kind = "guide"
+title = "The STAC API: searching the archive's scene records"
+summary = "What the Bhoonidhi STAC API holds, how to search it from Python or any STAC tool, and where it stops."
+
+[[section]]
+heading = "What it is"
+
+[[section.sentence]]
+text = "The Bhoonidhi STAC API is a public catalogue of the scene records in ISRO's Bhoonidhi archive, and anyone can search it without an account or an API approval."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "Search the metadata without an account or API approval." }]
+
+[[section.sentence]]
+text = "It holds 79 collections, one for each satellite and sensor, from 41 satellites: ISRO's own and the foreign missions Bhoonidhi distributes."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "79 collections, one per satellite and sensor, from 41 satellites: ISRO's own and the foreign missions Bhoonidhi distributes" }]
+
+[[section.sentence]]
+text = "Each scene record gives its footprint, date, satellite and sensor, product, whether it can be downloaded directly or must be ordered, and a link to its quicklook."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "For each scene: its footprint, date, satellite and sensor, product, whether it can be downloaded directly or must be ordered, a link to its quicklook, and the portal's own fields." }]
+
+[[section.sentence]]
+text = "It serves records and links only, never the imagery itself."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "The API serves metadata and links only; no imagery is stored or served." }]
+
+[[section.sentence]]
+text = "It is an independent project, not run or endorsed by ISRO or NRSC."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "Unofficial. Not affiliated with or endorsed by ISRO or NRSC." }]
+
+[[section]]
+heading = "How current it is"
+
+[[section.sentence]]
+text = "Its scenes go back to 1988, and a weekly update adds the latest week, so it can be up to a week behind the portal."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "Scenes from 1988 onwards. A weekly update adds the latest week of every product still being acquired, so the API runs up to a week behind the portal." }]
+
+[[section]]
+heading = "Searching it"
+
+[[section.sentence]]
+text = "Any STAC client can search it, for example pystac-client in Python, by collection, area and dates."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "Any STAC client works." }]
+
+[[section.sentence]]
+text = "To download a scene found there, use bhd with your own Bhoonidhi account, or ask an AI assistant through the Bhoonidhi MCP server."
+cite = [{ source = "bhoonidhi-stac-readme", quote = "To download a scene you find, use bhd with your own Bhoonidhi account, or ask an AI assistant through bhoonidhi-mcp." }]
+
+[[read_more]]
+source = "bhoonidhi-stac-readme"
+what = "The STAC API's address, a pystac-client example and how it is built."
+
+[[read_more]]
+source = "bhoonidhi-stac-methods"
+what = "Every field and rule the STAC API's records follow."

@@ -1,0 +1,104 @@
+id = "what-is-remote-sensing"
+kind = "concept"
+title = "What remote sensing is"
+summary = "Remote sensing measures the Earth from a distance; passive sensors record sunlight or heat, active sensors such as radar send their own signal."
+related_keywords = ["optical", "radar", "thermal"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Remote sensing means finding out about the Earth's surface from a distance, without touching it, by recording the energy the surface reflects or gives off."
+cite = [
+  { source = "nrcan-fundamentals-remote-sensing-introduction", quote = "\"Remote sensing is the science (and to some extent, art) of acquiring information about the Earth's surface without actually being in contact with it. This is done by sensing and recording reflected or emitted energy and processing, analyzing, and applying that information.\"" },
+  { source = "nasa-earthdata-what-is-remote-sensing", quote = "Remote sensing is the acquiring of information from a distance." },
+]
+
+[[section.sentence]]
+text = "In Earth observation the instruments ride on satellites or aircraft and record reflected or emitted energy."
+cite = [{ source = "nasa-earthdata-what-is-remote-sensing", quote = "NASA observes Earth and other planetary bodies via remote instruments on space-based platforms (e.g., satellites or spacecraft) and on aircraft that detect and record reflected or emitted energy." }]
+
+[[section.sentence]]
+text = "A passive sensor measures energy that is already there: mostly sunlight reflected by the ground, or heat the ground gives off."
+cite = [
+  { source = "nrcan-passive-vs-active-sensing", quote = "Remote sensing systems which measure energy that is naturally available are called passive sensors." },
+  { source = "nasa-earth-observatory-remote-sensing", quote = "Reflected sunlight is the most common external source of radiation sensed by passive instruments." },
+]
+
+[[section.sentence]]
+text = "An active sensor sends out its own pulse of energy and measures what comes back; radar is the best-known example."
+cite = [
+  { source = "nasa-earthdata-active-instruments", quote = "Active instruments send out a pulse of energy that is reflected (backscattered) from a target and detect the changes in the return signal." },
+  { source = "nrcan-passive-vs-active-sensing", quote = "Some examples of active sensors are a laser fluorosensor and a synthetic aperture radar (SAR)." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Natural Resources Canada describes the process as seven linked elements: an energy source, the trip through the atmosphere, interaction with the target, recording by the sensor, transmission and processing, interpretation, and application."
+cite = [{ source = "nrcan-fundamentals-remote-sensing-introduction", quote = "These seven elements comprise the remote sensing process from beginning to end." }]
+
+[[section.sentence]]
+text = "Reflected sunlight can only be measured while the Sun lights the ground, so there is none to measure at night."
+cite = [{ source = "nrcan-passive-vs-active-sensing", quote = "There is no reflected energy available from the sun at night." }]
+
+[[section.sentence]]
+text = "Energy the ground gives off naturally, such as thermal infrared, can be measured by day or by night."
+cite = [{ source = "nrcan-passive-vs-active-sensing", quote = "Energy that is naturally emitted (such as thermal infrared) can be detected day or night, as long as the amount of energy is large enough to be recorded." }]
+
+[[section.sentence]]
+text = "Because they bring their own illumination, active sensors can measure at any time of day or season."
+cite = [{ source = "nrcan-passive-vs-active-sensing", quote = "Advantages for active sensors include the ability to obtain measurements anytime, regardless of the time of day or season." }]
+
+[[section.sentence]]
+text = "Most active sensors work at microwave wavelengths, which pass through the atmosphere under most conditions."
+cite = [{ source = "nasa-earthdata-active-instruments", quote = "The majority of active sensors operate in the microwave band of the electromagnetic spectrum, which gives them the ability to penetrate the atmosphere under most conditions." }]
+
+[[section.sentence]]
+text = "Passive instruments include radiometers and spectrometers, working in the visible, infrared, thermal infrared and microwave parts of the spectrum."
+cite = [
+  { source = "nasa-earthdata-passive-instruments", quote = "Passive instruments detect energy emitted or reflected from an object and include different types of radiometers and spectrometers." },
+  { source = "nasa-earthdata-passive-instruments", quote = "Most passive systems used in remote sensing applications operate in the visible, infrared, thermal infrared, and microwave portions of the electromagnetic spectrum." },
+]
+
+[[section.sentence]]
+text = "Besides imaging radar, active instruments include lidar, laser altimeters, scatterometers and some sounders."
+cite = [{ source = "nasa-earthdata-active-instruments", quote = "There are six main categories of active instruments reflected in NASA Earth science data." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Optical imagers are passive and depend on sunlight, so they can only image the ground in daylight."
+cite = [{ source = "nrcan-passive-vs-active-sensing", quote = "For all reflected energy, this can only take place during the time when the sun is illuminating the Earth." }]
+
+[[section.sentence]]
+text = "Imaging radar is active and uses microwaves, so it can image by day or night and through cloud."
+cite = [{ source = "nrcan-microwave-remote-sensing", quote = "These are the two primary advantages of radar: all-weather and day or night imaging." }]
+
+[[read_more]]
+source = "nrcan-fundamentals-remote-sensing-introduction"
+what = "A plain definition of remote sensing and the seven elements of the process, from energy source to application."
+
+[[read_more]]
+source = "nrcan-passive-vs-active-sensing"
+what = "A short explanation of passive and active sensors, with the camera and flash as an everyday example."
+
+[[read_more]]
+source = "nasa-earthdata-what-is-remote-sensing"
+what = "NASA's entry page to Earth observation data basics, linking orbits, resolution, the spectrum and processing."
+
+[[read_more]]
+source = "nasa-earthdata-active-instruments"
+what = "The main kinds of active instrument (radar, lidar, altimeter, scatterometer, sounder) and what each measures."
+
+[[read_more]]
+source = "nasa-earthdata-passive-instruments"
+what = "The main kinds of passive instrument (radiometers, spectrometers, sounders) and their limits under cloud."
+
+[[read_more]]
+source = "nasa-earth-observatory-remote-sensing"
+what = "NASA Earth Observatory's longer introduction to remote sensing, its history and the passive and active methods."

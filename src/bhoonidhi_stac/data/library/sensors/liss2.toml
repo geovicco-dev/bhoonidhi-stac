@@ -1,0 +1,100 @@
+id = "liss2"
+title = "LISS-II on IRS-1A and IRS-1B"
+kind = "optical"
+collections = ["irs-1a-liss2", "irs-1b-liss2"]
+not_found = ["Only a peer-reviewed Current Science table gives the 7-bit quantisation; no operator document states it.", "No NRSC document says what the single default product of the IRS-1B LISS-II collection is."]
+read_more = ["nrsc-irs-1a-handbook", "nrsc-uim2024-ortho-products-legacy-missions", "isro-irs-1a"]
+
+[summary]
+text = "LISS-II was the finer of the two cameras on IRS-1A and IRS-1B, built as two sensors, LISS-IIA and LISS-IIB, each at 36.25 m resolution."
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "LISS-II had two separate imaging sensors LISS-IIA and LISS-IIB with spatial resolution of 36.25m each." },
+  { source = "isro-irs-1a", quote = "Owner: ISRO" },
+  { source = "nrsc-irs-1a-handbook", quote = "Both LISS-I and LISS-II operated in four spectral bands covering visible and near infrared region." },
+]
+
+[instrument]
+name = "Linear Imaging Self Scanning Sensor II (LISS-II), built as two cameras LISS-IIA and LISS-IIB"
+acronym = "LISS-II"
+operator = "ISRO"
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "LISS-II had two separate imaging sensors LISS-IIA and LISS-IIB with spatial resolution of 36.25m each." },
+  { source = "isro-irs-1a", quote = "Owner: ISRO" },
+]
+
+[[band]]
+name = "B1"
+min_um = 0.45
+max_um = 0.52
+resolution_m = 36.25
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "Spectral Bands 0.45-0.52 microns(B1)" },
+  { source = "nrsc-irs-1a-handbook", quote = "Resolution 36.25" },
+]
+
+[[band]]
+name = "B2"
+min_um = 0.52
+max_um = 0.59
+resolution_m = 36.25
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "0.52-0.59 microns(B2)" }]
+
+[[band]]
+name = "B3"
+min_um = 0.62
+max_um = 0.68
+resolution_m = 36.25
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "0.62-0.68 microns(B3)" }]
+
+[[band]]
+name = "B4"
+min_um = 0.77
+max_um = 0.86
+resolution_m = 36.25
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "0.77-0.86 microns(B4)" }]
+
+[[swath]]
+text = "Swath, each of LISS-IIA and LISS-IIB: 74 km."
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "Swath 74 X 2 Km" }]
+
+[[swath]]
+text = "Swath, LISS-IIA and LISS-IIB combined: 146.98 km."
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "They were mounted on the spacecraft in such a way so as to provide a composite swath of 146.98 km on ground." }]
+
+[revisit]
+text = "Repeat cycle: 22 days. Revisit: 22 days. Same 22-day repeat cycle as LISS-I."
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "Repetivity 22 Days" }]
+
+[orbit]
+text = "Orbit: sun-synchronous near-polar, about 904 km up. Equator crossing, local time: 10:30 descending node (the IRS-1A handbook text also gives 9:40 AM)."
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "It operated in sun-synchronous near polar orbit at an inclination of 99 degrees at an altitude of 904 km." },
+  { source = "nrsc-irs-1a-handbook", quote = "Local Time 10.30 a.m. (descending node)" },
+  { source = "isro-irs-1a", quote = "10.30 a.m. (descending node)" },
+  { source = "nrsc-irs-1a-handbook", quote = "The equatorial crossing time for IRS-1A in the descending node was 9:40 AM." },
+]
+
+[[use]]
+text = "forestry, drought, urban, agriculture and land resources applications"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "This data has been extensively used by the remote sensing user community for forestry, drought, urban, agriculture and land resources applications." }]
+
+[[use]]
+text = "time series analysis such as change detection and land and water resource monitoring, alongside newer satellite data"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "With the advent of many contemporary global satellites today, legacy data can be used along with these latest satellite data sets for various operational time series analysis and projects like change detection, land and water resource monitoring etc." }]
+
+[[product]]
+product = "L2"
+collections = ["irs-1a-liss2"]
+meaning = "Most likely NRSC processing Level-2, a standard product with radiometric and geometric correction; NRSC defines Level-2 this way in its ResourceSat handbooks, and the IRS-1A handbook says only standard corrected products are supplied, but no NRSC document found defines the token 'L2' for IRS-1A itself."
+cite = [
+  { source = "nrsc-resourcesat-2-handbook", quote = "LEVEL-2 Radiometric and Geometric correction (STANDARD)" },
+  { source = "nrsc-irs-1a-handbook", quote = "Only standard corrected products are supplied." },
+]
+
+[[product]]
+collections = ["irs-1b-liss2"]
+meaning = "NRSC now offers legacy LISS-II data as ortho-corrected GeoTIFF products in top-of-atmosphere radiance (UTM, WGS-84, 36 m, 4 bands); no source says which product the Bhoonidhi default for this collection is."
+cite = [
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Ortho rectified products from legacy missions with enhanced radiometry in Geotiff format are now available from NRSC in an operational manner for L1/L2/L3/WIF sensors." },
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Radiometric Correction : Top of Atmosphere (TOA) Radiance" },
+]

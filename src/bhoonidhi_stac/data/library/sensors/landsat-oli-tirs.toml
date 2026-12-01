@@ -1,0 +1,272 @@
+id = "landsat-oli-tirs"
+title = "OLI and TIRS on Landsat 8 and 9"
+kind = "optical and thermal"
+collections = ["landsat-8-oli-tirs", "landsat-9-oli-tirs"]
+not_found = ["The Landsat 9 handbook gives 14 bits for OLI-2 but no bit depth for TIRS-2."]
+read_more = ["usgs-landsat-8", "usgs-landsat-9", "usgs-landsat-9-data-users-handbook-v1"]
+
+[summary]
+text = "Landsat 8 and 9, run by USGS with NASA, each carry two instruments: OLI records reflected sunlight in visible, near infrared and shortwave infrared bands, and TIRS records the heat the ground gives off."
+cite = [
+  { source = "usgs-landsat-8", quote = "Landsat 8 (formerly the Landsat Data Continuity Mission, or LDCM) was launched on an Atlas-V rocket from Vandenberg Air Force Base, California on February 11, 2013. The satellite carries the Operational Land Imager (OLI) and the Thermal Infrared Sensor (TIRS) instruments." },
+  { source = "usgs-landsat-9", quote = "Landsat 9 is a partnership between the U.S. Geological Survey (USGS) and the National Aeronautics and Space Administration (NASA) and continues the Landsat program’s critical role of repeat global observations for monitoring, understanding" },
+  { source = "usgs-landsat-9-data-users-handbook-v1", quote = "OLI-2, and the TIRS-2. The OLI-2 data has 14-bit quantization, and improvements to" },
+  { source = "usgs-landsat-9", quote = "The OLI captures observations of the Earth’s surface in visible, near-infrared, and shortwave-infrared bands, and TIRS measures thermal infrared radiation, or heat, emitted from the Earth’s surface." },
+]
+
+[instrument]
+name = "Operational Land Imager (OLI) and Thermal Infrared Sensor (TIRS); on Landsat 9: Operational Land Imager 2 (OLI-2) and Thermal Infrared Sensor 2 (TIRS-2)"
+acronym = "OLI/TIRS (Landsat 8), OLI-2/TIRS-2 (Landsat 9)"
+operator = "USGS, in partnership with NASA"
+cite = [
+  { source = "usgs-landsat-8", quote = "Landsat 8 (formerly the Landsat Data Continuity Mission, or LDCM) was launched on an Atlas-V rocket from Vandenberg Air Force Base, California on February 11, 2013. The satellite carries the Operational Land Imager (OLI) and the Thermal Infrared Sensor (TIRS) instruments." },
+  { source = "usgs-landsat-9", quote = "Landsat 9 is a partnership between the U.S. Geological Survey (USGS) and the National Aeronautics and Space Administration (NASA) and continues the Landsat program’s critical role of repeat global observations for monitoring, understanding" },
+  { source = "usgs-landsat-9-data-users-handbook-v1", quote = "OLI-2, and the TIRS-2. The OLI-2 data has 14-bit quantization, and improvements to" },
+]
+
+[[note]]
+text = "Band 1 Coastal Aerosol: 0.435 to 0.451 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "1 Coastal Aerosol 435-451" }]
+
+[[note]]
+text = "Band 1 Coastal Aerosol: 0.435 to 0.451 µm (landsat-8, L8 Data Users Handbook v5.0)."
+cite = [{ source = "usgs-landsat-8-data-users-handbook-v5", quote = "band (Band 1; 0.435-0.451" }]
+
+[[note]]
+text = "Band 1 Coastal Aerosol: 0.433 to 0.453 µm (landsat-8 and landsat-9, USGS FAQ text embedded on the Landsat 8 mission page)."
+cite = [{ source = "usgs-landsat-8", quote = "The Operational Land Imager Band 1 ( 0.433-0.453 µm) on Landsat 8 and Landsat 9 is useful for imaging shallow water and tracking fine atmospheric particles like dust and smoke." }]
+
+[[note]]
+text = "Band 2 Blue: 0.452 to 0.512 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "2 Blue 452-512" }]
+
+[[note]]
+text = "Band 3 Green: 0.533 to 0.59 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "3 Green 533-590" }]
+
+[[note]]
+text = "Band 4 Red: 0.636 to 0.673 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "4 Red 636-673" }]
+
+[[note]]
+text = "Band 5 Near-Infrared: 0.851 to 0.879 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "5 Near-Infrared (NIR) 851-879" }]
+
+[[note]]
+text = "Band 5 Near-Infrared: 0.845 to 0.885 µm (landsat-8, L8 Data Users Handbook v5.0)."
+cite = [{ source = "usgs-landsat-8-data-users-handbook-v5", quote = "The biggest change occurs in OLI Band 5 (0.845–0.885 micrometer" }]
+
+[[note]]
+text = "Band 6 SWIR 1: 1.566 to 1.651 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "6 Short Wavelength Infrared (SWIR) 1 1566-1651" }]
+
+[[note]]
+text = "Band 7 SWIR 2: 2.107 to 2.294 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "7 SWIR 2 2107-2294" }]
+
+[[note]]
+text = "Band 8 Panchromatic (PAN): 0.503 to 0.676 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "8 Panchromatic 503-676" }]
+
+[[note]]
+text = "Band 9 Cirrus: 1.363 to 1.384 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "9 Cirrus 1363-1384" }]
+
+[[note]]
+text = "Band 9 Cirrus: 1.36 to 1.38 µm (landsat-8, L8 Data Users Handbook v5.0 (same as mission page))."
+cite = [{ source = "usgs-landsat-8-data-users-handbook-v5", quote = "Cirrus band (Band 9; 1.36-1.38 μm) aids in the detection of thin clouds comprised of ice" }]
+
+[[note]]
+text = "Band 9 Cirrus: 1.36 to 1.39 µm (landsat-8 and landsat-9, USGS FAQ text embedded on the Landsat 8 mission page)."
+cite = [{ source = "usgs-landsat-8", quote = "The Operational Land Imager’s Band 9 1.360-1.390 µm on Landsat 8 and Landsat 9 detects thin, high-altitude clouds composed of ice crystals that might not be visible in other spectral bands." }]
+
+[[note]]
+text = "Band 10 TIRS 1: 10.6 to 11.19 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "10 Thermal Infrared Sensor 1 10600-11190" }]
+
+[[note]]
+text = "Band 11 TIRS 2: 11.5 to 12.51 µm (landsat-9, Landsat 9 Data Users Handbook Table 5-4 (nm))."
+cite = [{ source = "usgs-landsat-9-data-users-handbook-v1", quote = "11 Thermal Infrared Sensor 2 11500-12510" }]
+
+[[band]]
+name = "Band 1 Coastal Aerosol"
+min_um = 0.43
+max_um = 0.45
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 1 Coastal Aerosol (0.43 - 0.45 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 1 Visible Coastal Aerosol (0.43 - 0.45 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 2 Blue"
+min_um = 0.45
+max_um = 0.51
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 2 Blue (0.450 - 0.51 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 2 Visible Blue (0.450 - 0.51 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 3 Green"
+min_um = 0.53
+max_um = 0.59
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 3 Green (0.53 - 0.59 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 3 Visible Green (0.53 - 0.59 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 4 Red"
+min_um = 0.64
+max_um = 0.67
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 4 Red (0.64 - 0.67 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 4 Red (0.64 - 0.67 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 5 Near-Infrared"
+min_um = 0.85
+max_um = 0.88
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 5 Near-Infrared (0.85 - 0.88 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 5 Near-Infrared (0.85 - 0.88 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 6 SWIR 1"
+min_um = 1.57
+max_um = 1.65
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 6 SWIR 1(1.57 - 1.65 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 6 SWIR 1(1.57 - 1.65 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 7 SWIR 2"
+min_um = 2.11
+max_um = 2.29
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 7 SWIR 2 (2.11 - 2.29 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 7 SWIR 2 (2.11 - 2.29 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 8 Panchromatic (PAN)"
+min_um = 0.5
+max_um = 0.68
+panchromatic = true
+resolution_m = 15
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 8 Panchromatic (PAN) (0.50 - 0.68 µm) 15 m" },
+  { source = "usgs-landsat-9", quote = "- Band 8 Panchromatic (PAN) (0.50 - 0.68 µm) 15-m" },
+]
+
+[[band]]
+name = "Band 9 Cirrus"
+min_um = 1.36
+max_um = 1.38
+resolution_m = 30
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 9 Cirrus (1.36 - 1.38 µm) 30 m" },
+  { source = "usgs-landsat-9", quote = "- Band 9 Cirrus (1.36 - 1.38 µm) 30-m" },
+]
+
+[[band]]
+name = "Band 10 TIRS 1"
+min_um = 10.6
+max_um = 11.19
+resolution_m = 100
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 10 TIRS 1 (10.6 - 11.19 µm) 100 m" },
+  { source = "usgs-landsat-9", quote = "- Band 10 TIRS 1 (10.6 - 11.19 µm) 100-m" },
+  { source = "usgs-eros-landsat-8-9-oli-tirs-c2-l1", quote = "| | - TIRS/TIRS Thermal bands: 100 meters (resampled to 30 meters to match multispectral bands) |" },
+]
+
+[[band]]
+name = "Band 11 TIRS 2"
+min_um = 11.5
+max_um = 12.51
+resolution_m = 100
+cite = [
+  { source = "usgs-landsat-8", quote = "- Band 11 TIRS 2 (11.5 - 12.51 µm) 100 m" },
+  { source = "usgs-landsat-9", quote = "- Band 11 TIRS 2 (11.5 - 12.51 µm) 100-m" },
+  { source = "usgs-eros-landsat-8-9-oli-tirs-c2-l1", quote = "| | - TIRS/TIRS Thermal bands: 100 meters (resampled to 30 meters to match multispectral bands) |" },
+]
+
+[[swath]]
+text = "Swath, OLI and TIRS (Landsat 8), USGS mission page: 185 km."
+cite = [{ source = "usgs-landsat-8", quote = "Landsat 8 images have 15-meter panchromatic and 30-meter multi-spectral spatial resolutions along a 185 km (115 mi) swath." }]
+
+[[swath]]
+text = "Swath, OLI and TIRS (Landsat 8), L8 Data Users Handbook: 190 km."
+cite = [
+  { source = "usgs-landsat-8-data-users-handbook-v5", quote = "The OLI sensor collects image data for 9 shortwave spectral bands over a 190 km" },
+  { source = "usgs-landsat-8-data-users-handbook-v5", quote = "m spatial resolution over a 190 km swath." },
+]
+
+[[swath]]
+text = "Swath, OLI-2 and TIRS-2 (Landsat 9): 185 km."
+cite = [
+  { source = "usgs-landsat-9-data-users-handbook-v1", quote = "The OLI-2 sensor collects image data in nine spectral bands over a 185 km swath with" },
+  { source = "usgs-landsat-9-data-users-handbook-v1", quote = "bands with a 100 m spatial resolution over a 185-km swath." },
+]
+
+[revisit]
+text = "Repeat cycle: 16 days. Revisit: 8 days. Each satellite repeats its ground track every 16 days; Landsat 8 and Landsat 9 are offset by 8 days, so together they revisit every 8 days."
+cite = [
+  { source = "usgs-landsat-8", quote = "Has a 16-day repeat cycle with an equatorial crossing time of 10:12 a.m. +/- 5 minutes" },
+  { source = "usgs-landsat-8", quote = "8-day offset with Landsat 9" },
+  { source = "usgs-landsat-9", quote = "8-day offset with Landsat 8" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous, near-polar (98.2 degrees), WRS-2 path/row, about 705 km up. Equator crossing, local time: 10:12 a.m. +/- 5 minutes, descending node (USGS mission pages). The L8 handbook gives 10:11 a.m. +/- 15 min and the L9 handbook a required 10:00 a.m. +15 minutes."
+cite = [
+  { source = "usgs-landsat-8", quote = "Orbits the Earth in a sun-synchronous, near-polar orbit (98.2 degrees inclination)" },
+  { source = "usgs-landsat-8", quote = "Achieved an altitude of 705 km (438 mi)" },
+  { source = "usgs-landsat-9", quote = "Has a 16-day repeat cycle with an equatorial crossing time of 10:12 a.m. +/- 5 minutes" },
+  { source = "usgs-landsat-8-data-users-handbook-v5", quote = "repeat cycle with an equatorial crossing at 10:11 a.m. (+/−15 min) Mean Local Time" },
+  { source = "usgs-landsat-9-data-users-handbook-v1", quote = "required 10:00 a.m. +15 minutes." },
+]
+
+[[use]]
+text = "Land surface temperature from the two thermal bands"
+cite = [{ source = "usgs-landsat-8", quote = "The TIRS measures land surface temperature in two thermal bands with a new technology that applies quantum physics to detect heat." }]
+
+[[use]]
+text = "Imaging shallow water and tracking dust and smoke (Band 1)"
+cite = [{ source = "usgs-landsat-8", quote = "The Operational Land Imager Band 1 ( 0.433-0.453 µm) on Landsat 8 and Landsat 9 is useful for imaging shallow water and tracking fine atmospheric particles like dust and smoke." }]
+
+[[use]]
+text = "Detecting thin high cirrus clouds (Band 9)"
+cite = [{ source = "usgs-landsat-8", quote = "The Operational Land Imager’s Band 9 1.360-1.390 µm on Landsat 8 and Landsat 9 detects thin, high-altitude clouds composed of ice crystals that might not be visible in other spectral bands." }]
+
+[[use]]
+text = "Characterising land cover state and condition"
+cite = [{ source = "usgs-landsat-8", quote = "Improved signal to noise performance enables improved characterization of land cover state and condition." }]
+
+[[use]]
+text = "Repeat global observations for monitoring, understanding and managing Earth's resources"
+cite = [{ source = "usgs-landsat-9", quote = "Landsat 9 is a partnership between the U.S. Geological Survey (USGS) and the National Aeronautics and Space Administration (NASA) and continues the Landsat program’s critical role of repeat global observations for monitoring, understanding" }]
+
+[[product]]
+product = "L1"
+meaning = "Landsat Collection 2 Level-1: calibrated, scaled digital numbers (16-bit) for 11 bands in UTM, at 30 m (thermal bands resampled from 100 m) and 15 m for the pan band; the best scenes are precision and terrain corrected (L1TP, Tier 1), others are systematic terrain (L1GT) or systematic (L1GS) in Tier 2. Can be rescaled to TOA reflectance or radiance with the MTL coefficients."
+cite = [
+  { source = "usgs-landsat-c2-level-1", quote = "Landsat Level-1 products consist of calibrated scaled Digital Numbers (DN) representing the multispectral image data." },
+  { source = "usgs-landsat-c2-level-1", quote = "The highest tiered Level-1 data are radiometrically calibrated and geometrically corrected using ground control points (GCPs) and digital elevation model (DEM) data to correct for relief displacement." },
+  { source = "usgs-eros-landsat-8-9-oli-tirs-c2-l1", quote = "- Tier 1 (T1) – Contains the highest quality Level-1 Terrain Precision (L1TP) data considered suitable for time-series analysis." },
+  { source = "usgs-eros-landsat-8-9-oli-tirs-c2-l1", quote = "- Tier 2 (T2) – Contains L1TP scenes not meeting Tier 1 criteria and all Systematic Terrain (L1GT) and Geometric Systematic (L1GS) scenes." },
+  { source = "usgs-eros-landsat-8-9-oli-tirs-c2-l1", quote = "Delivered Landsat 8-9 Level-1 products consist of 11 spectral bands with a spatial resolution of 30 meters for bands 1-7 and bands 9-11, and 15-meters for the panchromatic band 8." },
+  { source = "usgs-landsat-8", quote = "The 12-bit data are scaled to 16-bit integers and delivered in the Level-1 data products." },
+  { source = "usgs-eros-landsat-8-9-oli-tirs-c2-l1", quote = "| | - Universal Transverse Mercator (UTM) map projection (Polar Stereographic for Antarctica) |" },
+  { source = "usgs-landsat-8", quote = "Products are scaled to 55,000 grey levels, and can be rescaled to the Top of Atmosphere (TOA) reflectance and/or radiance using radiometric rescaling coefficients provided in the product metadata file (MTL file)." },
+]

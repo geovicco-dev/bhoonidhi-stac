@@ -1,0 +1,108 @@
+id = "clouds-and-optical-data"
+kind = "concept"
+title = "Clouds, the monsoon and optical data"
+summary = "Why clouds block optical and thermal sensors, and why radar is the usual choice during the monsoon."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Optical and thermal sensors are passive: they rely on light or heat coming up from the ground, and dense cloud blocks it."
+cite = [{ source = "nasa-earthdata-passive-instruments", quote = "Most passive sensors cannot penetrate dense cloud cover and thus have limitations observing areas where dense cloud cover is frequent." }]
+
+[[section.sentence]]
+text = "Cloud droplets scatter all visible colours about equally, which is why clouds look white and hide the ground beneath them in optical images."
+cite = [{ source = "nrcan-interactions-atmosphere", quote = "This type of scattering causes fog and clouds to appear white to our eyes because blue, green, and red light are all scattered in approximately equal quantities (blue+green+red light = white light)." }]
+
+[[section.sentence]]
+text = "Radar uses much longer microwave wavelengths that pass through cloud, haze and all but the heaviest rain, and it brings its own illumination, so it images day or night in any weather."
+cite = [
+  { source = "nrcan-microwave-remote-sensing", quote = "Longer wavelength microwave radiation can penetrate through cloud cover, haze, dust, and all but the heaviest rainfall as the longer wavelengths are not susceptible to atmospheric scattering which affects shorter optical wavelengths." },
+  { source = "nasa-earthdata-what-is-remote-sensing", quote = "SAR is one of the power technologies of remote sensing, and enables high resolution imagery to be created night or day, regardless of weather conditions." },
+]
+
+[[section.sentence]]
+text = "In India the problem is sharpest in the monsoon (kharif) season, when cloud cover is a major obstacle for optical remote sensing."
+cite = [{ source = "isprs-jain-2019-kharif-rice-sar-fasal", quote = "This is monsoon season for the country where cloud cover poses a major problem for optical remote sensing." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "A peer-reviewed study of districts in monsoon-affected India found average cloud cover of 92% (2017) and 90% (2018) in July and August, leaving about a quarter of the surface water unmapped by an optical (Landsat-based) product."
+cite = [{ source = "plos-one-uday-2025-radar-versus-optical-cloud-cover-india", quote = "Across the districts, the average cloud cover in the July-August period was 92% or 90% for 2017 and 2018 respectively, resulting in 25% or 23% of the surface water area being unmapped." }]
+
+[[section.sentence]]
+text = "The same study notes that radar imagery is not affected by cloud cover."
+cite = [{ source = "plos-one-uday-2025-radar-versus-optical-cloud-cover-india", quote = "Radar imagery, by contrast, is not impacted by cloud cover and atmospheric conditions, and since 2017, has been available globally at an enhanced spatial resolution (~10m) and temporal frequency (6–12 days revisit period) from the Copernicus Sentinel-1 satellites." }]
+
+[[section.sentence]]
+text = "Because of monsoon cloud, India has estimated kharif rice area with radar (SAR) data operationally since 1998."
+cite = [{ source = "isprs-jain-2019-kharif-rice-sar-fasal", quote = "Therefore, for these states rice acreage estimation is being done using Synthetic Aperture Radar (SAR) data operationally in India since 1998." }]
+
+[[section.sentence]]
+text = "ISRO's radar satellite EOS-04 was designed to give images in all weather, for agriculture, forestry, soil moisture and flood mapping."
+cite = [{ source = "isro-eos-04", quote = "EOS-04 is a Radar Imaging Satellite designed to provide high quality images under all weather conditions for applications such as Agriculture, Forestry & Plantations, Soil Moisture & Hydrology and Flood mapping." }]
+
+[[section.sentence]]
+text = "Across the tropics generally, persistent cloud limits clear views, and earlier analyses found that Landsat alone cannot deliver a cloud-free image for 5 to 10 months of the year."
+cite = [
+  { source = "nrcan-temporal-resolution", quote = "persistent clouds offer limited clear views of the Earth's surface (often in the tropics)" },
+  { source = "nature-scidata-2023-cloud-free-optical-tropics", quote = "Previous analyses have found that throughout the tropics, Landsat, with its 16-day repeat cycle, cannot deliver cloud-free images between 5 to 10 months in a year" },
+]
+
+[[section.sentence]]
+text = "Clouds also cast shadows, and thin cloud and haze change the colours without hiding the ground completely; products therefore carry cloud masks so cloudy pixels can be left out."
+cite = [
+  { source = "sentiwiki-s2-products", quote = "Level-2A products additionally include quality information like Cloud Masks, Detector Footprint Masks and Quality Masks, and auxiliary ECMWF and CAMS data, inherited from Level-1C products." },
+  { source = "usgs-landsat-collection-2-surface-reflectance", quote = "Water vapor, ozone, atmospheric height, aerosol optical thickness, and digital elevation are input with Landsat data to the Second Simulation of a Satellite Signal in the Solar Spectrum (6S) radiative transfer models to generate top of atmosphere (TOA) reflectance, surface reflectance, TOA brightness temperature, and masks for clouds, cloud shadows, adjacent clouds, land, and water." },
+]
+
+[[section.sentence]]
+text = "Passive microwave radiometers also see through cloud, which is why they are used alongside infrared sensors for sea surface temperature."
+cite = [{ source = "nrcan-microwave-remote-sensing", quote = "As with passive microwave sensing, a major advantage of radar is the capability of the radiation to penetrate through cloud cover and most weather conditions." }]
+
+[[section.sentence]]
+text = "For the ocean, radar can fill gaps when cloud blocks optical sensors."
+cite = [{ source = "nrcan-ocean-colour-phytoplankton-concentration", quote = "SAR data can provide additional information on current, wave and mesoscale features so as to observe trends over time when optical data are not available due to periods of cloud cover." }]
+
+[[section.sentence]]
+text = "Clouds themselves are a target for geostationary weather satellites, which watch cloud patterns over a whole hemisphere."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Due to their high altitude, some geostationary weather satellites can monitor weather and cloud patterns covering an entire hemisphere of the Earth." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "In the Indian monsoon, plan on radar (for example EOS-04, RISAT or Sentinel-1) for anything that must be seen on a given date; use optical data where clear scenes exist or after the rains."
+cite = [
+  { source = "isprs-jain-2019-kharif-rice-sar-fasal", quote = "This is monsoon season for the country where cloud cover poses a major problem for optical remote sensing." },
+  { source = "nrcan-microwave-remote-sensing", quote = "These are the two primary advantages of radar: all-weather and day or night imaging." },
+]
+
+[[read_more]]
+source = "plos-one-uday-2025-radar-versus-optical-cloud-cover-india"
+what = "A study in monsoon-affected Indian districts measuring how much optical mapping is lost to cloud and how radar compares."
+
+[[read_more]]
+source = "isprs-jain-2019-kharif-rice-sar-fasal"
+what = "How India's FASAL programme estimates kharif rice with radar because of monsoon cloud."
+
+[[read_more]]
+source = "nrcan-microwave-remote-sensing"
+what = "Why microwaves pass through cloud and what radar adds: all-weather and day or night imaging."
+
+[[read_more]]
+source = "nasa-earthdata-passive-instruments"
+what = "NASA's note that most passive sensors cannot see through dense cloud."
+
+[[read_more]]
+source = "nature-scidata-2023-cloud-free-optical-tropics"
+what = "Maps of how many cloud-free optical observations each place in the tropics gets per year (2017-2021)."
+
+[[read_more]]
+source = "isro-eos-04"
+what = "ISRO's mission page for the all-weather radar satellite EOS-04."

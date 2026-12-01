@@ -1,0 +1,513 @@
+id = "modis"
+title = "MODIS on Terra and Aqua"
+kind = "optical and thermal"
+collections = ["aqua-modis", "terra-modis"]
+not_found = ["No NRSC document says which MODIS product level Bhoonidhi holds or how it processes the data."]
+read_more = ["nasa-mcst-modis-l1b-atbd-c7", "nasa-laads-modis", "nasa-terra-modis"]
+
+[summary]
+text = "MODIS is NASA's 36-band imaging radiometer on the Terra satellite (crossing the equator at 10:30 in the morning) and the Aqua satellite (1:30 in the afternoon): it records reflected sunlight by day and the heat the Earth gives off by day and night."
+cite = [
+  { source = "nasa-terra-modis", quote = "Moderate Resolution Imaging Spectroradiometer" },
+  { source = "nasa-laads-modis", quote = "The first MODIS instrument, with a 10:30 a.m. equatorial crossing time, was launched aboard Terra in 1999; the second MODIS instrument, with a 1:30 p.m. equatorial crossing time, was launched aboard the Aqua platform in 2002." },
+  { source = "nasa-terra-mission", quote = "In December 1999, NASA launched the Terra satellite as the flagship mission of the Earth Observing System to answer these questions." },
+  { source = "nasa-aqua-mission", quote = "Aqua was launched on May 4, 2002, and has six Earth-observing instruments on board, collecting a variety of global datasets." },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "MODIS bands 1-19 and 26 are the reflective solar bands (RSB) that provide images from daylight reflected solar radiation and bands 20-25, and 27-36 are the thermal emissive bands (TEB) that provide day and night images of thermal emissions." },
+  { source = "nasa-laads-modis", quote = "Both Terra- and Aqua-MODIS instruments view the entire Earth's surface every 1 to 2 days, acquiring data in 36 spectral bands ranging in wavelengths from 0.4 µm to 14.4 µm." },
+]
+
+[instrument]
+name = "Moderate Resolution Imaging Spectroradiometer"
+acronym = "MODIS"
+operator = "NASA"
+cite = [
+  { source = "nasa-terra-modis", quote = "Moderate Resolution Imaging Spectroradiometer" },
+  { source = "nasa-laads-modis", quote = "The first MODIS instrument, with a 10:30 a.m. equatorial crossing time, was launched aboard Terra in 1999; the second MODIS instrument, with a 1:30 p.m. equatorial crossing time, was launched aboard the Aqua platform in 2002." },
+  { source = "nasa-terra-mission", quote = "In December 1999, NASA launched the Terra satellite as the flagship mission of the Earth Observing System to answer these questions." },
+  { source = "nasa-aqua-mission", quote = "Aqua was launched on May 4, 2002, and has six Earth-observing instruments on board, collecting a variety of global datasets." },
+]
+
+[[band]]
+name = "Band 1"
+min_um = 0.62
+max_um = 0.67
+resolution_m = 250
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Land/Cloud Boundaries 1 645 620-670 21.8 128" },
+  { source = "nasa-laads-modis", quote = "Land/Cloud/Aerosols Boundaries 1 620 - 670 21.8 128" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 2"
+min_um = 0.841
+max_um = 0.876
+resolution_m = 250
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "2 858 841-876 24.7 201" },
+  { source = "nasa-laads-modis", quote = "2 841 - 876 24.7 201" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 3"
+min_um = 0.459
+max_um = 0.479
+resolution_m = 500
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Land/Cloud Properties 3 469 459-479 35.3 243" },
+  { source = "nasa-laads-modis", quote = "Land/Cloud/Aerosols Properties 3 459 - 479 35.3 243" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 4"
+min_um = 0.545
+max_um = 0.565
+resolution_m = 500
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "4 555 545-565 29.0 228" },
+  { source = "nasa-laads-modis", quote = "4 545 - 565 29.0 228" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 5"
+min_um = 1.23
+max_um = 1.25
+resolution_m = 500
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "5 1240 1230-1250 5.4 74" },
+  { source = "nasa-laads-modis", quote = "5 1230 - 1250 5.4 74" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 6"
+min_um = 1.628
+max_um = 1.652
+resolution_m = 500
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "6 1640 1628-1652 7.3 275" },
+  { source = "nasa-laads-modis", quote = "6 1628 - 1652 7.3 274" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 7"
+min_um = 2.105
+max_um = 2.155
+resolution_m = 500
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "7 2130 2105-2155 1.0 110" },
+  { source = "nasa-laads-modis", quote = "7 2105 - 2155 1.0 110" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 8"
+min_um = 0.405
+max_um = 0.42
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Ocean Color/Phytoplankton/ 8 412 405-420 44.9 880" },
+  { source = "nasa-laads-modis", quote = "Biogeochemistry 8 405 - 420 44.9 880" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 9"
+min_um = 0.438
+max_um = 0.448
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Biogeochemistry 9 443 438-448 41.9 838" },
+  { source = "nasa-laads-modis", quote = "9 438 - 448 41.9 838" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 10"
+min_um = 0.483
+max_um = 0.493
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "10 488 483-493 32.1 802" },
+  { source = "nasa-laads-modis", quote = "10 438 - 493 32.1 802" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 11"
+min_um = 0.526
+max_um = 0.536
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "11 531 526-536 27.9 754" },
+  { source = "nasa-laads-modis", quote = "11 526 - 536 27.9 754" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 12"
+min_um = 0.546
+max_um = 0.556
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "12 551 546-556 21.0 750" },
+  { source = "nasa-laads-modis", quote = "12 546 - 556 21.0 750" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 13"
+min_um = 0.662
+max_um = 0.672
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "13 667 662-672 9.5 910" },
+  { source = "nasa-laads-modis", quote = "13 662 - 672 9.5 910" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 14"
+min_um = 0.673
+max_um = 0.683
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "14 678 673-683 8.7 1087" },
+  { source = "nasa-laads-modis", quote = "14 673 - 683 8.7 1087" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 15"
+min_um = 0.743
+max_um = 0.753
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "15 748 743-753 10.2 586" },
+  { source = "nasa-laads-modis", quote = "15 743 - 753 10.2 586" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 16"
+min_um = 0.862
+max_um = 0.877
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "16 869 862-877 6.2 516" },
+  { source = "nasa-laads-modis", quote = "16 862 - 877 6.2 516" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 17"
+min_um = 0.89
+max_um = 0.92
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Atmospheric 17 905 890-920 10.0 167" },
+  { source = "nasa-laads-modis", quote = "Atmospheric Water Vapor 17 890 - 920 10.0 167" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 18"
+min_um = 0.931
+max_um = 0.941
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Water Vapor 18 936 931-941 3.6 57" },
+  { source = "nasa-laads-modis", quote = "18 931 - 941 3.6 57" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 19"
+min_um = 0.915
+max_um = 0.965
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "19 940 915-965 15.0 250" },
+  { source = "nasa-laads-modis", quote = "19 915 - 965 15.0 250" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 20"
+min_um = 3.66
+max_um = 3.84
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Surface/Cloud 20 3.75 3.660-3.840 0.45 0.05" },
+  { source = "nasa-laads-modis", quote = "Surface/Cloud Temperature 20 3.660 - 3.840 0.45 (300K) 0.05" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "MODIS bands 1-19 and 26 are the reflective solar bands (RSB) that provide images from daylight reflected solar radiation and bands 20-25, and 27-36 are the thermal emissive bands (TEB) that provide day and night images of thermal emissions." },
+]
+
+[[band]]
+name = "Band 21"
+min_um = 3.929
+max_um = 3.989
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Temperature 21 3.96 3.929-3.989 2.38 0.20" },
+  { source = "nasa-laads-modis", quote = "21 3.929 - 3.989 2.38 (335K) 2.00" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 22"
+min_um = 3.929
+max_um = 3.989
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "22 3.96 3.929-3.989 0.67 0.07" },
+  { source = "nasa-laads-modis", quote = "22 3.929 - 3.989 0.67 (300K) 0.07" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 23"
+min_um = 4.02
+max_um = 4.08
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "23 4.05 4.020-4.080 0.79 0.07" },
+  { source = "nasa-laads-modis", quote = "23 4.020 - 4.080 0.79 (300K) 0.07" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 24"
+min_um = 4.433
+max_um = 4.498
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Atmospheric 24 4.47 4.433-4.498 0.17 0.25" },
+  { source = "nasa-laads-modis", quote = "Atmospheric Temperature 24 4.433 - 4.498 0.17 (250K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 25"
+min_um = 4.482
+max_um = 4.549
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Temperature 25 4.52 4.482-4.549 0.59 0.25" },
+  { source = "nasa-laads-modis", quote = "25 4.482 - 4.549 0.59 (275K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 26"
+min_um = 1.36
+max_um = 1.39
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Cirrus Clouds 26 1375 1.360-1.390 6.00 150" },
+  { source = "nasa-laads-modis", quote = "Cirrus Clouds Water Vapor 26 1.360 - 1.390 6.00 150(SNR)" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "MODIS bands 1-19 and 26 are the reflective solar bands (RSB) that provide images from daylight reflected solar radiation and bands 20-25, and 27-36 are the thermal emissive bands (TEB) that provide day and night images of thermal emissions." },
+]
+
+[[band]]
+name = "Band 27"
+min_um = 6.535
+max_um = 6.895
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Water Vapor 27 6.72 6.535-6.895 1.16 0.25" },
+  { source = "nasa-laads-modis", quote = "27 6.535 - 6.895 1.16 (240K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 28"
+min_um = 7.175
+max_um = 7.475
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "28 7.33 7.175-7.475 2.18 0.25" },
+  { source = "nasa-laads-modis", quote = "28 7.175 - 7.475 2.18 (250K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 29"
+min_um = 8.4
+max_um = 8.7
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "29 8.55 8.400-8.700 9.58 0.05" },
+  { source = "nasa-laads-modis", quote = "Cloud Properties 29 8.400 - 8.700 9.58 (300K) 0.05" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 30"
+min_um = 9.58
+max_um = 9.88
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Ozone 30 9.73 9.580-9.880 3.69 0.25" },
+  { source = "nasa-laads-modis", quote = "Ozone 30 9.580 - 9.880 3.69 (250K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 31"
+min_um = 10.78
+max_um = 11.28
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Surface/Cloud 31 11.03 10.780-11.280 9.55 0.05" },
+  { source = "nasa-laads-modis", quote = "Surface/Cloud Temperature 31 10.780 - 11.280 9.55 (300K) 0.05" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "MODIS bands 1-19 and 26 are the reflective solar bands (RSB) that provide images from daylight reflected solar radiation and bands 20-25, and 27-36 are the thermal emissive bands (TEB) that provide day and night images of thermal emissions." },
+]
+
+[[band]]
+name = "Band 32"
+min_um = 11.77
+max_um = 12.27
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Temperature 32 12.02 11.770-12.270 8.94 0.05" },
+  { source = "nasa-laads-modis", quote = "32 11.770 - 12.270 8.94 (300K) 0.05" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 33"
+min_um = 13.185
+max_um = 13.485
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Cloud Top 33 13.34 13.185-13.485 4.52 0.25" },
+  { source = "nasa-laads-modis", quote = "Cloud Top Altitude 33 13.185 - 13.485 4.52 (260K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 34"
+min_um = 13.485
+max_um = 13.785
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Altitude 34 13.64 13.485-13.785 3.76 0.25" },
+  { source = "nasa-laads-modis", quote = "34 13.485 - 13.785 3.76 (250K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 35"
+min_um = 13.785
+max_um = 14.085
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "35 13.94 13.785-14.085 3.11 0.25" },
+  { source = "nasa-laads-modis", quote = "35 13.785 - 14.085 3.11 (240K) 0.25" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[band]]
+name = "Band 36"
+min_um = 14.085
+max_um = 14.385
+resolution_m = 1000
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "36 14.24 14.085-14.385 2.08 0.35" },
+  { source = "nasa-laads-modis", quote = "36 14.085 - 14.385 2.08 (220K) 0.35" },
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Spatial Resolution: At Nadir: 250 m (bands 1-2), 500 m (bands 3-7), 1000 m (bands 8-36)" },
+]
+
+[[swath]]
+text = "Swath, MODIS (Terra and Aqua): 2330 km."
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Swath Dimensions: 2330 km (across track) by 10 km (along track at nadir)" },
+  { source = "nasa-laads-modis", quote = "Swath Dimensions: 2330km (cross track) by 10km (along track at nadir)" },
+  { source = "nasa-terra-modis", quote = "With its sweeping 2,330-km-wide viewing swath, MODIS sees every point on our world every 1-2 days in 36 discrete spectral bands." },
+]
+
+[revisit]
+text = "Repeat cycle: 16 days. Revisit: 1 to 2. Each MODIS views the whole Earth every 1 to 2 days; the orbit repeats every 16 days."
+cite = [
+  { source = "nasa-laads-modis", quote = "Repeat Cycle: 16 days" },
+  { source = "nasa-laads-modis", quote = "Both Terra- and Aqua-MODIS instruments view the entire Earth's surface every 1 to 2 days" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous, near-polar, circular, about 705 km up. Equator crossing, local time: Terra 10:30 descending node; Aqua 13:30 ascending node."
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Orbit: 705 km, 10:30 a.m. descending node (Terra) , 1:30 p.m. ascending node (Aqua), sun-synchronous, near-polar, circular orbit" },
+  { source = "nasa-laads-modis", quote = "Orbit: 705 km, 10:30am descending node (Terra) or 1:30p.m. ascending node (Aqua), sun-synchronous, near-polar, circular" },
+  { source = "nasa-aqua-mission", quote = "Aqua is currently in 'free-drift'" },
+]
+
+[[use]]
+text = "land, cloud and aerosol boundaries and properties; ocean colour and phytoplankton; atmospheric water vapour; surface and cloud temperature; atmospheric temperature; cirrus clouds; ozone; cloud top altitude (primary use per band group)"
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Land/Cloud Boundaries 1 645 620-670 21.8 128" },
+  { source = "nasa-laads-modis", quote = "Ocean Color/Phytoplankton/ Biogeochemistry 8 405 - 420 44.9 880" },
+]
+
+[[use]]
+text = "cloud cover and cloud properties, aerosols, water vapour"
+cite = [{ source = "nasa-terra-modis", quote = "In addition to recording the frequency and distribution of cloud cover, MODIS measures the properties of clouds such as the distribution and size of cloud droplets in both liquid water and ice clouds." }]
+
+[[use]]
+text = "snow and ice extent, vegetation green-up, disasters such as floods, droughts and wildfires"
+cite = [{ source = "nasa-terra-modis", quote = "MODIS maps the areal extent of snow and ice brought by winter storms and frigid temperatures." }]
+
+[[use]]
+text = "fire detection"
+cite = [{ source = "nasa-terra-modis", quote = "MODIS’ bands are particularly sensitive to fires; they can distinguish flaming from smoldering burns and provide better estimates of the amounts of aerosols and gases fires release into the atmosphere." }]
+
+[[use]]
+text = "sea surface temperature and ocean colour"
+cite = [{ source = "nasa-terra-modis", quote = "by coupling its sea surface temperature and ocean color measurements, MODIS has observed the impacts El Niño and La Niña have on the microscopic marine plant." }]
+
+[[use]]
+text = "chlorophyll from MODIS Aqua used with Oceansat-2 and AVHRR SST for Potential Fishing Zone advisories in India"
+cite = [{ source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "and MODIS Aqua satellites are used for the identification of Potential Fishing Zones (PFZ) along the Indian coastline." }]
+
+[[product]]
+meaning = "Bhoonidhi lists Aqua and Terra among its coarse-resolution standard (STD) products, but no source found says which MODIS level it is. The input's 500 m GSD matches NASA's MODIS Level 1B 500 m product (MYD02HKM for Aqua, MOD02HKM for Terra): calibrated, geolocated at-aperture radiances for bands 3 to 7 at 500 m plus bands 1 and 2 aggregated to 500 m, in W/m2/um/sr (reflectance can be derived). This match is an inference, not confirmed by NRSC."
+cite = [
+  { source = "nrsc-bhoonidhi-workshop-2022-optical-data-products", quote = "100-1000m Coarse OCM,AQUA,TERRA, STD" },
+  { source = "nasa-mcst-modis-l1b-user-guide-v7", quote = "Calibrated Earth View data at 500m resolution, including the" },
+  { source = "nasa-laads-mod02hkm", quote = "The Terra MODIS (Moderate resolution Imaging Spectroradiometer) Level-1B (L1B) product includes calibrated and geolocated at-aperture radiances for 36 bands generated from MODIS Level-1A raw sensor counts." },
+]
+
+[[note]]
+text = "Sources differ on Band 10 wavelength range: 0.483-0.493 um (NASA MODIS Characterization Support Team); 0.438-0.493 um (NASA LAADS DAAC)."
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "10 488 483-493 32.1 802" },
+  { source = "nasa-laads-modis", quote = "10 438 - 493 32.1 802" },
+]
+
+[[note]]
+text = "Sources differ on Band 6 required SNR: 275 (NASA MODIS Characterization Support Team); 274 (NASA LAADS DAAC)."
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "6 1640 1628-1652 7.3 275" },
+  { source = "nasa-laads-modis", quote = "6 1628 - 1652 7.3 274" },
+]
+
+[[note]]
+text = "Sources differ on Bands 5 and 6 on the MOD02HKM page: Band 5 1.230-1.250 um, Band 6 1.628-1.652 um (NASA MODIS Characterization Support Team); Band 5 1.230-0.250 um, Band 6 0.628-1.652 um (NASA LAADS DAAC)."
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "5 1240 1230-1250 5.4 74" },
+  { source = "nasa-laads-mod02hkm", quote = "Band 5 (Near-Infrared (NIR)) 1.230–0.250 µm" },
+]
+
+[[note]]
+text = "Sources differ on Design life: 5 years (NASA MODIS Characterization Support Team); 6 years (NASA LAADS DAAC)."
+cite = [
+  { source = "nasa-mcst-modis-l1b-atbd-c7", quote = "Design Life: 5 years" },
+  { source = "nasa-laads-modis", quote = "Design Life: 6 years" },
+]

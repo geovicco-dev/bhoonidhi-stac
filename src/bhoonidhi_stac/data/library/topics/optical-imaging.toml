@@ -1,0 +1,127 @@
+id = "optical-imaging"
+kind = "concept"
+title = "Panchromatic, multispectral and hyperspectral images"
+summary = "What a spectral band is, how panchromatic, multispectral and hyperspectral images differ, and how vegetation, water and soil reflect light."
+related_keywords = ["panchromatic", "multispectral"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "An optical sensor splits light into wavelength ranges and records each one separately; each range is called a band or channel."
+cite = [{ source = "nrcan-characteristics-images", quote = "The information from a narrow wavelength range is gathered and stored in a channel, also sometimes referred to as a band." }]
+
+[[section.sentence]]
+text = "A panchromatic band is one broad band spanning the visible range; it gives a single black and white image."
+cite = [{ source = "nasa-science-landsat-spectral-bands-and-applications", quote = "The Enhanced Thematic Mapper Plus (ETM+) instrument on Landsat 7 added an eighth band spanning the visible portion of the EM spectrum: the panchromatic band." }]
+
+[[section.sentence]]
+text = "A multispectral sensor records a handful of separate bands, often 3 to 10; a hyperspectral sensor records hundreds of very narrow ones."
+cite = [
+  { source = "nasa-earthdata-resolution", quote = "Many instruments are considered to be multispectral, meaning they have 3-10 bands." },
+  { source = "nasa-earthdata-resolution", quote = "Some instruments have hundreds to even thousands of bands and are considered to be hyperspectral." },
+  { source = "nrcan-spectral-resolution", quote = "Advanced multi-spectral sensors called hyperspectral sensors, detect hundreds of very narrow spectral bands throughout the visible, near-infrared, and mid-infrared portions of the electromagnetic spectrum." },
+]
+
+[[section.sentence]]
+text = "Each kind of surface reflects a different amount at each wavelength; that pattern, its spectral signature, is what lets us tell water, plants and soil apart."
+cite = [
+  { source = "nrcan-radiation-target-interactions", quote = "By measuring the energy that is reflected (or emitted) by targets on the Earth's surface over a variety of different wavelengths, we can build up a spectral response for that object." },
+  { source = "nasa-earthdata-electromagnetic-spectrum", quote = "Just as your fingerprint is unique to you, everything on Earth has a unique spectral fingerprint." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Chlorophyll in leaves strongly absorbs red and blue light and reflects green."
+cite = [{ source = "nrcan-radiation-target-interactions", quote = "A chemical compound in leaves called chlorophyll strongly absorbs radiation in the red and blue wavelengths but reflects green wavelengths." }]
+
+[[section.sentence]]
+text = "The inner structure of healthy leaves reflects near infrared strongly, so vegetation is bright in near-infrared bands."
+cite = [
+  { source = "nrcan-radiation-target-interactions", quote = "The internal structure of healthy leaves act as excellent diffuse reflectors of near-infrared wavelengths." },
+  { source = "nasa-earth-observatory-measuring-vegetation", quote = "The cell structure of the leaves, on the other hand, strongly reflects near-infrared light (from 0.7 to 1.1 µm)." },
+]
+
+[[section.sentence]]
+text = "The red edge is the sharp rise in leaf reflectance between the red, where chlorophyll absorbs, and the near infrared, where leaf structure scatters light."
+cite = [{ source = "nasa-ntrs-ray-1993-red-edge-arid-vegetation-record", quote = "Most of these indices depend on the so-called 'red edge,' the sharp transition between the strong absorption of chlorophyll pigment in visible wavelengths and the strong scattering in the near-infrared from the cellular structure of leaves." }]
+
+[[section.sentence]]
+text = "Sentinel-2's imager carries three bands placed on the red edge to track the state of vegetation."
+cite = [{ source = "esa-sentinel-2-instrument", quote = "The multispectral imager is the most advanced of its kind – in fact, it is the first optical Earth observation mission of its kind to include three bands in the ‘red edge’, which provide key information on vegetation state." }]
+
+[[section.sentence]]
+text = "Plants with more chlorophyll reflect more near infrared than stressed plants, which is why near infrared is used to judge plant health."
+cite = [{ source = "nasa-science-ems-reflected-near-infrared", quote = "A plant with more chlorophyll will reflect more near-infrared energy than an unhealthy plant." }]
+
+[[section.sentence]]
+text = "Clear water absorbs red and near infrared, so it looks dark in those bands and blue or blue-green to the eye."
+cite = [
+  { source = "nrcan-radiation-target-interactions", quote = "Longer wavelength visible and near infrared radiation is absorbed more by water than shorter visible wavelengths." },
+  { source = "nrcan-radiation-target-interactions", quote = "Thus water typically looks blue or blue-green due to stronger reflectance at these shorter wavelengths, and darker if viewed at red or near infrared wavelengths." },
+]
+
+[[section.sentence]]
+text = "Suspended sediment makes water brighter, and can be confused with shallow clear water."
+cite = [
+  { source = "nrcan-radiation-target-interactions", quote = "If there is suspended sediment present in the upper layers of the water body, then this will allow better reflectivity and a brighter appearance of the water." },
+  { source = "nrcan-radiation-target-interactions", quote = "Suspended sediment (S) can be easily confused with shallow (but clear) water, since these two phenomena appear very similar." },
+]
+
+[[section.sentence]]
+text = "Bare soil reflects red and near infrared about equally, unlike vegetation."
+cite = [{ source = "nrcan-image-transformations", quote = "Other surface types, such as soil and water, show near equal reflectances in both the near-infrared and red portions." }]
+
+[[section.sentence]]
+text = "Water and vegetation can look alike in visible light but are almost always easy to separate in the infrared."
+cite = [{ source = "nrcan-radiation-target-interactions", quote = "For example, water and vegetation may reflect somewhat similarly in the visible wavelengths but are almost always separable in the infrared." }]
+
+[[section.sentence]]
+text = "A spectral signature is not fixed: the same surface can change with season and place."
+cite = [{ source = "nrcan-radiation-target-interactions", quote = "Spectral response can be quite variable, even for the same target type, and can also vary with time (e.g. \"green-ness\" of leaves) and location." }]
+
+[[section.sentence]]
+text = "Bands can be shown as red, green and blue to make an image: a true-colour image uses the red, green and blue bands, while false-colour images use other bands to bring out features such as burn scars or floods."
+cite = [
+  { source = "nasa-earthdata-data-processing-interpretation", quote = "True-color images show Earth as it appears to the human eye." },
+  { source = "nasa-earthdata-data-processing-interpretation", quote = "Other spectral band combinations can be used for specific science applications, such as flood monitoring, urbanization delineation, and vegetation mapping." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Broad classes such as water and vegetation can be told apart with a few broad visible and near-infrared bands, which multispectral sensors provide."
+cite = [{ source = "nrcan-spectral-resolution", quote = "Broad classes, such as water and vegetation, can usually be separated using very broad wavelength ranges - the visible and near infrared - as we learned in section 1.5." }]
+
+[[section.sentence]]
+text = "Finer distinctions such as rock and mineral types need the many narrow bands of a hyperspectral sensor."
+cite = [{ source = "nasa-earthdata-resolution", quote = "At this level of detail, distinctions can be made between rock and mineral types, vegetation types, and other features." }]
+
+[[read_more]]
+source = "nrcan-radiation-target-interactions"
+what = "How leaves and water absorb, transmit and reflect visible and infrared light, and what a spectral response is."
+
+[[read_more]]
+source = "nrcan-spectral-resolution"
+what = "Spectral resolution, multispectral and hyperspectral sensors explained."
+
+[[read_more]]
+source = "nrcan-characteristics-images"
+what = "What a band or channel is and how bands are combined into colour images."
+
+[[read_more]]
+source = "nasa-earthdata-resolution"
+what = "NASA's definitions of spectral resolution, multispectral (3-10 bands) and hyperspectral, with an AVIRIS example."
+
+[[read_more]]
+source = "nasa-science-ems-reflected-near-infrared"
+what = "NASA's page on reflected near infrared and the spectral signatures of vegetation."
+
+[[read_more]]
+source = "nasa-science-landsat-spectral-bands-and-applications"
+what = "Every Landsat band, what wavelengths it covers and what it is used for, including the panchromatic band."

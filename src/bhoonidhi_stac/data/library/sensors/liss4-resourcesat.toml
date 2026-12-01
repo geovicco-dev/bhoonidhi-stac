@@ -1,0 +1,134 @@
+id = "liss4-resourcesat"
+title = "LISS-IV on ResourceSat-1, -2 and -2A"
+kind = "optical"
+collections = ["resourcesat-1-liss4-mono", "resourcesat-1-liss4-mx23", "resourcesat-2-liss4-mx23", "resourcesat-2-liss4-mx70", "resourcesat-2a-liss4-mx23", "resourcesat-2a-liss4-mx70"]
+not_found = ["No NRSC document names the default product of the LISS-IV collections that hold only one product."]
+read_more = ["nrsc-resourcesat-1-handbook", "nrsc-resourcesat-2-handbook", "isro-pslv-c36-resourcesat-2a-brochure"]
+
+[summary]
+text = "LISS-IV is the high resolution multispectral camera on ResourceSat-1, -2 and -2A, flown with the LISS-III and AWiFS cameras."
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "It has three sensors on-board : a Linear Imaging and Self Scanning sensor (LISS-III), an Advanced Wide Field Sensor (AWiFS) and a high resolution multi-spectral camera LISS-IV along with an On-Board Solid State Recorder (OBSSR)." },
+  { source = "isro-resourcesat-2a", quote = "RESOURCESAT-2A carries three payloads which are similar to those of RESOURCESAT-1 and RESOURCESAT-2." },
+  { source = "isro-resourcesat-1", quote = "Owner: ISRO" },
+  { source = "nrsc-resourcesat-1-handbook", quote = "LISS-IV is a high resolution multi-spectral camera operating in three spectral bands (B2, B3, B4)." },
+]
+
+[instrument]
+name = "Linear Imaging Self Scanning Sensor IV (LISS-IV), high resolution multispectral camera"
+acronym = "LISS-IV"
+operator = "ISRO"
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "It has three sensors on-board : a Linear Imaging and Self Scanning sensor (LISS-III), an Advanced Wide Field Sensor (AWiFS) and a high resolution multi-spectral camera LISS-IV along with an On-Board Solid State Recorder (OBSSR)." },
+  { source = "isro-resourcesat-2a", quote = "RESOURCESAT-2A carries three payloads which are similar to those of RESOURCESAT-1 and RESOURCESAT-2." },
+  { source = "isro-resourcesat-1", quote = "Owner: ISRO" },
+]
+
+[[band]]
+name = "B2"
+min_um = 0.52
+max_um = 0.59
+resolution_m = 5.8
+collections = ["resourcesat-1-liss4-mx23", "resourcesat-2-liss4-mx23", "resourcesat-2-liss4-mx70", "resourcesat-2a-liss4-mx23", "resourcesat-2a-liss4-mx70"]
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "Spectral Bands (microns) B2 0.52 - 0.59" },
+  { source = "nrsc-resourcesat-1-handbook", quote = "IGFOV (across track) 5.8 m at nadir" },
+]
+
+[[band]]
+name = "B3"
+min_um = 0.62
+max_um = 0.68
+resolution_m = 5.8
+cite = [
+  { source = "nrsc-resourcesat-2-handbook", quote = "B3 0.62 - 0.68" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "0.62-0.68 0.62-0.68 0.62-0.68" },
+]
+
+[[band]]
+name = "B4"
+min_um = 0.77
+max_um = 0.86
+resolution_m = 5.8
+collections = ["resourcesat-1-liss4-mx23", "resourcesat-2-liss4-mx23", "resourcesat-2-liss4-mx70", "resourcesat-2a-liss4-mx23", "resourcesat-2a-liss4-mx70"]
+cite = [
+  { source = "nrsc-resourcesat-2-handbook", quote = "B4 0.77 - 0.86" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "0.77-0.86 0.77-0.86 0.77-0.86" },
+]
+
+[[swath]]
+text = "Swath, Mono (one band, nominally B3 red): 70 km."
+cite = [{ source = "nrsc-resourcesat-1-handbook", quote = "In Mono mode, the data of full 12K pixels of any one selected band, corresponding to a swath of 70 Km, can be transmitted." }]
+
+[[swath]]
+text = "Swath, Mx23 (multispectral, short swath, all ResourceSats): 23.5 km."
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "In the multi-spectral mode (Mx), a swath of 23.5 Km (selectable out of 70 Km total swath) is covered in three bands, while in mono mode (Mono), the full swath of 70 Km can be covered in any one single band, which is selectable by ground command (nominal is B3 – Red band)." },
+  { source = "nrsc-resourcesat-2-handbook", quote = "23.9 (MX mode)" },
+]
+
+[[swath]]
+text = "Swath, Mx70 (multispectral, full swath, ResourceSat-2 and -2A, over India): 70 km."
+cite = [
+  { source = "nrsc-resourcesat-2-handbook", quote = "LISS-IV Mx data over Indian landmass is acquired with 70 Km swath (Mx70) while all other areas globally is acquired with 23 Km swath (Mx23)." },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "Swath (km) 70.0 in MX mode 141 740" },
+]
+
+[revisit]
+text = "Repeat cycle: 24 days. Revisit: 5 days. The camera tilts up to 26 degrees across track, giving a 5-day revisit; NRSC states Mx70 coverage of the Indian landmass is completed once in 48 days."
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "The LISS-IV camera can be tilted up to ± 26° in the across track direction thereby providing a revisit period of 5 days." },
+  { source = "nrsc-resourcesat-2-handbook", quote = "LISS-IV acquisition over Indian landmass is completed once in 48 days." },
+]
+
+[orbit]
+text = "Orbit: circular sun-synchronous near-polar, about 817 km up. Equator crossing, local time: 10:30 descending node."
+cite = [
+  { source = "nrsc-resourcesat-1-handbook", quote = "Orbit Near polar, sun-synchronous, 817 Km with ECT of 10.30 a.m, descending node" },
+  { source = "nrsc-resourcesat-2-handbook", quote = "The mean equatorial crossing time at descending node is 10:30 a.m. ± 5 minutes." },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "Orbit height 817 km" },
+  { source = "isro-pslv-c36-resourcesat-2a-brochure", quote = "Local Time of Equator crossing 10.30 AM" },
+  { source = "isro-resourcesat-2", quote = "822 km + 20 km (3 Sigma)" },
+]
+
+[[use]]
+text = "integrated land and water resources management at micro level"
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "Resourcesat-2 Mission is planned to provide continuity of services to the Resourceast-1 (IRS-P6) data users for integrated land and water resources management at micro level with enhanced multi-spectral and spatial coverage." }]
+
+[[use]]
+text = "crop discrimination, crop yield, crop stress, pest/disease surveillance, disaster management and urban management"
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "To further carry out studies in advanced areas of user applications like improved crop discrimination, crop yield, crop stress, pest/disease surveillance, disaster management and urban management." }]
+
+[[use]]
+text = "resource monitoring"
+cite = [{ source = "isro-resourcesat-2a", quote = "RESOURCESAT-2A is a Remote Sensing satellite intended for resource monitoring." }]
+
+[[use]]
+text = "stereo pairs from LISS-IV Mono"
+cite = [{ source = "nrsc-resourcesat-1-handbook", quote = "Stereo products are available from LISS-IV Mono mode only." }]
+
+[[product]]
+collections = ["resourcesat-1-liss4-mono"]
+meaning = "LISS-IV Mono scene: one band (nominally B3 red) over the full 70 km swath at 5.8 m; NRSC standard products are path/row based with system-level accuracy. No source names the specific Bhoonidhi default product."
+cite = [{ source = "nrsc-resourcesat-1-handbook", quote = "Standard Products have system level accuracy, while Value Added Products have accuracies close to the accuracy of Ground Control Points (GCP) or scanned maps or templates which are used for precision correction." }]
+
+[[product]]
+collections = ["resourcesat-1-liss4-mx23"]
+meaning = "LISS-IV multispectral scene in the 23.5 km swath mode (3 bands, 5.8 m). No source names the specific Bhoonidhi default product."
+cite = [{ source = "nrsc-resourcesat-1-handbook", quote = "In the MX mode, 4000 pixels of each spectral band are transmitted to provide 23.5 Km swath." }]
+
+[[product]]
+collections = ["resourcesat-2-liss4-mx23"]
+meaning = "LISS-IV multispectral scene in the 23 km swath mode used outside India. No source names the specific Bhoonidhi default product."
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "LISS-IV Mx data over Indian landmass is acquired with 70 Km swath (Mx70) while all other areas globally is acquired with 23 Km swath (Mx23)." }]
+
+[[product]]
+product = "L2"
+collections = ["resourcesat-2-liss4-mx70", "resourcesat-2a-liss4-mx70"]
+meaning = "Level-2 standard product (radiometrically and geometrically corrected) from the 70 km multispectral mode."
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "LEVEL-2 Radiometric and Geometric correction (STANDARD)" }]
+
+[[product]]
+collections = ["resourcesat-2a-liss4-mx23"]
+meaning = "LISS-IV multispectral scene in the 23 km swath mode. No source names the specific Bhoonidhi default product."
+cite = [{ source = "nrsc-resourcesat-2-handbook", quote = "LISS-IV Mx data over Indian landmass is acquired with 70 Km swath (Mx70) while all other areas globally is acquired with 23 Km swath (Mx23)." }]

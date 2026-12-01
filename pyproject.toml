@@ -25,9 +25,10 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/bhoonidhi_stac"]
-# The collections manifest is package data; naming it keeps it in the
-# wheel even if an ignore rule elsewhere matches data folders.
-artifacts = ["src/bhoonidhi_stac/data/*.json"]
+# The collections manifest and the library are package data; naming them
+# keeps them in the wheel even if an ignore rule elsewhere matches data
+# folders.
+artifacts = ["src/bhoonidhi_stac/data/*.json", "src/bhoonidhi_stac/data/library/**/*.toml"]
 
 [dependency-groups]
 dev = [

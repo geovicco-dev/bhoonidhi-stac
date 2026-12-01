@@ -1,0 +1,41 @@
+id = "the-explorer"
+kind = "guide"
+title = "Bhoonidhi Explorer: finding scenes in plain words"
+summary = "What the explorer does: plain-language and form searches, the map, browsing a large result, and the bhd commands that download."
+
+[[section]]
+heading = "What it does"
+
+[[section.sentence]]
+text = "Bhoonidhi Explorer finds scenes in ISRO's Bhoonidhi archive from a question in plain words or a filled-in query, and shows them on a map."
+cite = [{ source = "bhoonidhi-explorer-readme", quote = "Find satellite scenes in ISRO's Bhoonidhi archive by asking in plain words or by filling in a query, see them on a map" }]
+
+[[section.sentence]]
+text = "A large result can be browsed by satellite, then by sensor and product, and a scene opens when you click its footprint."
+cite = [{ source = "bhoonidhi-explorer-readme", quote = "browse every scene of a large result by satellite, then by sensor and product, open a scene by clicking its footprint" }]
+
+[[section.sentence]]
+text = "It ends with the bhd commands that download the scenes you chose; it never downloads anything itself."
+cite = [
+  { source = "bhoonidhi-explorer-readme", quote = "and leave with the `bhd` commands that download them." },
+  { source = "bhoonidhi-explorer-readme", quote = "it never stores or serves imagery, and it never downloads." },
+]
+
+[[section.sentence]]
+text = "It searches the Bhoonidhi STAC API, which answers in about a second where the portal takes about thirty."
+cite = [{ source = "bhoonidhi-explorer-readme", quote = "so a search answers in about a second instead of the portal's thirty." }]
+
+[[section]]
+heading = "What it cannot tell you"
+
+[[section.sentence]]
+text = "Availability can change after the STAC API's last update, and bhd says what the live portal holds when you run it."
+cite = [{ source = "bhoonidhi-explorer-readme", quote = "`bhd` searches the live portal when you run it, and says what it finds." }]
+
+[[section.sentence]]
+text = "Some products give a scene's bounding box rather than its exact outline."
+cite = [{ source = "bhoonidhi-explorer-readme", quote = "some products report a scene's bounding box rather than its exact outline." }]
+
+[[read_more]]
+source = "bhoonidhi-explorer-readme"
+what = "Running your own copy of the explorer and what is in its code."

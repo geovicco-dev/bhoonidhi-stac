@@ -1,0 +1,102 @@
+id = "cyclones-and-disasters"
+kind = "use"
+title = "Cyclones and disaster response"
+summary = "How satellite data reaches disaster response: cyclones, the International Charter, Sentinel Asia and ISRO's own support."
+related_keywords = ["radar", "optical"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "After a major disaster, space agencies can pool their satellites through the International Charter Space and Major Disasters, which national disaster authorities activate through a single access point that runs all day, every day, at no cost to them."
+cite = [
+  { source = "disasterscharter-about-the-charter", quote = "Registered users (typically representing national disaster management authorities) are able to activate the Charter by reporting a disaster via a single access point that operates 24 hours a day, 7 days a week and at no cost to the user." },
+  { source = "esa-international-charter", quote = "Recognising that a single operator or satellite cannot meet the demands of disaster management, ESA and France’s CNES space agency initiated the International Charter Space and Major Disasters in 1999." },
+]
+
+[[section.sentence]]
+text = "Regional and service-based schemes do the same job: Sentinel Asia shares disaster information across the Asia-Pacific region, and the Copernicus Emergency Management Service makes free maps of disasters anywhere in the world."
+cite = [
+  { source = "sentinel-asia-about", quote = "Sentinel Asia is a voluntary and best-efforts-basis initiative led by the Asia-Pacific Regional Space Agency Forum (APRSAF) to share disaster information in near-real-time across the Asia-Pacific region, using primarily the Web-GIS technology." },
+  { source = "copernicus-ems-mapping-about", quote = "The Mapping component of the Copernicus Emergency Management Service (CEMS Mapping) uses satellite imagery and other geospatial data to provide free of charge mapping service in cases of natural hazards and man-made disasters throughout the world." },
+]
+
+[[section.sentence]]
+text = "In India, ISRO's Disaster Management Support Programme uses space-based inputs for disasters such as floods and cyclones, and NRSC runs a Decision Support Centre that monitors them in near real time."
+cite = [
+  { source = "isro-disaster-management-support", quote = "Disaster Management Support (DMS) Programme, comprehensively addresses various aspects of natural disasters in the country, using space based inputs." },
+  { source = "nrsc-disaster-management-support-overview", quote = "As part of Disaster Management Support Programme (DMSP), Decision Support Centre is established at NRSC for monitoring natural disasters viz. flood, cyclone, agricultural drought, landslides, earthquakes and forest fires in near real-time using space and aerial remote sensing based inputs." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Charter products are analysed disaster maps of the affected area, which can reach the requester within hours or days of an activation."
+cite = [{ source = "disasterscharter-about-the-charter", quote = "After a successful activation of the Charter, the requestor may receive satellite data in the form of analyzed disaster maps (Charter products) covering affected areas within a matter of hours or days." }]
+
+[[section.sentence]]
+text = "Copernicus Rapid Mapping maps the extent of an event, such as the flooded or burnt area, and assesses damage to buildings and infrastructure, and only authorised users can request it."
+cite = [
+  { source = "copernicus-ems-mapping-about", quote = "Event extent (for example: flooded area in case of flooding, burnt area in case of wildfire)" },
+  { source = "copernicus-ems-mapping-about", quote = "Only authorised user can request the activation of the service." },
+]
+
+[[section.sentence]]
+text = "For cyclones, NRSC monitors the cyclone track in near real time, gives information on likely severity zones near the predicted landfall, and maps flooding caused by the cyclone."
+cite = [{ source = "nrsc-disaster-management-support", quote = "Near real time Monitoring of cyclone track and providing the information on possible severity zones in view of the predicted land fall locations, mapping of flood inundations due to cyclones is the major activity that is carried out to support the disaster management teams." }]
+
+[[section.sentence]]
+text = "ISRO shares this information through geoportals such as Bhuvan, the National Database for Emergency Management (NDEM) and MOSDAC, and supports other countries through the Charter, Sentinel Asia and UN frameworks."
+cite = [
+  { source = "isro-disaster-management-support", quote = "ISRO disseminates relevant information in interactive geo-spatial domain through various geoportals like Bhuvan, National Database for Emergency Management and MOSDAC for the administrators to better understand the impact and for improved decision support." },
+  { source = "isro-disaster-management-national-international", quote = "DOS extends satellite data support under the following International Disaster programmes" },
+]
+
+[[section.sentence]]
+text = "In Sentinel Asia, space agencies provide the images, analysis organisations turn them into damage information, and members can escalate a request to the International Charter when the damage is large."
+cite = [
+  { source = "jaxa-sentinel-asia", quote = "Space agency: Provision of Earth observation satellite images (Data Provider Node: DPN)" },
+  { source = "jaxa-sentinel-asia", quote = "Sentinel Asia members can also activate the International Charter ‘Space and Major Disasters’ according to the scale of damage when Sentinel Asia is activated." },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Radar (SAR) suits disaster response because it sees the ground by day or night and through nearly all weather, which matters under cyclone and monsoon cloud."
+cite = [{ source = "nasa-arset-disaster-assessment-sar-training", quote = "Synthetic Aperture Radar (SAR) sensors are ideal for monitoring certain disasters or areas that are vulnerable to disasters because the signal can “see” the surface of Earth during day or night and under nearly all weather conditions." }]
+
+[[section.sentence]]
+text = "Optical images are limited by cloud, and radar does not detect flood water equally well over every kind of land surface, so practitioners often combine the two with terrain models."
+cite = [{ source = "unspider-rp-flood-mapping-s1-s2", quote = "This is necessary, as SAR sensors are not sensible to flood water on every land surface / land use class equally, and optical sensors are limited by clouds." }]
+
+[[section.sentence]]
+text = "The value of satellites in a disaster comes from frequent, wide-area views: ISRO notes that satellites give synoptic observations at regular intervals."
+cite = [{ source = "isro-disaster-management-support", quote = "Satellites provide synoptic observations of the natural disasters at regular intervals that helps in better planning and management of disasters." }]
+
+[[read_more]]
+source = "disasterscharter-about-the-charter"
+what = "What the International Charter is, who can activate it and what Charter products are."
+
+[[read_more]]
+source = "sentinel-asia-about"
+what = "The background, aims and framework of Sentinel Asia for the Asia-Pacific region."
+
+[[read_more]]
+source = "copernicus-ems-mapping-about"
+what = "How Copernicus EMS mapping works across preparedness, rapid response and recovery, with links to its manuals."
+
+[[read_more]]
+source = "nrsc-disaster-management-support"
+what = "NRSC's Decision Support Centre services for floods, cyclones, drought, landslides, forest fire and earthquakes."
+
+[[read_more]]
+source = "isro-disaster-management-support"
+what = "ISRO's own short description of its Disaster Management Support Programme and the portals it uses."
+
+[[read_more]]
+source = "un-spider-recommended-practices"
+what = "UN-SPIDER's step-by-step Recommended Practices for making hazard maps from satellite data."

@@ -1,0 +1,92 @@
+id = "not-in-archive"
+kind = "gaps"
+title = "Data this archive does not hold, and where to find it"
+summary = "Hyperspectral, lidar, passive microwave, X-band and L-band radar and geostationary weather data are not in this archive; these are the operators' own pages for them."
+
+[[section]]
+heading = "Hyperspectral images"
+list = true
+
+[[section.sentence]]
+text = "NASA EMIT (on the International Space Station): An imaging spectrometer on the Space Station that maps the minerals in the world's dust source regions."
+cite = [{ source = "nasa-jpl-emit", quote = "EMIT will be the first instrument to use NASA-invented imaging spectroscopy technology to comprehensively measure the mineral composition of the Earth's arid land dust source regions." }]
+
+[[section.sentence]]
+text = "ASI PRISMA: An Italian hyperspectral satellite, launched in 2019, that measures many narrow bands from visible to shortwave infrared."
+cite = [{ source = "asi-prisma", quote = "Hyperspectral satellite, capable of observing from the optical to the near infrared" }]
+
+[[section.sentence]]
+text = "DLR EnMAP: A German hyperspectral satellite mission for monitoring land and water ecosystems worldwide."
+cite = [{ source = "dlr-gfz-enmap", quote = "The Environmental Mapping and Analysis Program (EnMAP) is a German hyperspectral satellite mission that monitors and characterizes Earth’s environment on a global scale." }]
+
+[[section.sentence]]
+text = "ISRO HySIS: ISRO's hyperspectral imaging satellite, launched on PSLV-C43, observing in visible, near and shortwave infrared."
+cite = [{ source = "isro-hysis", quote = "The primary goal of HysIS is to study the earth’s surface in the visible, near infrared and shortwave infrared regions of the electromagnetic spectrum." }]
+
+[[section]]
+heading = "Lidar (laser) heights"
+list = true
+
+[[section.sentence]]
+text = "NASA GEDI (on the International Space Station): A laser instrument on the Space Station that measures the 3-D structure of forests and the ground."
+cite = [{ source = "umd-nasa-gedi", quote = "GEDI laser ranging observations provide the missing piece - high resolution measurements of the Earth’s 3D structure" }]
+
+[[section.sentence]]
+text = "NASA ICESat-2: A satellite laser altimeter that measures the height of ice sheets, sea ice, tree canopy, ocean and more."
+cite = [{ source = "nasa-gsfc-icesat-2", quote = "the NASA Ice, Cloud, and land Elevation Satellite 2, or ICESat-2, carries a photon-counting laser altimeter that allows scientists to measure the elevation of ice sheets, glaciers, sea ice, tree canopy height, ocean height, and more" }]
+
+[[section]]
+heading = "Passive microwave: soil moisture, sea ice, rain"
+list = true
+
+[[section.sentence]]
+text = "NASA SMAP: A NASA satellite whose microwave radiometer measures soil moisture; it also gives sea surface salinity."
+cite = [{ source = "nasa-jpl-smap", quote = "the SMAP Mission, a satellite that measures the Earth’s soil moisture" }]
+
+[[section.sentence]]
+text = "JAXA AMSR2 on GCOM-W: A JAXA microwave radiometer that observes sea ice, snow, sea surface temperature, rain and water vapour."
+cite = [{ source = "jaxa-gcom-w-project", quote = "The Advanced Microwave Scanning Radiometer2 (AMSR2) on board the GCOM-W satellite observes the changes in cryosphere – sea ice, ice sheets and snow cover – where signs of climate change are prominent." }]
+
+[[section.sentence]]
+text = "ESA SMOS: An ESA mission using a passive L-band microwave radiometer to map soil moisture over land and salinity over the oceans."
+cite = [{ source = "esa-eogateway-smos", quote = "The Soil Moisture and Ocean Salinity (SMOS) mission is dedicated to making global observations of soil moisture over land and salinity over oceans" }]
+
+[[section]]
+heading = "X-band radar"
+list = true
+
+[[section.sentence]]
+text = "DLR TerraSAR-X: A German X-band radar satellite that images the Earth in any weather, by day or night, at up to 1 m resolution."
+cite = [{ source = "dlr-terrasar-x", quote = "TerraSAR-X operates independently of weather conditions, cloud cover and daylight and is able to provide radar data with a resolution of up to one meter." }]
+
+[[section.sentence]]
+text = "ASI COSMO-SkyMed: An Italian radar satellite constellation, first and second generation, observing day and night in all weather."
+cite = [{ source = "asi-cosmo-skymed", quote = "Its first- and second-generation satellites are capable of observing the Earth from space day and night, in all weather conditions, providing rapid mapping to support institutions in emergency management during landslides, floods, earthquake" }]
+
+[[section]]
+heading = "L-band radar"
+list = true
+
+[[section.sentence]]
+text = "JAXA ALOS-2 (DAICHI-2), PALSAR-2: A Japanese satellite carrying PALSAR-2, an L-band radar (about 1.2 GHz) that observes day and night in all weather."
+cite = [{ source = "jaxa-alos-2-daichi-2", quote = "The state-of-the-art L-band Synthetic Aperture Radar-2 (PALSAR-2) aboard ALOS-2, which is an active microwave radar using the 1.2GHz frequency range, will, in responding to society's needs, have enhanced performance compared to DAICHI/PALSAR." }]
+
+[[section.sentence]]
+text = "NISAR (NASA and ISRO), L-band data at NASA's Alaska Satellite Facility DAAC: The joint NASA and ISRO radar satellite; its L-band products, from radar images to land movement maps, are distributed by ASF."
+cite = [{ source = "asf-nisar", quote = "NISAR products are datasets derived from L-band radar measurements that help track changes on Earth’s surface over time." }]
+
+[[section]]
+heading = "Geostationary weather images over India"
+list = true
+
+[[section.sentence]]
+text = "ISRO INSAT-3D (MOSDAC): India's geostationary weather satellite with an imager and a sounder, for storm warning; its data are at MOSDAC."
+cite = [{ source = "mosdac-insat-3d", quote = "INSAT-3D is a multipurpose geosynchronous spacecraft with main meteorological payloads (imager and sounder)." }]
+
+[[section.sentence]]
+text = "ISRO INSAT-3DR (MOSDAC): The second satellite of the same design as INSAT-3D, with the same sensors and products, also served by MOSDAC."
+cite = [{ source = "mosdac-insat-3dr", quote = "INSAT-3DR is identical to INSAT-3D in terms of Sensors and products." }]
+
+[[section.sentence]]
+text = "INSAT-3D data products (MOSDAC): MOSDAC's list of INSAT-3D imager and sounder products, such as outgoing longwave radiation and rainfall estimates."
+cite = [{ source = "mosdac-insat-3d-data-products", quote = "Outgoing Long wave Radiation (OLR) - using TIR -1, TIR -2, WV channels" }]

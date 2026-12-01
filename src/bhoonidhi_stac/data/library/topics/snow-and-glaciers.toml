@@ -1,0 +1,88 @@
+id = "snow-and-glaciers"
+kind = "use"
+title = "Snow and glaciers"
+summary = "Watching snow cover and glaciers in the Himalaya."
+related_keywords = ["optical"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Snow cover is watched regularly with satellite data at fine, medium and coarse resolution."
+cite = [{ source = "current-science-awifs-snow-cover-himalaya", quote = "Therefore, it is regularly observed through the Earth Observation (EO) dataset at fine, medium and coarse resolution to understand the impact of its variability in land–atmospheric interactions." }]
+
+[[section.sentence]]
+text = "ISRO's Space Applications Centre maps Himalayan snow cover every 5 and 10 days and has built an inventory of Himalayan glaciers from satellite images."
+cite = [
+  { source = "sac-monitoring-snow-glaciers-himalaya", quote = "Snow products are generated at an interval of 5-days and 10-days, depending upon availability of AWiFS data." },
+  { source = "sac-monitoring-snow-glaciers-himalaya", quote = "The geospatial database of glacier inventory carried out on 1:50,000 scale using Resourcesat-1 satellite data contains 34919 glaciers covering 75, 779 sq km area." },
+]
+
+[[section.sentence]]
+text = "Snow matters because its melt feeds rivers used for drinking water and farming."
+cite = [{ source = "nasa-earthdata-snow-cover", quote = "Runoff from melting snowpack provides a source of water for drinking and agriculture in many communities around the world." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Snow is bright in visible light but dark in shortwave infrared, so the Normalised Difference Snow Index (NDSI) uses green and SWIR bands to map it."
+cite = [{ source = "sac-monitoring-snow-glaciers-himalaya", quote = "As snow reflects strongly in visible region and absorbs in SWIR, an NDSI image is prepared to delineate snow and non-snow features with the help of difference ratio of visible and SWIR channel, as given below;" }]
+
+[[section.sentence]]
+text = "The SWIR band also helps tell snow from cloud, which look alike in visible bands."
+cite = [{ source = "sac-monitoring-snow-glaciers-himalaya", quote = "The band 2 shows snow and cloud in white tone and non-snow in dark tone whereas the band 5 shows snow in dark tone and cloud in white tone" }]
+
+[[section.sentence]]
+text = "Combining several dates into one product raises the chance of a cloud-free view of each pixel."
+cite = [{ source = "sac-monitoring-snow-glaciers-himalaya", quote = "Since this product is using three scenes, probability becomes high that at least in one scene, pixel may be cloud-free and this helps in overcoming problem associated with snow under cloud cover." }]
+
+[[section.sentence]]
+text = "Snow cover is an Essential Climate Variable; NRSC's NICES portal offers a fortnightly AWiFS snow cover fraction product for the Himalaya."
+cite = [
+  { source = "nrsc-nices-cryosphere", quote = "Snow is the most sensitive indicator of climate change, and Global Climate Observing System (GCOS) has identified Snow Cover Area, Snow Depth (SD) and Snow Water Equivalent (SWE) as Essential Climate Variable (ECV) Products under the ECV Snow." },
+  { source = "nrsc-nices-cryosphere", quote = "1 AWiFS: Snow Cover Fraction 3' X 3' Grid Jan 2012 - Aug 2024 Fortnightly Himalaya Region" },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Wide-swath optical sensors with a SWIR band and frequent revisit suit snow mapping: Resourcesat AWiFS in India, and MODIS globally at 500 m daily."
+cite = [
+  { source = "sac-monitoring-snow-glaciers-himalaya", quote = "AWiFS data has been used extensively for snow cover mapping in Himalayas using an algorithm based on NDSI approach." },
+  { source = "nasa-modis-snow-ice", quote = "Daily tile snow-cover MOD10A1 500 m NSIDC" },
+]
+
+[[section.sentence]]
+text = "Finer optical data at 1:50,000 scale are used to outline individual glaciers."
+cite = [{ source = "sac-monitoring-snow-glaciers-himalaya", quote = "The geospatial database of glacier inventory carried out on 1:50,000 scale using Resourcesat-1 satellite data contains 34919 glaciers covering 75, 779 sq km area." }]
+
+[[section.sentence]]
+text = "Radar (RISAT-1) and radar interferometry are used for glacier studies such as glacier flow and finding lakes buried under snow."
+cite = [
+  { source = "sac-monitoring-snow-glaciers-himalaya", quote = "Development of Techniques for RISAT-1 SAR Data Analysis for Glacier Studies and Detection of Glacial Lakes Buried under Snow." },
+  { source = "sac-monitoring-snow-glaciers-himalaya", quote = "Studies have been carried out using Ground Penetrating Radar (GPR), hyperspectral data, SAR Interferometry and Photogrammetry for glacier ice thickness, snow pack characterization, glacier flow determination and glacier mass balance estimation." },
+]
+
+[[read_more]]
+source = "sac-monitoring-snow-glaciers-himalaya"
+what = "SAC's book on Himalayan snow cover monitoring with AWiFS, the glacier inventory and glacier studies with radar."
+
+[[read_more]]
+source = "current-science-awifs-snow-cover-himalaya"
+what = "A peer-reviewed SAC study of 2004 to 2019 snow cover in 33 Himalayan-Karakoram sub-basins from AWiFS."
+
+[[read_more]]
+source = "nrsc-nices-cryosphere"
+what = "NRSC's NICES products for snow cover fraction and snow melt and freeze in the Himalaya."
+
+[[read_more]]
+source = "nasa-earthdata-snow-cover"
+what = "NASA's entry point to snow cover data and trainings."
+
+[[read_more]]
+source = "nasa-modis-snow-ice"
+what = "The MODIS snow products, their names and resolutions."

@@ -1,0 +1,121 @@
+id = "ocean-colour"
+kind = "concept"
+title = "Ocean colour"
+summary = "What ocean colour sensors measure and what is derived from it: chlorophyll, suspended sediment and the clarity of the water."
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Ocean colour is the mix of visible light coming up out of the sea; it changes with what is in the water, such as phytoplankton and sediment."
+cite = [
+  { source = "nasa-pace-werdell-mcclain-2019-satellite-remote-sensing-ocean-color", quote = "The term “ocean color” refers to the spectral composition of the visible light field that emanates from the ocean." },
+  { source = "nasa-pace-werdell-mcclain-2019-satellite-remote-sensing-ocean-color", quote = "The color of the ocean depends on the solar irradiance spectrum, atmospheric conditions, solar and viewing geometries, and the absorption and scattering properties of water and the substances that are dissolved and suspended in the water column, for example, phytoplankton and suspended sediments (Mobley, 1994)." },
+]
+
+[[section.sentence]]
+text = "The key quantity is water-leaving radiance: light that has come up from beneath the surface, not sunlight bouncing off the surface."
+cite = [{ source = "nasa-pace-werdell-mcclain-2019-satellite-remote-sensing-ocean-color", quote = "The primary optical variable of interest for remote sensing purposes is the water-leaving radiance, that is, the subsurface upwelled radiance (light moving upwards in the water column) propagating through the air–sea interface, which does not include the downwelling irradiance (light moving downward through the atmosphere) reflected at the interface." }]
+
+[[section.sentence]]
+text = "It is usually divided by the incoming sunlight to give remote sensing reflectance, and everything else is worked out from that spectrum."
+cite = [
+  { source = "nasa-pace-werdell-mcclain-2019-satellite-remote-sensing-ocean-color", quote = "To simplify the interpretation of ocean color, measurements of the water-leaving radiance are normalized by the surface downwelling irradiance to produce reflectance spectra, which provide an unambiguous measure of the ocean’s subsurface optical signature (Gordon and Morel, 1983)." },
+  { source = "nasa-pace-werdell-mcclain-2019-satellite-remote-sensing-ocean-color", quote = "The goal of satellite ocean color analysis is to accurately estimate the water-leaving radiance spectra in order to derive other geophysical and optical quantities from those spectra, for example, the concentration of the photosynthetic pigment chlorophyll-a and metrics for light penetration." },
+]
+
+[[section.sentence]]
+text = "Only a small share of light comes back out of the water, so the atmosphere's contribution must be removed very carefully (atmospheric correction)."
+cite = [
+  { source = "nasa-pace-werdell-mcclain-2019-satellite-remote-sensing-ocean-color", quote = "Only a small percentage of the light that enters the water column is reflected upward through the air–sea interface in the general direction of the satellite sensor." },
+  { source = "nasa-obdaac-atbd-remote-sensing-reflectance", quote = "The atmospheric correction algorithm calculates the spectral \"remote sensing\" reflectance, Rrs(λ), from beneath the ocean surface, normalized by the solar irradiance falling on it, crucial for deriving data from ocean color sensors." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "Chlorophyll a concentration, a stand-in for phytoplankton, is given in milligrams per cubic metre and worked out from the reflectance spectrum."
+cite = [{ source = "nasa-obdaac-atbd-chlorophyll-a", quote = "This algorithm returns the near-surface concentration of the photosynthetic pigment chlorophyll a (chlor_a) in mg m-3, calculated using empirical relationships derived from in situ measurements of both chlor_a and spectral remote sensing reflectances (Rrs)." }]
+
+[[section.sentence]]
+text = "It works because chlorophyll absorbs blue and red light, so greener water holds more phytoplankton."
+cite = [
+  { source = "nasa-obdaac-atbd-chlorophyll-a", quote = "Broadly speaking, the photosynthetic pigment chlorophyll a absorbs blue and red light and, as such, the spectral nature of Rrs(λ) varies with its concentration." },
+  { source = "nasa-earthdata-seawifs", quote = "This means that the more phytoplankton is present, the greater the concentration of plant pigments and the greener the water." },
+]
+
+[[section.sentence]]
+text = "NASA's standard chlorophyll algorithm covers about 0.01 to 100 milligrams per cubic metre."
+cite = [{ source = "nasa-obdaac-atbd-chlorophyll-a", quote = "The current polynomial expression for OCx spans four orders of magitude (0.01 to 100 mg m-3), whereas CI focuses on chlor_a < 0.3 mg m-3." }]
+
+[[section.sentence]]
+text = "The diffuse attenuation coefficient at 490 nanometres (Kd490), in units per metre, tells how quickly blue-green light fades with depth, a measure of water clarity."
+cite = [{ source = "nasa-obdaac-atbd-diffuse-attenuation-coefficient", quote = "This algorithm returns the diffuse attenuation coefficient for downwelling irradiance at 490 nm (Kd_490) in m-1, calculated using an empirical relationship derived from in situ measurements of Kd_490 and blue-to-green band ratios of remote sensing reflectances (Rrs)." }]
+
+[[section.sentence]]
+text = "Aerosol optical depth (thickness) comes out as a by-product of the atmospheric correction."
+cite = [{ source = "nasa-obdaac-atbd-remote-sensing-reflectance", quote = "A by-product of the Rrs(λ) derivation is the retrieved atmospheric aerosol optical properties of aerosol optical depth (AOT; dimensionless) and aerosol angstrom exponent (α; dimensionless)." }]
+
+[[section.sentence]]
+text = "Optical ocean data can also show suspended sediment, dissolved organic matter and algal blooms."
+cite = [{ source = "nrcan-ocean-colour-phytoplankton-concentration", quote = "Optical data can detect such targets as suspended sediments, dissolved organic matter, and discern between algal blooms and oilslicks." }]
+
+[[section.sentence]]
+text = "In India, INCOIS distributes ocean colour products (chlorophyll, Kd490, aerosol optical thickness at 869 nm, and total suspended matter) in near real time, used among other things for potential fishing zone advisories."
+cite = [
+  { source = "incois-ocean-colour-products", quote = "The standard data products that are being disseminated presently are: chlorophyll (CHL), diffuse attenuation coefficient at 490 nm (Kd490), aerosol optical thickness at 869 nm (AOT), sea surface temperature (SST) and quasi-true colour composites (BRS)." },
+  { source = "incois-ocean-colour-products", quote = "The value-added services include: total suspended matter (TSM), bloom indices (BI), rolled data products, and rolling anomaly in CHL and SST." },
+  { source = "incois-ocean-colour-products", quote = "The aim of the project is to provide ocean colour data products to users at near real-time (NRT) meant for research as well as operational activities such as potential fishing zone (PFZ advisories)." },
+]
+
+[[section.sentence]]
+text = "Ocean colour sensors use several narrow visible bands and need fine radiometric resolution, because the differences in water colour are small."
+cite = [
+  { source = "nrcan-marine-observation-satellitessensors", quote = "As can be seen from the table, the first four bands of the CZCS sensor are very narrow." },
+  { source = "nasa-earthdata-resolution", quote = "For example, when assessing water quality, radiometric resolution is necessary to distinguish between subtle differences in ocean color." },
+]
+
+[[section.sentence]]
+text = "The first sensor built for ocean colour was the Coastal Zone Colour Scanner on Nimbus-7, launched in 1978."
+cite = [{ source = "nrcan-marine-observation-satellitessensors", quote = "The Nimbus-7 satellite, launched in 1978, carried the first sensor, the Coastal Zone Colour Scanner (CZCS), specifically intended for monitoring the Earth's oceans and water bodies." }]
+
+[[section.sentence]]
+text = "Ocean colour sensors usually have wide swaths so they can map large sea areas often."
+cite = [{ source = "nrcan-ocean-colour-phytoplankton-concentration", quote = "Multispectral data are required for ocean colour measurements, and wide spatial coverage provides the best synoptic view of distribution and spatial variability of phytoplankton, water temperature and suspended matter concentration." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Ocean colour needs a passive optical sensor with narrow visible and near-infrared bands, high sensitivity and a wide swath; cloud-covered sea cannot be observed."
+cite = [
+  { source = "nrcan-ocean-colour-phytoplankton-concentration", quote = "Multispectral data are required for ocean colour measurements, and wide spatial coverage provides the best synoptic view of distribution and spatial variability of phytoplankton, water temperature and suspended matter concentration." },
+  { source = "nrcan-ocean-colour-phytoplankton-concentration", quote = "SAR data can provide additional information on current, wave and mesoscale features so as to observe trends over time when optical data are not available due to periods of cloud cover." },
+]
+
+[[read_more]]
+source = "nasa-pace-werdell-mcclain-2019-satellite-remote-sensing-ocean-color"
+what = "A NASA-authored encyclopedia article on satellite ocean colour: what is measured, atmospheric correction and the missions."
+
+[[read_more]]
+source = "nasa-obdaac-atbd-remote-sensing-reflectance"
+what = "NASA's algorithm document for remote sensing reflectance and its aerosol by-products."
+
+[[read_more]]
+source = "nasa-obdaac-atbd-chlorophyll-a"
+what = "NASA's algorithm document for chlorophyll a concentration."
+
+[[read_more]]
+source = "nasa-obdaac-atbd-diffuse-attenuation-coefficient"
+what = "NASA's algorithm document for the diffuse attenuation coefficient at 490 nm."
+
+[[read_more]]
+source = "incois-ocean-colour-products"
+what = "The ocean colour products INCOIS provides for the Indian Ocean region."
+
+[[read_more]]
+source = "nrcan-ocean-colour-phytoplankton-concentration"
+what = "A plain introduction to ocean colour, phytoplankton and what optical data can show."

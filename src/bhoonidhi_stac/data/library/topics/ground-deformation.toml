@@ -1,0 +1,86 @@
+id = "ground-deformation"
+kind = "use"
+title = "Ground movement and subsidence"
+summary = "Measuring subsidence and earthquake movement with radar interferometry."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "The ground surface moves because of earthquakes, volcanoes, landslides and the pumping of groundwater or hydrocarbons; slow sinking of the ground is called subsidence."
+cite = [{ source = "un-spider-daotm-land-deformation-dinsar", quote = "Various phenomena and processes such as earthquakes, geological phenomena, ice motion, changes of groundwater flow by aquifer overexploitation and hydrocarbon extraction have as a consequence the deformation of the Earth's surface, which modifies its physical parameters." }]
+
+[[section.sentence]]
+text = "Radar interferometry (InSAR) compares two radar images of the same place taken at different times from about the same position, and maps how far the ground moved towards or away from the satellite in between."
+cite = [{ source = "usgs-vhp-insar-deformation", quote = "Two radar images of the same area that were collected at different times from similar vantage points in space can be compared against each other. Any movement of the ground surface toward or away from the satellite can be measured and portrayed as a \"picture\" – not of the surface itself but of how much the surface moved (deformed) during the time between images." }]
+
+[[section.sentence]]
+text = "Unlike measurements at a few ground points, InSAR gives a map of movement over a large area with accuracy of about a centimetre."
+cite = [
+  { source = "usgs-vhp-insar-deformation", quote = "InSAR greatly extends the ability of scientists to monitor volcanoes because, unlike other techniques that rely on measurements at a few points, InSAR produces a map of ground deformation that covers a very large spatial area with centimeter-scale accuracy." },
+  { source = "nasa-earthdata-what-is-sar-2", quote = "These measurements are very accurate (up to the centimeter level) and can be used to identify areas of deformation following events like volcanic eruptions and earthquakes." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "InSAR uses the phase of the radar signal, which records the distance from the satellite to the ground."
+cite = [{ source = "nasa-earthdata-what-is-sar-2", quote = "InSAR uses the phase information recorded by the instrument to measure the distance from the instrument to the target" }]
+
+[[section.sentence]]
+text = "Repeated radar images can give the rate of ground movement in centimetres per year, which is how slow subsidence is tracked."
+cite = [{ source = "un-spider-daotm-land-deformation-dinsar", quote = "This method uses two or more Synthetic Aperture Radar (SAR) images to generate differential interferograms that allow to measure the rate of ground deformation in cm/year" }]
+
+[[section.sentence]]
+text = "Large earthquakes deform the land at once and can trigger landslides and damage infrastructure."
+cite = [{ source = "un-spider-daotm-land-deformation-dinsar", quote = "Large earthquakes cause instantaneous land deformation and can strongly modify the physical environment, influencing the hydrological and hydrogeological circulation, trigger mass movements and cause a great damage in infrastructure." }]
+
+[[section.sentence]]
+text = "Ready-made interferograms exist: NASA JPL's ARIA project publishes standard Sentinel-1 InSAR products at 90 m pixel spacing."
+cite = [
+  { source = "nasa-earthdata-aria", quote = "ARIA-S1-GUNW products are a standardized interferometric SAR (InSAR) dataset produced at JPL, enabling rapid analysis of surface deformation using Sentinel-1 SAR data." },
+  { source = "nasa-earthdata-aria", quote = "They provide Climate and Forecast (CF)-compliant NetCDF files at 90-m pixel spacing" },
+]
+
+[[section.sentence]]
+text = "In India, NRSC carries out damage assessment after earthquakes such as Sikkim (2011) and Jammu and Kashmir (2005)."
+cite = [{ source = "nrsc-disaster-management-support", quote = "Damage assessment is carried out in case of the events like Sikkim earthquake (2011), J & K earth quake (2005)." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Only radar (SAR) works for InSAR, and because radar waves pass through most clouds and do not need daylight, movement can be tracked in bad weather and at night."
+cite = [{ source = "usgs-vhp-insar-deformation", quote = "Unlike visible or infrared light, radar waves penetrate most weather clouds and are equally effective in darkness. So with InSAR it is possible to track ground deformation even in bad weather and at night – two big advantages during a volcanic crisis." }]
+
+[[section.sentence]]
+text = "Wavelength matters: L-band radar (15 to 30 cm) is noted for geophysical monitoring and InSAR, and penetrates vegetation better than shorter bands."
+cite = [{ source = "nasa-earthdata-what-is-sar-2", quote = "L 1–2 GHz 30–15 cm Medium resolution SAR (geophysical monitoring, biomass and vegetation mapping, high penetration, interferometric SAR [InSAR])" }]
+
+[[section.sentence]]
+text = "At least two passes over the same place are needed, so how often the satellite repeats its orbit sets how often movement can be measured."
+cite = [{ source = "usgs-vhp-insar-deformation", quote = "Two or more passes are needed to create the InSAR images we use to examine changes in ground height." }]
+
+[[read_more]]
+source = "un-spider-daotm-land-deformation-dinsar"
+what = "UN-SPIDER's explainer on mapping land deformation and subsidence with differential InSAR."
+
+[[read_more]]
+source = "usgs-vhp-insar-deformation"
+what = "The USGS's plain description of how InSAR works and why it is used to watch volcanoes."
+
+[[read_more]]
+source = "nasa-earthdata-what-is-sar-2"
+what = "NASA Earthdata's introduction to radar: wavelength bands, polarisation and interferometry."
+
+[[read_more]]
+source = "nasa-earthdata-aria"
+what = "NASA JPL's ARIA project and its ready-made Sentinel-1 interferogram products."
+
+[[read_more]]
+source = "nasa-arset-disaster-assessment-sar-training"
+what = "A NASA ARSET training that walks through InSAR with Sentinel-1 products for a moving landslide."

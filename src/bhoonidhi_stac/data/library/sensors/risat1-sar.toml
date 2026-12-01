@@ -1,0 +1,120 @@
+id = "risat1-sar"
+title = "C-band SAR on RISAT-1"
+kind = "radar"
+collections = ["risat-1-sar-crs", "risat-1-sar-frs1", "risat-1-sar-frs2", "risat-1-sar-mrs"]
+not_found = ["No RISAT-1 source states the wavelength in centimetres; its frequency of 5.35 GHz corresponds to about 5.6 cm."]
+read_more = ["ursi-risat-1-sar-2014", "isro-risat-1", "nrsc-bhoonidhi-microwave-data-products-2022"]
+
+[summary]
+text = "RISAT-1 was ISRO's radar imaging satellite: its C-band synthetic aperture radar (5.35 GHz) imaged the ground by day and night in all weather from its launch in April 2012 until September 2016."
+cite = [
+  { source = "isro-risat-1", quote = "Radar Satellite-1 (RISAT-1) is a state of the art Microwave Remote Sensing Satellite carrying a Synthetic Aperture Radar (SAR) Payload operating in C-band (5.35 GHz)" },
+  { source = "ursi-risat-1-sar-2014", quote = "The first satellite, RISAT-1, carries a multi-mode Synthetic Aperture Radar (SAR) in C-band as the sole payload." },
+  { source = "nrsc-bhoonidhi-microwave-data-products-2022", quote = "RISAT-1 was launched in April 2012 and operational up to September 2016 with a" },
+  { source = "isro-risat-1", quote = "which enables imaging of the surface features during both day and night under all weather conditions." },
+]
+
+[instrument]
+name = "C-band Synthetic Aperture Radar (SAR) on RISAT-1 (Radar Imaging Satellite-1)"
+acronym = "SAR"
+operator = "ISRO"
+cite = [
+  { source = "isro-risat-1", quote = "Radar Satellite-1 (RISAT-1) is a state of the art Microwave Remote Sensing Satellite carrying a Synthetic Aperture Radar (SAR) Payload operating in C-band (5.35 GHz)" },
+  { source = "ursi-risat-1-sar-2014", quote = "The first satellite, RISAT-1, carries a multi-mode Synthetic Aperture Radar (SAR) in C-band as the sole payload." },
+  { source = "nrsc-bhoonidhi-microwave-data-products-2022", quote = "RISAT-1 was launched in April 2012 and operational up to September 2016 with a" },
+]
+
+[radar]
+frequency_band = "C"
+center_frequency_ghz = 5.35
+cite = [
+  { source = "ursi-risat-1-sar-2014", quote = "Frequency 5.350 GHz" },
+  { source = "isro-risat-1", quote = "C-band (5.35 GHz)" },
+]
+
+[[radar.mode]]
+name = "Fine Resolution Stripmap Mode-1 (FRS-1)"
+collections = ["risat-1-sar-frs1"]
+short = "FRS-1"
+resolution = "3 m azimuth x 2 m slant range"
+swath = "25 km"
+polarisation_note = "co- and cross-polarisation (single or dual); hybrid circular"
+incidence = "12 to 55 (payload range) degrees"
+cite = [
+  { source = "ursi-risat-1-sar-2014", quote = "FRS-1 3m(Azimuth)x2m (Range) resolution 25 Km swath,Min σ = -17 dB" },
+  { source = "ursi-risat-1-sar-2014", quote = "Incidence Angle Coverage 12° – 55°" },
+]
+
+[[radar.mode]]
+name = "Fine Resolution Stripmap Mode-2 (FRS-2)"
+collections = ["risat-1-sar-frs2"]
+short = "FRS-2"
+resolution = "3 m azimuth x 4 m range in hybrid polarimetry; 9 m azimuth x 4 m range in quad polarisation"
+swath = "25 km"
+polarisation_note = "quad (HH, HV, VH, VV); hybrid circular"
+incidence = "12 to 55 (payload range) degrees"
+cite = [
+  { source = "ursi-risat-1-sar-2014", quote = "FRS-2 3m(Azimuth)x4m (Range) 9m(Azimuth)x4m (Range) resolution, 25Km swath" },
+  { source = "ursi-risat-1-sar-2014", quote = "Quad polarization capability is incorporated in FRS-2." },
+]
+
+[[radar.mode]]
+name = "Medium Resolution ScanSAR Mode (MRS), 6 beams"
+collections = ["risat-1-sar-mrs"]
+short = "MRS"
+resolution = "25 m (21 to 23 m azimuth x 8 m range)"
+swath = "115 km"
+polarisation_note = "co- and cross-polarisation (single or dual); hybrid circular"
+incidence = "12 to 55 (payload range) degrees"
+cite = [
+  { source = "ursi-risat-1-sar-2014", quote = "Medium Resolution ScanSAR Mode (MRS): 25 m resolution, 115 km swath" },
+  { source = "ursi-risat-1-sar-2014", quote = "MRS 21-23 m (Azimuth)x8m (Range) resolution,115 Km swath, Min σ = -17 dB" },
+]
+
+[[radar.mode]]
+name = "Coarse Resolution ScanSAR Mode (CRS), 12 beams"
+collections = ["risat-1-sar-crs"]
+short = "CRS"
+resolution = "50 m (41 to 55 m azimuth x 8 m range)"
+swath = "223 km"
+polarisation_note = "co- and cross-polarisation (single or dual); hybrid circular"
+incidence = "12 to 55 (payload range) degrees"
+cite = [
+  { source = "ursi-risat-1-sar-2014", quote = "Coarse Resolution ScanSAR Mode (CRS): 50 m resolution, 223 km swath" },
+  { source = "ursi-risat-1-sar-2014", quote = "CRS 41-55 m (Azimuth)x8m (Range) resolution,223 Km swath, Min σ = -17 dB" },
+]
+
+[[swath]]
+text = "Swath, FRS-1 / FRS-2 / MRS / CRS: 25 / 25 / 115 / 223 km."
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "Swath 25/25/115/223 10" }]
+
+[revisit]
+text = "Repeat cycle: 25 days. 377 orbits in 25 days in the ScanSAR and MRS orbit."
+cite = [
+  { source = "isro-risat-1", quote = "Repetivity 25 days" },
+  { source = "nrsc-eos-04-handbook", quote = "repetivity cycle of 377 orbits in 25 days was chosen for RISAT-1" },
+]
+
+[orbit]
+text = "Orbit: Circular polar Sun-synchronous, inclination 97.552 degrees, about 536 km up. Equator crossing, local time: 6:00 am / 6:00 pm."
+cite = [
+  { source = "isro-risat-1", quote = "Orbit Altitude 536 km" },
+  { source = "isro-risat-1", quote = "Local Time of Equator Crossing 6:00 am / 6:00 pm" },
+  { source = "isro-risat-1", quote = "Orbit Inclination 97.552" },
+]
+
+[[use]]
+text = "agriculture, particularly paddy monitoring in the kharif season; management of natural disasters like flood and cyclone"
+cite = [{ source = "isro-risat-1", quote = "enable applications in agriculture, particularly paddy monitoring in kharif season and management of natural disasters like flood and cyclone." }]
+
+[[use]]
+text = "agriculture monitoring in the monsoon season and flood mapping for disaster management"
+cite = [{ source = "ursi-risat-1-sar-2014", quote = "(a) Agriculture monitoring, primarily during monsoon season and (b) Flood mapping, as part of national Disaster Management Programme." }]
+
+[[use]]
+text = "forest type, plantations and biomass, flood inundation zones, soil moisture and hydrology including snow cover and snow wetness"
+cite = [{ source = "ursc-irs-payload-at-glance", quote = "flood mapping to provide accurate flood inundation zones for early relief measures, soil moisture and Hydrology including snow cover and snow wetness, etc." }]
+
+[[product]]
+meaning = "No source names the single default product for this collection. Bhoonidhi lists RISAT-1 product levels as Level-0 raw signal, Level-1 (slant or ground range), Level-2 enhanced terrain corrected geo-referenced (UTM, WGS84), and polarimetric Level-1C and Level-3A."
+cite = [{ source = "nrsc-bhoonidhi-microwave-data-products-2022", quote = "Level-2 Enhanced Terrain corrected Geo" }]

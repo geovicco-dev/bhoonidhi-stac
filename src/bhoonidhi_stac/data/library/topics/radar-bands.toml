@@ -1,0 +1,137 @@
+id = "radar-bands"
+kind = "concept"
+title = "Radar bands: X, C, S and L"
+summary = "The radar bands, their frequencies and wavelengths, and what a longer wavelength sees through."
+related_keywords = ["radar"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Radar wavelengths are grouped into bands with letter names (X, C, S, L, P and others), a naming habit that dates from the Second World War."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "The different wavelengths of SAR are often referred to as bands, with letter designations such as X, C, L, and P." },
+  { source = "nrcan-radar-basics", quote = "The microwave region of the spectrum is quite large, relative to the visible and infrared, and there are several wavelength ranges or bands commonly used which given code letters during World War II, and remain to this day." },
+]
+
+[[section.sentence]]
+text = "Each band can be described by its frequency or by its wavelength; a higher frequency means a shorter wavelength."
+cite = [{ source = "nrcan-radar-basics", quote = "While we have characterized electromagnetic radiation in the visible and infrared portions of the spectrum primarily by wavelength, microwave portions of the spectrum are often referenced according to both wavelength and frequency." }]
+
+[[section.sentence]]
+text = "Wavelength matters because it decides how the signal interacts with the surface and how far it gets into vegetation, soil or ice: longer wavelengths go deeper."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "Wavelength is an important feature to consider when working with SAR, as it determines how the radar signal interacts with the surface and how far a signal can penetrate into a medium." },
+  { source = "nasa-sar-handbook-ch2", quote = "The radar signals penetrate deeper as sensor wavelength increases." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "X-band: 8 to 12 GHz, wavelength 3.8 to 2.4 cm."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "X | 8–12 GHz | 3.8–2.4 cm | High resolution SAR (urban monitoring,; ice and snow, little penetration into vegetation cover; fast coherence decay in vegetated areas)" }]
+
+[[section.sentence]]
+text = "C-band: 4 to 8 GHz, wavelength 7.5 to 3.8 cm. NASA calls it the SAR 'workhorse'."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "C | 4–8 GHz | 7.5–3.8 cm | SAR Workhorse (global mapping, change detection, monitoring of areas with low to moderate penetration, higher coherence); ice, ocean, maritime navigation" }]
+
+[[section.sentence]]
+text = "S-band: 2 to 4 GHz, wavelength 15 to 7.5 cm."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "S | 2–4 GHz | 15–7.5 cm | Increasing use for SAR-based Earth observation and agriculture monitoring (NISAR will carry an S-band channel; expends C-band applications to higher vegetation density)" }]
+
+[[section.sentence]]
+text = "L-band: 1 to 2 GHz, wavelength 30 to 15 cm."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "L | 1–2 GHz | 30–15 cm | Medium resolution SAR (geophysical monitoring, biomass and vegetation mapping, high penetration, interferometric SAR [InSAR])" }]
+
+[[section.sentence]]
+text = "P-band: 0.3 to 1 GHz, wavelength 100 to 30 cm, still experimental from space."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "P | 0.3–1 GHz | 100–30 cm | Biomass, vegetation mapping, and assessment. Experimental SAR band." }]
+
+[[section.sentence]]
+text = "The NASA SAR Handbook gives the same frequency ranges (Table 2.3), and ISRO's EOS-04 handbook gives the same radar allocations for L, C and X bands."
+cite = [
+  { source = "nasa-sar-handbook-ch2", quote = "C 4–8 GHz 7.5 – 3.8 cm SAR workhorse" },
+  { source = "nrsc-eos-04-handbook", quote = "Total bandwidth allocation for radar applications is 1-2 GHz for L-band, 4-8 GHz for C-band, 8-12 GHz for X-band and 12-18 GHz for Ku-band." },
+]
+
+[[section.sentence]]
+text = "In forests, a short X-band wave mostly bounces off leaves at the top of the canopy, while a longer L-band wave reaches branches and trunks."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "For example, an X-band radar, which operates at a wavelength of about 3 cm, has very little capability to penetrate into broadleaf forest and mostly interacts with leaves at the top of the tree canopy." }]
+
+[[section.sentence]]
+text = "C-band enters only the top layers of a forest canopy; it may reach the ground under sparse forest but not under dense rainforest."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "For example, a C-band signal penetrates only into the top layers of the canopy of a forest, and therefore will experience mostly roughness scattering mixed with a limited amount of volume scattering." },
+  { source = "nasa-sar-handbook-ch2", quote = "For example, while C-band SAR data may “see” the ground underneath sparse boreal forests, C-band signals will not be able to fully penetrate the denser and layered canopy structure of rainforests." },
+]
+
+[[section.sentence]]
+text = "In very dry ground such as desert sand, long wavelengths can see below the surface; an L-band radar found old river channels several metres under the Sahara."
+cite = [
+  { source = "nrcan-radar-target-interaction", quote = "For a given surface, longer wavelengths are able to penetrate further than shorter wavelengths." },
+  { source = "nrcan-radar-target-interaction", quote = "Because of the long wavelength and the extreme dryness of the sand, the radar was able to penetrate several metres below the desert surface to reveal the old river beds during ancient times when this area was not so dry." },
+]
+
+[[section.sentence]]
+text = "Wavelength also sets what counts as 'rough': the same surface looks rougher (brighter) to a short wavelength and smoother (darker) to a long one."
+cite = [{ source = "nrcan-radar-target-interaction", quote = "Thus, a given surface will appear rougher as the wavelength becomes shorter and smoother as the wavelength becomes longer." }]
+
+[[section.sentence]]
+text = "Sentinel-1 is a C-band radar at 5.405 GHz, about 5.55 cm wavelength."
+cite = [{ source = "sentiwiki-s1-mission", quote = "Centre frequency 5.405 GHz (corresponding to a wavelength of ~5.55 cm)" }]
+
+[[section.sentence]]
+text = "EOS-04 is a C-band radar at 5.4 GHz; RISAT-1 used 5.35 GHz."
+cite = [
+  { source = "nrsc-eos-04-handbook", quote = "The EOS-04 SAR operates in C-band at a frequency of 5.4 GHz." },
+  { source = "nrsc-eos-04-handbook", quote = "Initially, SAR payload of EOS-04 was configured in C-Band at a frequency of 5.35 GHz, similar to that of RISAT-1." },
+]
+
+[[section.sentence]]
+text = "NISAR carries two radars: ISRO's S-band radar at 3.2 GHz (about 9.4 cm) and NASA's L-band radar at about 1.26 GHz (about 24 cm)."
+cite = [
+  { source = "isro-nisar-data-product-format-v1-2-1", quote = "Frequency 3.2 GHz ± 37.5 MHz 1.2575 GHz ± 40 MHz" },
+  { source = "nasa-nisar-mission", quote = "L-band SAR (24 cm wavelength) and S-band SAR (9.4 cm wavelength)" },
+]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "C-band (Sentinel-1, RISAT-1, EOS-04) is a good general-purpose choice for mapping, change detection, ice, ocean and ship work, but it does not see far into dense forest."
+cite = [
+  { source = "nasa-earthdata-what-is-sar", quote = "C | 4–8 GHz | 7.5–3.8 cm | SAR Workhorse (global mapping, change detection, monitoring of areas with low to moderate penetration, higher coherence); ice, ocean, maritime navigation" },
+  { source = "nasa-sar-handbook-ch2", quote = "With moderate- to high-resolution capabilities and increased vegetation penetration, C-band data can be seen as a good compromise between X-band and the longer wavelength L-band sensor classes." },
+  { source = "nasa-sar-handbook-ch2", quote = "While C-band has improved canopy penetration capabilities, its signals will typically not penetrate all the way through a vegetation layer." },
+]
+
+[[section.sentence]]
+text = "S-band (NISAR's S-band radar, NovaSAR-1) sits between C and L and is used increasingly for agriculture, reaching into denser vegetation than C-band."
+cite = [{ source = "nasa-earthdata-what-is-sar", quote = "S | 2–4 GHz | 15–7.5 cm | Increasing use for SAR-based Earth observation and agriculture monitoring (NISAR will carry an S-band channel; expends C-band applications to higher vegetation density)" }]
+
+[[section.sentence]]
+text = "ISRO's EOS-04 handbook notes that C and X band suit ground mapping and coastal uses such as oil slick and ship detection."
+cite = [{ source = "nrsc-eos-04-handbook", quote = "For ground mapping and coastal applications like oil slick & ships detection, etc. C and X-band are preferred." }]
+
+[[read_more]]
+source = "nasa-earthdata-what-is-sar"
+what = "The band table (X, C, S, L, P) with frequencies, wavelengths and typical uses, and how wavelength affects penetration."
+
+[[read_more]]
+source = "nasa-sar-handbook-ch2"
+what = "Table 2.3 of the NASA SAR Handbook and a fuller discussion of penetration, roughness and band choice."
+
+[[read_more]]
+source = "nrcan-radar-basics"
+what = "The Canadian tutorial's list of radar bands and the missions that used them."
+
+[[read_more]]
+source = "nrcan-radar-target-interaction"
+what = "How wavelength changes roughness and penetration, with the Sahara example."
+
+[[read_more]]
+source = "nrsc-eos-04-handbook"
+what = "ISRO's reasons for choosing C-band for EOS-04, with band allocations and polarisation guidance."

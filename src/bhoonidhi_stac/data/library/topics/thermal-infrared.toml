@@ -1,0 +1,118 @@
+id = "thermal-infrared"
+kind = "concept"
+title = "Thermal infrared: measuring heat"
+summary = "What thermal sensors measure, why they work at night, and why their pixels are usually larger."
+related_keywords = ["thermal"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "A thermal infrared sensor does not measure reflected sunlight; it measures the heat that the ground, water and air give off themselves."
+cite = [{ source = "nrcan-electromagnetic-spectrum", quote = "The thermal IR region is quite different than the visible and reflected IR portions, as this energy is essentially the radiation that is emitted from the Earth's surface in the form of heat." }]
+
+[[section.sentence]]
+text = "From that emitted heat, thermal sensors measure the temperature of surfaces."
+cite = [{ source = "nrcan-thermal-imaging", quote = "Thermal sensors essentially measure the surface temperature and thermal properties of targets." }]
+
+[[section.sentence]]
+text = "Because the energy is given off rather than reflected, thermal images can be taken at night as well as by day."
+cite = [{ source = "nrcan-thermal-imaging", quote = "Thermal imagery can be acquired during the day or night (because the radiation is emitted not reflected) and is used for a variety of applications such as military reconnaissance, disaster management (forest fire mapping), and heat loss monitoring." }]
+
+[[section.sentence]]
+text = "Thermal pixels are usually larger than visible ones, because each detector must collect enough of the weak, long-wavelength energy to measure it reliably."
+cite = [
+  { source = "nrcan-thermal-imaging", quote = "Because energy decreases as the wavelength increases, thermal sensors generally have large IFOVs to ensure that enough energy reaches the detector in order to make a reliable measurement." },
+  { source = "nrcan-thermal-imaging", quote = "Therefore the spatial resolution of thermal sensors is usually fairly coarse, relative to the spatial resolution possible in the visible and reflected infrared." },
+]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "The first thing a thermal sensor gives is brightness temperature: the temperature the surface would have if it were a perfect emitter (emissivity of 1)."
+cite = [
+  { source = "nasa-earthdata-glossary", quote = "The apparent temperature of the surface assuming a surface emissivity of 1.0." },
+  { source = "nasa-earthdata-glossary", quote = "The brightness temperature is obtained by applying the inverse of the Planck function to the measured radiation." },
+]
+
+[[section.sentence]]
+text = "Real surfaces emit less than a perfect emitter, so turning brightness temperature into true surface temperature needs an estimate of the surface's emissivity and a correction for the atmosphere; Landsat's surface temperature product, for example, uses the ASTER emissivity database adjusted to each scene."
+cite = [
+  { source = "usgs-landsat-collection-2-surface-temperature", quote = "Since ASTER GED represents average emissivity for 2000-2008, the emissivity for any particular Landsat observation needs to be adjusted to the surface conditions at the time of Landsat overpass." },
+  { source = "usgs-landsat-collection-2-surface-temperature", quote = "Atmospheric auxiliary data used for processing a Collection 2 Level-1 product into surface temperature are described in the Landsat Atmospheric Auxiliary Data Format Control Book." },
+]
+
+[[section.sentence]]
+text = "Land surface temperature describes how warm or cold the ground surface is, which matters for the exchange of energy and water with the air."
+cite = [{ source = "nasa-earthdata-land-surface-temperature", quote = "Land surface temperature (LST) describes how warm or cold surfaces on Earth are and its related processes, such as the exchange of energy and water between the land surface and Earth's atmosphere." }]
+
+[[section.sentence]]
+text = "Landsat's surface temperature product is given in kelvin."
+cite = [{ source = "usgs-landsat-collection-2-surface-temperature", quote = "Landsat surface temperature measures the Earth’s surface temperature in Kelvin and is an important geophysical parameter in global energy balance studies and hydrologic modeling." }]
+
+[[section.sentence]]
+text = "Sea surface temperature is measured the same way over the ocean, for example by MODIS's infrared bands."
+cite = [{ source = "nasa-earthdata-sea-surface-temperature", quote = "For example, NASA's Moderate Resolution Imaging Spectroradiometer (MODIS) detects infrared signals from the ocean to keep track of sea surface temperature." }]
+
+[[section.sentence]]
+text = "Thermal sensing from space is limited to two atmospheric windows, about 3 to 5 and 8 to 14 micrometres."
+cite = [{ source = "nrcan-thermal-imaging", quote = "However, absorption by atmospheric gases normally restricts thermal sensing to two specific regions - 3 to 5 μm and 8 to 14 μm." }]
+
+[[section.sentence]]
+text = "As an example of coarser thermal pixels, Landsat 4 and 5 TM recorded visible and infrared bands at 30 metres but its thermal band at 120 metres, and Landsat 8's TIRS is built to about 100 metres."
+cite = [
+  { source = "nasa-science-landsat-spectral-bands-and-applications", quote = "Band 6 - Thermal Infrared (TIR) 10.40-12.50 120 (resampled to 30)" },
+  { source = "nasa-science-landsat-tirs", quote = "The actual instrument design achieves 100-meter (328-foot) resolution." },
+]
+
+[[section.sentence]]
+text = "Thermal detectors are cooled so that their own heat does not swamp the signal."
+cite = [{ source = "nrcan-thermal-imaging", quote = "The detectors are cooled to temperatures close to absolute zero in order to limit their own thermal emissions." }]
+
+[[section.sentence]]
+text = "On sun-synchronous satellites, thermal sensors can also image on the night-side (often ascending) pass, which optical sensors cannot use."
+cite = [{ source = "nrcan-satellite-characteristics-orbits-swaths", quote = "Active sensors which provide their own illumination or passive sensors that record emitted (e.g. thermal) radiation can also image the surface on ascending passes." }]
+
+[[section.sentence]]
+text = "Typical uses are land and sea surface temperature, fire detection, crop water stress and urban heat."
+cite = [
+  { source = "nasa-science-bird-eagle-eye-for-infrared", quote = "The long-wave infrared (LWIR, 7-12 micron) and mid-wave infrared (MWIR, 3-5 micron) constitute the thermal region of the electromagnetic spectrum, and are used to measure Earth’s land and sea surface temperature, as well as detect forest fires or other features that are warmer than their surroundings." },
+  { source = "usgs-landsat-collection-2-surface-temperature", quote = "Surface temperature data are also useful for monitoring crop and vegetation health, and extreme heat events such as natural disasters (e.g., volcanic eruptions, wildfires), and urban heat island effects." },
+]
+
+[[section.sentence]]
+text = "Thermal infrared sensors are passive and cannot see through dense cloud."
+cite = [{ source = "nasa-earthdata-passive-instruments", quote = "Most passive sensors cannot penetrate dense cloud cover and thus have limitations observing areas where dense cloud cover is frequent." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "Use a thermal infrared imager or radiometer when you need surface temperature, including at night; use a passive microwave radiometer or radar when cloud is the problem."
+cite = [
+  { source = "nrcan-thermal-imaging", quote = "Thermal sensors essentially measure the surface temperature and thermal properties of targets." },
+  { source = "nrcan-microwave-remote-sensing", quote = "As with passive microwave sensing, a major advantage of radar is the capability of the radiation to penetrate through cloud cover and most weather conditions." },
+]
+
+[[read_more]]
+source = "nrcan-thermal-imaging"
+what = "How thermal imagers work, the 3-5 and 8-14 micrometre windows, night imaging and why thermal pixels are coarse."
+
+[[read_more]]
+source = "usgs-landsat-collection-2-surface-temperature"
+what = "How Landsat Collection 2 surface temperature is made, its units (kelvin), scale factor and known gaps."
+
+[[read_more]]
+source = "nasa-earthdata-land-surface-temperature"
+what = "NASA's topic page on land surface temperature, with links to datasets and tutorials."
+
+[[read_more]]
+source = "nasa-science-landsat-tirs"
+what = "Landsat 8's Thermal Infrared Sensor: its bands, design and 100-metre resolution."
+
+[[read_more]]
+source = "nasa-earthdata-glossary"
+what = "NASA's glossary definition of brightness temperature and related terms."

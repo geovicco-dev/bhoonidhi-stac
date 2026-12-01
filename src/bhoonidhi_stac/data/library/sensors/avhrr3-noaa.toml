@@ -1,0 +1,173 @@
+id = "avhrr3-noaa"
+title = "AVHRR/3 on NOAA-16 to NOAA-19"
+kind = "optical and thermal"
+collections = ["noaa-16-avhrr", "noaa-17-avhrr", "noaa-18-avhrr", "noaa-19-avhrr"]
+not_found = ["No NOAA source gives a repeat cycle for NOAA-16 to NOAA-19.", "NOAA gives no swath in km; NRSC gives about 2,700 km and EUMETSAT's scan geometry about 2,894 km."]
+read_more = ["noaa-klm-users-guide-section-3", "noaa-klm-users-guide-section-1", "noaa-klm-users-guide-appendix-d"]
+
+[summary]
+text = "AVHRR/3 is a six-channel scanning radiometer on NOAA's polar orbiting weather satellites, with three solar channels in the visible and near infrared and three thermal infrared channels."
+cite = [
+  { source = "noaa-klm-users-guide-section-3", quote = "This section describes the six channel Advanced Very High Resolution Radiometer (AVHRR/3) developed by ITT-A/CD." },
+  { source = "noaa-klm-users-guide-section-1", quote = "NOAA-L (NOAA-16): September 21, 2000 NOAA-M (NOAA-17): June 24, 2002 (mid morning orbit) NOAA-N (NOAA-18): May 20, 2005 NOAA-N’(NOAA-19): Feb 6, 2009" },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "NOAA-17 (M) Launch date: June 24, 2002 Operational dates: October 15, 2002 - present Morning orbit: 2200 LST ascending node, 1000 LST descending node AVHRR instrument: 6 channels (AVHRR/3)" },
+  { source = "noaa-nesdis-poes-decommission", quote = "In August 2025, NOAA decommissioned the last two POES satellites: NOAA-15 on August 19, 2025, and NOAA-19 on August 13, 2025. This follows the recent emergency passivation of NOAA-18 on June 6, 2025, after the satellite lost functionality of its transmitter in late May." },
+  { source = "noaa-klm-users-guide-section-3", quote = "The AVHRR/3 is a six channel scanning radiometer providing three solar channels in the visible- near infrared region and three thermal infrared channels." },
+  { source = "noaa-klm-users-guide-section-1", quote = "Data from channels 3B, 4 and 5 are used to determine the radiative energy from the temperature of the land, water, and sea surface as well as the clouds above them." },
+  { source = "noaa-klm-users-guide-section-3", quote = "Channels 3A and 3B cannot operate simultaneously." },
+]
+
+[instrument]
+name = "Advanced Very High Resolution Radiometer/3"
+acronym = "AVHRR/3"
+operator = "NOAA"
+cite = [
+  { source = "noaa-klm-users-guide-section-3", quote = "This section describes the six channel Advanced Very High Resolution Radiometer (AVHRR/3) developed by ITT-A/CD." },
+  { source = "noaa-klm-users-guide-section-1", quote = "NOAA-L (NOAA-16): September 21, 2000 NOAA-M (NOAA-17): June 24, 2002 (mid morning orbit) NOAA-N (NOAA-18): May 20, 2005 NOAA-N’(NOAA-19): Feb 6, 2009" },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "NOAA-17 (M) Launch date: June 24, 2002 Operational dates: October 15, 2002 - present Morning orbit: 2200 LST ascending node, 1000 LST descending node AVHRR instrument: 6 channels (AVHRR/3)" },
+  { source = "noaa-nesdis-poes-decommission", quote = "In August 2025, NOAA decommissioned the last two POES satellites: NOAA-15 on August 19, 2025, and NOAA-19 on August 13, 2025. This follows the recent emergency passivation of NOAA-18 on June 6, 2025, after the satellite lost functionality of its transmitter in late May." },
+]
+
+[[band]]
+name = "Channel 1"
+min_um = 0.58
+max_um = 0.68
+resolution_m = 1100
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "1 (Visible) 0.580 - 0.68 1.1 9:1 at 0.5% Albedo" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Spectral Range 0.58-0.68 .725-1.0 1.58-1.64 3.55-3.93 10.3-11.3 11.5-12.5" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Resolution (km) 1.09 1.09 1.09 1.09 1.09 1.09" },
+]
+
+[[band]]
+name = "Channel 2"
+min_um = 0.725
+max_um = 1.0
+resolution_m = 1100
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "2 (Near IR) 0.725 - 1.00 1.1 9:1 at 0.5% Albedo" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Spectral Range 0.58-0.68 .725-1.0 1.58-1.64 3.55-3.93 10.3-11.3 11.5-12.5" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Resolution (km) 1.09 1.09 1.09 1.09 1.09 1.09" },
+]
+
+[[band]]
+name = "Channel 3A"
+min_um = 1.58
+max_um = 1.64
+resolution_m = 1100
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "3A (Near IR) 1.580 - 1.64 1.1 20:1 at 0.5% Albedo" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Spectral Range 0.58-0.68 .725-1.0 1.58-1.64 3.55-3.93 10.3-11.3 11.5-12.5" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Resolution (km) 1.09 1.09 1.09 1.09 1.09 1.09" },
+]
+
+[[band]]
+name = "Channel 3B"
+min_um = 3.55
+max_um = 3.93
+resolution_m = 1100
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "3B (IR-Window) 3.550 - 3.93 1.1 0.12 K at 300 K" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Spectral Range 0.58-0.68 .725-1.0 1.58-1.64 3.55-3.93 10.3-11.3 11.5-12.5" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Resolution (km) 1.09 1.09 1.09 1.09 1.09 1.09" },
+]
+
+[[band]]
+name = "Channel 4"
+min_um = 10.3
+max_um = 11.3
+resolution_m = 1100
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "4 (IR-Window) 10.300 - 11.3 1.1 0.12 K at 300 K" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Spectral Range 0.58-0.68 .725-1.0 1.58-1.64 3.55-3.93 10.3-11.3 11.5-12.5" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Resolution (km) 1.09 1.09 1.09 1.09 1.09 1.09" },
+]
+
+[[band]]
+name = "Channel 5"
+min_um = 11.5
+max_um = 12.5
+resolution_m = 1100
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "5 (IR-Window) 11.500 - 12.5 1.1 0.12 K at 300 K" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Spectral Range 0.58-0.68 .725-1.0 1.58-1.64 3.55-3.93 10.3-11.3 11.5-12.5" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Resolution (km) 1.09 1.09 1.09 1.09 1.09 1.09" },
+]
+
+[[swath]]
+text = "Swath, AVHRR/3 on NOAA-19 (NRSC figure): 2700 km."
+cite = [{ source = "nrsc-bhoonidhi-noaa19-avhrr-l1c-spec", quote = "It offers a spatial resolution of approximately 1.1 km at nadir and conducts earth observations twice daily, covering a swath of ~2,700 km (14 orbits/day) using a rotating mirror scan mechanism." }]
+
+[[swath]]
+text = "Swath, AVHRR/3 (CEOS database, secondary): 3000 km."
+cite = [{ source = "ceos-database-avhrr-3", quote = "\"swath_width_description\":\"3000 km approx" }]
+
+[revisit]
+text = "Revisit: twice daily. About 14 orbits a day."
+cite = [{ source = "nrsc-bhoonidhi-noaa19-avhrr-l1c-spec", quote = "conducts earth observations twice daily, covering a swath of ~2,700 km (14 orbits/day)" }]
+
+[orbit]
+text = "Orbit: sun-synchronous, altitude in km: 833 +/- 19 or 870 +/- 19. Equator crossing, local time: NOAA-16 14:00 ascending / 02:00 descending (afternoon); NOAA-17 22:00 ascending / 10:00 descending (mid-morning); NOAA-18 14:00 ascending / 02:00 descending (afternoon); NOAA-19 14:00 ascending / 02:00 descending (afternoon)."
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "Orbit Sun-synchronous, 833 ± 19 km or 870 ± 19 km" },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "NOAA-16 (L) Launch date: September 21, 2000 Operational dates: March 20, 2001 - present" },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "Afternoon orbit: 1400 LST ascending node, 0200 LST descending node" },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "Morning orbit: 2200 LST ascending node, 1000 LST descending node" },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "Launch date: May 20, 2005 Operational dates: August 30, 2005 - present Afternoon orbit: 1400 LST ascending node, 0200 LST descending node" },
+  { source = "noaa-klm-users-guide-appendix-d", quote = "NOAA-19 (P) Launch date February 6, 2009 Operational dates: XXXXX YY, 2009 - present Afternoon orbit: 1400 LST ascending node, 0200 LST descending node" },
+  { source = "noaa-viirs-sdr-users-guide-v1-3", quote = "The NOAA satellite orbits are not tightly controlled, which led to the orbital drift and related problems over the mission life." },
+]
+
+[[use]]
+text = "vegetation, clouds, lakes, shorelines, snow, aerosols and ice (channels 1, 2, 3A)"
+cite = [{ source = "noaa-klm-users-guide-section-1", quote = "These data provide means to observe vegetation, clouds, lakes, shorelines, snow, aerosols and ice." }]
+
+[[use]]
+text = "land, water and sea surface temperature and cloud temperature (channels 3B, 4, 5)"
+cite = [{ source = "noaa-klm-users-guide-section-1", quote = "Data from channels 3B, 4 and 5 are used to determine the radiative energy from the temperature of the land, water, and sea surface as well as the clouds above them." }]
+
+[[use]]
+text = "snow and ice discrimination (channel 3A at 1.6 um)"
+cite = [{ source = "noaa-klm-users-guide-section-1", quote = "adds a sixth channel, called 3A, at 1.6 microns for improved snow and ice discrimination." }]
+
+[[use]]
+text = "fire detection (channel 3B)"
+cite = [{ source = "nrsc-bhoonidhi-noaa19-avhrr-l1c-spec", quote = "However for NOAA-18 and NOAA-19, channel 3B is used continuously because of its fire detection capabilities." }]
+
+[[use]]
+text = "in India: NDVI and LST for agricultural drought monitoring (NADAMS) and SST for Potential Fishing Zones"
+cite = [{ source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "National Agricultural Drought Assessment and Monitoring System (NADAMS) - NDVI & LST" }]
+
+[[product]]
+collections = ["noaa-16-avhrr", "noaa-17-avhrr", "noaa-18-avhrr"]
+meaning = "NRSC says its AVHRR products are Level 1B and that the NOAA-series data are open data supplied on order. In NOAA's KLM definition, Level 1b holds the raw 10-bit counts with calibration coefficients (and Earth location) appended for ground conversion to radiance and brightness temperature."
+cite = [
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "AVHRR - Level1B products" },
+  { source = "nrsc-ceos-wgiss57-avhrr-bhoonidhi", quote = "The AVHRR data of NOAA series is available as open data on order." },
+  { source = "noaa-klm-users-guide-section-3", quote = "The calibration coefficients in terms of gain and offset are calculated, appended to the raw data and used for further processing on ground (i.e. radiance, brightness temperature, etc)." },
+]
+
+[[product]]
+product = "L1C"
+collections = ["noaa-19-avhrr"]
+meaning = "NRSC Level-1C: each HRPT pass received at Shadnagar is radiometrically calibrated and geo-tagged into one HDF5 file in geographic latitude/longitude (WGS-84) at 1.1 km, with top-of-atmosphere reflectance for channels 1, 2 (and 3A) and brightness temperature for channels 3B, 4 and 5 stored as scaled short integers, plus sun-sensor geometry, quality flags, a JPEG quick-look and a .meta file."
+cite = [
+  { source = "nrsc-bhoonidhi-noaa19-avhrr-l1c-spec", quote = "The final Level 1C (L1C) product is delivered in HDF format, containing location(lat/long) information, band information, top-of-atmosphere (TOA) reflectance for visible, SWIR bands , brightness temperatures (BT) for Bands 3B,4 and 5." },
+  { source = "nrsc-bhoonidhi-noaa19-avhrr-l1c-spec", quote = "Projection Geographic Coordinates (Latitude/Longitude) Datum WGS-84" },
+  { source = "nrsc-bhoonidhi-noaa19-avhrr-l1c-spec", quote = "Data Type Short Integer ( to be converted to TOA-Reflectance and BT by applying scale factors)" },
+]
+
+[[note]]
+text = "Sources differ on resolution at nadir: 1.1 km (NOAA NESDIS / NCEI); 1.09 km (NOAA NESDIS / NCEI)."
+cite = [
+  { source = "noaa-klm-users-guide-section-1", quote = "1 (Visible) 0.580 - 0.68 1.1 9:1 at 0.5% Albedo" },
+  { source = "noaa-klm-users-guide-section-3", quote = "Resolution (km) 1.09 1.09 1.09 1.09 1.09 1.09" },
+]
+
+[[note]]
+text = "Sources differ on swath: ~2,700 km (NRSC/ISRO); 3000 km (CEOS, secondary) (CEOS); about 2 x 1447 km = about 2894 km (EUMETSAT, for AVHRR/3 at 833 km) (EUMETSAT)."
+cite = [
+  { source = "nrsc-bhoonidhi-noaa19-avhrr-l1c-spec", quote = "covering a swath of ~2,700 km (14 orbits/day)" },
+  { source = "ceos-database-avhrr-3", quote = "\"swath_width_description\":\"3000 km approx" },
+  { source = "eumetsat-avhrr-factsheet", quote = "There are 2048 Earth views per scan and per channel for a swath width of about ±1447 km (sampling time of 0.025 ms)." },
+]

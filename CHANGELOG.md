@@ -24,6 +24,9 @@
 - `recheck_product` takes `before_week`, which leaves out the week holding
   that date and every later week, so a caller can skip a week whose
   availability it recorded a moment ago.
+- A reference library at `/library`, built on 327 sources. It has a fact sheet for each of the 29 sensor families, which together cover all 79 collections; 16 pages on remote sensing concepts such as the spectrum, resolution, processing levels and radar basics; 14 pages on uses such as floods, agriculture, fires and ground deformation; 5 guides to the STAC API, the explorer, the MCP server, `bhd` and how Bhoonidhi data is obtained; and a page on data the archive does not hold, with where to find it. Every fact quotes its source. `GET /library` lists the pages, `GET /library/{id}` and `GET /library/sensors/{id}` return one with its sources, and the responses may be cached for an hour. [docs/library.md](docs/library.md) explains how the library is checked and how to add to it.
+- Each collection record carries its sensor's facts from the library: a sentence on the sensor at the end of the description, keywords for what it sees (optical, radar, thermal and the like), the bands of optical and thermal sensors in the eo extension's fields, the frequency band and imaging mode of radars in the sar extension's fields, `bhoonidhi:sensing`, `bhoonidhi:product_levels` with what each of the collection's product levels means, `bhoonidhi:uses`, and links to the fact sheet and the documents it quotes.
+- `scripts/check_library_sources.py` checks the library against its sources. `links` opens every source's address and fails when one does not load; `quotes` takes the folder of saved copies, confirms each copy's checksum and finds every quote in it.
 
 ## [0.2.0] - 2026-11-27
 

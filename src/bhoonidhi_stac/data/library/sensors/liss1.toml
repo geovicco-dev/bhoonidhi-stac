@@ -1,0 +1,107 @@
+id = "liss1"
+title = "LISS-I on IRS-1A and IRS-1B"
+kind = "optical"
+collections = ["irs-1a-liss1", "irs-1b-liss1"]
+not_found = ["Only a peer-reviewed Current Science table by ISRO and NRSA authors gives the 7-bit quantisation; no operator document states it.", "No NRSC document says what the single default product of the IRS-1B LISS-I collection is."]
+read_more = ["nrsc-irs-1a-handbook", "isro-irs-1a", "nrsc-irs-1b-handbook"]
+
+[summary]
+text = "LISS-I was one of the two cameras on IRS-1A and IRS-1B, with a resolution of about 73 m (72.5 m); LISS-II was the finer one."
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "It had two types of cameras known as Linear Self Scanning Sensors (LISS-I and LISS-II)." },
+  { source = "isro-irs-1a", quote = "IRS-1A carries two cameras, LISS-I and LISS-II with resolutions of 73 metres and 36.25 metres respectively with a swath width of about 140 km during each pass over the country." },
+  { source = "isro-irs-1a", quote = "Owner: ISRO" },
+  { source = "nrsc-irs-1b-handbook", quote = "Payload Three solid state Push Broom Cameras LISS-1(72.5 metre resolution), LISS- 2A and LISS-2B (36.25 metre resolution)" },
+  { source = "nrsc-irs-1a-handbook", quote = "Both LISS-I and LISS-II operated in four spectral bands covering visible and near infrared region." },
+  { source = "nrsc-irs-1a-handbook", quote = "It uses linear array detectors (CCD) like SPOT." },
+]
+
+[instrument]
+name = "Linear Imaging Self Scanning Sensor I (LISS-I)"
+acronym = "LISS-I"
+operator = "ISRO"
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "It had two types of cameras known as Linear Self Scanning Sensors (LISS-I and LISS-II)." },
+  { source = "isro-irs-1a", quote = "IRS-1A carries two cameras, LISS-I and LISS-II with resolutions of 73 metres and 36.25 metres respectively with a swath width of about 140 km during each pass over the country." },
+  { source = "isro-irs-1a", quote = "Owner: ISRO" },
+  { source = "nrsc-irs-1b-handbook", quote = "Payload Three solid state Push Broom Cameras LISS-1(72.5 metre resolution), LISS- 2A and LISS-2B (36.25 metre resolution)" },
+]
+
+[[band]]
+name = "B1"
+min_um = 0.45
+max_um = 0.52
+resolution_m = 72.5
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "Spectral Bands 0.45-0.52 microns(B1)" },
+  { source = "nrsc-irs-1b-handbook", quote = "Resolution 72.5" },
+]
+
+[[band]]
+name = "B2"
+min_um = 0.52
+max_um = 0.59
+resolution_m = 72.5
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "0.52-0.59 microns(B2)" }]
+
+[[band]]
+name = "B3"
+min_um = 0.62
+max_um = 0.68
+resolution_m = 72.5
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "0.62-0.68 microns(B3)" }]
+
+[[band]]
+name = "B4"
+min_um = 0.77
+max_um = 0.86
+resolution_m = 72.5
+cite = [{ source = "nrsc-irs-1a-handbook", quote = "0.77-0.86 microns(B4)" }]
+
+[[swath]]
+text = "Swath, LISS-I: 148 km."
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "LISS- I had a spatial resolution of 72.5m with a swath of 148 km on ground." },
+  { source = "nrsc-irs-1b-handbook", quote = "Swath 148 Km" },
+]
+
+[revisit]
+text = "Repeat cycle: 22 days. Revisit: 22 days. 22-day repeat cycle of 307 orbits; no off-nadir pointing, so revisit equals the repeat cycle."
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "The 22 day repetivity ensured repeated collection of data of the same geographical area at the same local time." },
+  { source = "isro-irs-1b", quote = "22 days" },
+]
+
+[orbit]
+text = "Orbit: sun-synchronous near-polar, about 904 km up. Equator crossing, local time: 10:30 descending node (the IRS-1A handbook text also gives 9:40 AM)."
+cite = [
+  { source = "nrsc-irs-1a-handbook", quote = "It operated in sun-synchronous near polar orbit at an inclination of 99 degrees at an altitude of 904 km." },
+  { source = "nrsc-irs-1a-handbook", quote = "Local Time 10.30 a.m. (descending node)" },
+  { source = "isro-irs-1a", quote = "10.30 a.m. (descending node)" },
+  { source = "nrsc-irs-1a-handbook", quote = "The equatorial crossing time for IRS-1A in the descending node was 9:40 AM." },
+]
+
+[[use]]
+text = "forestry, drought, urban, agriculture and land resources applications"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "This data has been extensively used by the remote sensing user community for forestry, drought, urban, agriculture and land resources applications." }]
+
+[[use]]
+text = "time series analysis such as change detection and land and water resource monitoring, alongside newer satellite data"
+cite = [{ source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "With the advent of many contemporary global satellites today, legacy data can be used along with these latest satellite data sets for various operational time series analysis and projects like change detection, land and water resource monitoring etc." }]
+
+[[product]]
+product = "L2"
+collections = ["irs-1a-liss1"]
+meaning = "Most likely NRSC processing Level-2, a standard product with radiometric and geometric correction; NRSC defines Level-2 this way in its ResourceSat handbooks, and the IRS-1A handbook says only standard corrected products are supplied, but no NRSC document found defines the token 'L2' for IRS-1A itself."
+cite = [
+  { source = "nrsc-resourcesat-2-handbook", quote = "LEVEL-2 Radiometric and Geometric correction (STANDARD)" },
+  { source = "nrsc-irs-1a-handbook", quote = "Only standard corrected products are supplied." },
+]
+
+[[product]]
+collections = ["irs-1b-liss1"]
+meaning = "NRSC now offers legacy LISS-I data as ortho-corrected GeoTIFF products in top-of-atmosphere radiance (UTM, WGS-84, 72 m, 4 bands); no source says which product the Bhoonidhi default for this collection is."
+cite = [
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Ortho rectified products from legacy missions with enhanced radiometry in Geotiff format are now available from NRSC in an operational manner for L1/L2/L3/WIF sensors." },
+  { source = "nrsc-uim2024-ortho-products-legacy-missions", quote = "Radiometric Correction : Top of Atmosphere (TOA) Radiance" },
+]

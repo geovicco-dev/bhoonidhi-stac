@@ -1,0 +1,128 @@
+# The parts of the spectrum each band is placed in, and the STAC band names.
+#
+# region: the part of the spectrum holding a band's centre gives the
+# collection a search word ("visible", "near infrared", "thermal infrared").
+# common_name: the STAC eo extension's common band names with their ranges;
+# a band takes the first name whose range holds its centre. "pan" is given
+# only to a band its fact sheet marks panchromatic. Sources draw the infrared
+# boundaries differently; these are the ones cited, and a band whose centre
+# falls between two regions (about 5 to 8 µm) gets no region word.
+
+[[region]]
+name = "visible"
+min_um = 0.4
+max_um = 0.7
+cite = [
+  { source = "nrcan-electromagnetic-spectrum", quote = "The visible wavelengths cover a range from approximately 0.4 to 0.7 µm." },
+  { source = "nasa-earth-observatory-remote-sensing", quote = "The visible region occupies the range between 0.4 and 0.7 µm, or its equivalents of 400 to 700 nm." },
+]
+
+[[region]]
+name = "near infrared"
+min_um = 0.7
+max_um = 1.1
+cite = [{ source = "nasa-earth-observatory-measuring-vegetation", quote = "The cell structure of the leaves, on the other hand, strongly reflects near-infrared light (from 0.7 to 1.1 µm)." }]
+
+# The reflected infrared beyond the near infrared.
+[[region]]
+name = "shortwave infrared"
+min_um = 1.1
+max_um = 3.0
+cite = [
+  { source = "nrcan-electromagnetic-spectrum", quote = "The reflected IR covers wavelengths from approximately 0.7 µm to 3.0 µm." },
+  { source = "nasa-science-landsat-spectral-bands-and-applications", quote = "Band 5 - Shortwave Infrared (SWIR) 1.55-1.75 30" },
+  { source = "nasa-science-landsat-spectral-bands-and-applications", quote = "Band 7 - Shortwave Infrared (SWIR) 2 2.08-2.35 30" },
+]
+
+[[region]]
+name = "mid-wave infrared"
+min_um = 3.0
+max_um = 5.0
+cite = [
+  { source = "nrcan-thermal-imaging", quote = "However, absorption by atmospheric gases normally restricts thermal sensing to two specific regions - 3 to 5 μm and 8 to 14 μm." },
+  { source = "nasa-science-bird-eagle-eye-for-infrared", quote = "The long-wave infrared (LWIR, 7-12 micron) and mid-wave infrared (MWIR, 3-5 micron) constitute the thermal region of the electromagnetic spectrum" },
+]
+
+[[region]]
+name = "thermal infrared"
+min_um = 8.0
+max_um = 15.0
+cite = [{ source = "nasa-science-ems-infrared-waves", quote = "The region from 8 to 15 microns (µm) is referred to by Earth scientists as thermal infrared since these wavelengths are best for studying the longwave thermal energy radiating from our planet." }]
+
+[[common_name]]
+name = "coastal"
+min_um = 0.40
+max_um = 0.45
+cite = [{ source = "stac-eo-extension", quote = "coastal     | 0.40 - 0.45" }]
+
+[[common_name]]
+name = "blue"
+min_um = 0.45
+max_um = 0.50
+cite = [{ source = "stac-eo-extension", quote = "blue        | 0.45 - 0.50" }]
+
+[[common_name]]
+name = "green"
+min_um = 0.50
+max_um = 0.60
+cite = [{ source = "stac-eo-extension", quote = "green       | 0.50 - 0.60" }]
+
+[[common_name]]
+name = "yellow"
+min_um = 0.58
+max_um = 0.62
+cite = [{ source = "stac-eo-extension", quote = "yellow      | 0.58 - 0.62" }]
+
+[[common_name]]
+name = "red"
+min_um = 0.60
+max_um = 0.70
+cite = [{ source = "stac-eo-extension", quote = "red         | 0.60 - 0.70" }]
+
+[[common_name]]
+name = "pan"
+min_um = 0.50
+max_um = 0.70
+cite = [{ source = "stac-eo-extension", quote = "pan         | 0.50 - 0.70" }]
+
+[[common_name]]
+name = "rededge"
+min_um = 0.70
+max_um = 0.79
+cite = [{ source = "stac-eo-extension", quote = "rededge     | 0.70 - 0.79" }]
+
+[[common_name]]
+name = "nir"
+min_um = 0.75
+max_um = 1.00
+cite = [{ source = "stac-eo-extension", quote = "nir         | 0.75 - 1.00" }]
+
+[[common_name]]
+name = "cirrus"
+min_um = 1.35
+max_um = 1.40
+cite = [{ source = "stac-eo-extension", quote = "cirrus      | 1.35 - 1.40" }]
+
+[[common_name]]
+name = "swir16"
+min_um = 1.55
+max_um = 1.75
+cite = [{ source = "stac-eo-extension", quote = "swir16      | 1.55 - 1.75" }]
+
+[[common_name]]
+name = "swir22"
+min_um = 2.10
+max_um = 2.30
+cite = [{ source = "stac-eo-extension", quote = "swir22      | 2.10 - 2.30" }]
+
+[[common_name]]
+name = "lwir11"
+min_um = 10.5
+max_um = 11.5
+cite = [{ source = "stac-eo-extension", quote = "lwir11      | 10.5 - 11.5" }]
+
+[[common_name]]
+name = "lwir12"
+min_um = 11.5
+max_um = 12.5
+cite = [{ source = "stac-eo-extension", quote = "lwir12      | 11.5 - 12.5" }]

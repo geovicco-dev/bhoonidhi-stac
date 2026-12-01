@@ -1,0 +1,82 @@
+id = "pan-cartosat3"
+title = "Panchromatic camera on CartoSat-3"
+kind = "optical"
+collections = ["cartosat-3-pan-spot"]
+not_found = ["No primary source gives a revisit time in days."]
+read_more = ["nrsc-cartosat-3-brochure-2021", "isro-cartosat-3", "nrsc-cartosat-3-sample-specs"]
+
+[summary]
+text = "CartoSat-3 is ISRO's third generation agile satellite for high resolution imaging; its panchromatic camera gives 0.28 m images over a swath of about 17 km."
+cite = [
+  { source = "isro-cartosat-3", quote = "Cartosat-3 satellite is a third generation agile advanced satellite having high resolution imaging capability." },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Cartosat-3 provides Panchromatic imagery with a resolution of 0.28m and Multispectral imagery in four spectral bands with a spatial resolution 1.12 m, with a nominal swath of ~17 Km." },
+  { source = "isro-cartosat-3", quote = "Owner: ISRO" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Spectral Bandwidth 0.45 - 0.9" },
+]
+
+[instrument]
+name = "Panchromatic (PAN) camera"
+acronym = "PAN"
+operator = "ISRO"
+cite = [
+  { source = "isro-cartosat-3", quote = "Cartosat-3 satellite is a third generation agile advanced satellite having high resolution imaging capability." },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Cartosat-3 provides Panchromatic imagery with a resolution of 0.28m and Multispectral imagery in four spectral bands with a spatial resolution 1.12 m, with a nominal swath of ~17 Km." },
+  { source = "isro-cartosat-3", quote = "Owner: ISRO" },
+]
+
+[[band]]
+name = "PAN"
+min_um = 0.45
+max_um = 0.9
+panchromatic = true
+resolution_m = 0.28
+cite = [
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Spectral Bandwidth 0.45 - 0.9" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Ground Sampling 0.28 m 1.12 m" },
+  { source = "nrsc-cartosat-3-sample-specs", quote = "Resolution: 0.28 mtrs" },
+]
+
+[[swath]]
+text = "Swath, PAN nominal: 17 km."
+cite = [
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Swath ~17 Km ~17 Km" },
+  { source = "nrsc-cartosat-3-sample-specs", quote = "Swath: 17 X 17 km" },
+]
+
+[[swath]]
+text = "Swath, PAN (CEOS, secondary): 16 km."
+cite = [{ source = "ceos-instrument-917", quote = "16 km" }]
+
+[revisit]
+text = "Agile satellite steerable up to 45 degrees along track and 26 degrees across track; no primary source found gives a revisit in days."
+cite = [{ source = "nrsc-cartosat-3-brochure-2021", quote = "The satellite is capable of steering up to +45° and +26 ° along and across the track respectively." }]
+
+[orbit]
+text = "Orbit: polar sun-synchronous, about 505 km up. Equator crossing, local time: 09:30."
+cite = [
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Orbit Height (Km) 505 Km" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Local Time of Equator Crossing 9:30 am" },
+  { source = "isro-pslv-c47-cartosat-3-launch-kit", quote = "Mean Altitude - 509 km" },
+  { source = "nrsc-cartosat-3-brochure-2021", quote = "Orbit Type Polar, Sun Synchronous (SSO)" },
+  { source = "isro-mission-pslv-c47", quote = "About 17 minutes and 38 seconds after lift-off, Cartosat-3 was injected into an orbit of 509 km at an inclination of 97.5 degree to the equator." },
+]
+
+[[use]]
+text = "large scale urban planning, rural resource and infrastructure development, coastal land use and land cover"
+cite = [{ source = "isro-cartosat-3", quote = "Cartosat-3 will address the increased user’s demands for large scale urban planning, rural resource and infrastructure development, coastal land use and land cover etc." }]
+
+[[use]]
+text = "cartographic applications at cadastral level, precision farming, crop insurance, taxation, disasters at micro level, utility mapping and GIS"
+cite = [{ source = "nrsc-cartosat-3-brochure-2021", quote = "Cartosat-3 data will meet the increasing user demands for cartographic applications at cadastral level, Precision farming, crop insurance, taxation, disasters at micro level, urban and rural resource management, coastal land use and regulation, utility mapping and GIS applications." }]
+
+[[use]]
+text = "small area of interest or point of interest studies (sub-swath products)"
+cite = [{ source = "nrsc-uim2024-cartosat-3-products", quote = "Suitable for small AOI or Point of Interest based studies" }]
+
+[[product]]
+meaning = "NRSC lists PAN 0.28 m ortho-rectified and geo ortho kit products as the operational Cartosat-3 products, and added in 2024 a resampled PAN 0.45 m standard georeferenced product over the full 17 km swath (product code STUC00OTD) and a 0.45 m PAN-sharpened 10 km sub-swath product; no source says which one is the Bhoonidhi default."
+cite = [
+  { source = "nrsc-uim2024-cartosat-3-products", quote = "Currently operational products from Cartosat-3 Mission are PAN 0.28m & MX 1.1m Ortho rectified and Geo Ortho kit products." },
+  { source = "isro-bhoonidhi-newsletter-2024-1", quote = "PAN 0.45m Standard Georeferenced product, 17km swath :This resampled product enables improved sharpness." },
+  { source = "nrsc-cartosat-3-products-disclaimer", quote = "Disclaimer: Cartosat-3 PAN Standard Data Products" },
+]

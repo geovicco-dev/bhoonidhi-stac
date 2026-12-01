@@ -1,0 +1,213 @@
+id = "ocm3"
+title = "Ocean Colour Monitor-3 on EOS-06 (OceanSat-3)"
+kind = "optical"
+collections = ["eos-06-ocm-gac", "eos-06-ocm-lac"]
+not_found = ["The ATBD lists bands B11 to B13 with signal-to-noise figures at 1,080 m, which suggests these bands are coarser even in full-resolution (LAC) data, but no source states their LAC resolution."]
+read_more = ["nrsc-eos-06-ocm3-ocean-atbd", "arxiv-eos-06-ocm3-processing-chain", "unoosa-eos-06-data-utilisation-2023"]
+
+[summary]
+text = "OCM-3 on EOS-06, the third OceanSat, records 13 bands between 400 and 1010 nm across a 1440 km swath, for watching the colour of the ocean."
+cite = [
+  { source = "isro-eos-06", quote = "EOS-6 is the third-generation satellite in the Oceansat series." },
+  { source = "isro-eos-06", quote = "Ocean Color Monitor (OCM-3)" },
+  { source = "nrsc-bhoonidhi-newsletter-2023-1", quote = "Bhoonidhi hosts the data products of the all the payloads namely OCM (GAC, LAC) and SCAT-3. Data is available from 1st April 2023 onwards." },
+  { source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "OCM-3 has 13 bands in VNIR (400-1010 nm range) with 1440 km swath for ocean colour monitoring." },
+]
+
+[instrument]
+name = "Ocean Colour Monitor-3 (OCM-3) on EOS-06 (Oceansat-3)"
+acronym = "OCM-3"
+operator = "ISRO"
+cite = [
+  { source = "isro-eos-06", quote = "EOS-6 is the third-generation satellite in the Oceansat series." },
+  { source = "isro-eos-06", quote = "Ocean Color Monitor (OCM-3)" },
+  { source = "nrsc-bhoonidhi-newsletter-2023-1", quote = "Bhoonidhi hosts the data products of the all the payloads namely OCM (GAC, LAC) and SCAT-3. Data is available from 1st April 2023 onwards." },
+]
+
+[[band]]
+name = "B1"
+min_um = 0.407
+max_um = 0.417
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B1 407-417" }]
+
+[[band]]
+name = "B2"
+min_um = 0.438
+max_um = 0.448
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B2 438-448" }]
+
+[[band]]
+name = "B3"
+min_um = 0.485
+max_um = 0.495
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B3 485-495" }]
+
+[[band]]
+name = "B4"
+min_um = 0.505
+max_um = 0.515
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B4 505-515" }]
+
+[[band]]
+name = "B5"
+min_um = 0.55
+max_um = 0.56
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B5 550-560" }]
+
+[[band]]
+name = "B6"
+min_um = 0.561
+max_um = 0.571
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B6 561-571" }]
+
+[[band]]
+name = "B7"
+min_um = 0.615
+max_um = 0.625
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B7 615-625" }]
+
+[[band]]
+name = "B8"
+min_um = 0.665
+max_um = 0.675
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B8 665-675" }]
+
+[[band]]
+name = "B9"
+min_um = 0.677
+max_um = 0.685
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B9 677-685" }]
+
+[[band]]
+name = "B10"
+min_um = 0.705
+max_um = 0.715
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B10 705-715" }]
+
+[[band]]
+name = "B11"
+min_um = 0.775
+max_um = 0.785
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B11 775-785" }]
+
+[[band]]
+name = "B12"
+min_um = 0.86
+max_um = 0.88
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B12 860-880" }]
+
+[[band]]
+name = "B13"
+min_um = 1.0
+max_um = 1.02
+resolution = "360 (LAC; 366 m IGFOV), about 1000 to 1100 (GAC)"
+cite = [
+  { source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "B13 1000-" },
+  { source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "1020 (1080m)" },
+]
+
+[[swath]]
+text = "Swath, OCM-3: 1440 (SAC ATBD); about 1590 (SAC processing paper); 1550 (ISRO at UN COPUOS 2023) km."
+cite = [
+  { source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "OCM-3 has 13 bands in VNIR (400-1010 nm range) with 1440 km swath for ocean colour monitoring." },
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "with a swath width of around 1590 km" },
+  { source = "unoosa-eos-06-data-utilisation-2023", quote = "Swath 1550 km." },
+]
+
+[revisit]
+text = "Repeat cycle: 13 days. Revisit: 2 days. Ground track repeats in 13 days (188 orbits); global coverage in 2 days."
+cite = [
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "Ground Path Repeat(days) 13" },
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "No. of days for coverage 2" },
+  { source = "unoosa-eos-06-data-utilisation-2023", quote = "Global coverage in 2 days" },
+]
+
+[orbit]
+text = "Orbit: Sun-synchronous polar, inclination about 98.33 degrees, altitude in km: 732.5 (nominal; 734 to 767 over the orbit per SAC); 740 per ISRO at UN COPUOS. Equator crossing, local time: 12:00."
+cite = [
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "Oceansat-3 operates in a sun-synchronous orbit at an altitude of 732.5 km with an inclination of 98.32 degrees." },
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "Altitude (km) 734-767" },
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "Local Time (hours) 12:00" },
+  { source = "unoosa-eos-06-data-utilisation-2023", quote = "740km altitude" },
+  { source = "isro-pslv-c54-eos-06-brochure", quote = "Altitude (km) (wrt equatorial RE 737.936 511.202" },
+]
+
+[[use]]
+text = "potential fishing zones, primary productivity, coastal processes, aerosol radiative forcing, physical-biological coupled processes"
+cite = [{ source = "nrsc-bhoonidhi-newsletter-2023-1", quote = "OCM-3 has been used for a variety of geophysical and biological applications, including Potential Fishing Zones (PFZs), estimating primary productivity, studying coastal processes etc." }]
+
+[[use]]
+text = "chlorophyll-a, diffuse attenuation at 490 nm, total suspended matter (continuity of OCM-1 and OCM-2)"
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "providing the quantitative information on bio-optical constituents such as chlorophyll-a concentration, vertical diffuse attenuation coefficient of light (Kd) at 490nm, concentration of total suspended matter in coastal waters etc. to the user community." }]
+
+[[use]]
+text = "vegetation indices (NDVI, EVI) and vegetation fraction over land"
+cite = [{ source = "nrsc-eos-06-vegetation-indices-atbd", quote = "The output NDVI, VF and EVI product description is summarized in Table 1." }]
+
+[[product]]
+product = "L1C"
+meaning = "Level-1C geo-referenced radiance product: radiometrically corrected radiance, geo-rectified to a map projection (WGS-84, Lambert Conformal Conic), NetCDF-4."
+cite = [
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "Level-1C : Geo- Ellipsoid : WGS-84 referenced Product Map Projection : LCC" },
+  { source = "unoosa-eos-06-data-utilisation-2023", quote = "L1C Radiance Product Geo-referenced LAC/GAC NetCDF-4" },
+]
+
+[[product]]
+product = "L2C-AOD"
+meaning = "Level-2C (geo-rectified geophysical parameter): aerosol optical depth at 870 nm, dimensionless, range 0.0 to 1.0."
+cite = [
+  { source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "Aerosol 0.0-1.0 <20% optical depth (AOD) at 870nm" },
+  { source = "arxiv-eos-06-ocm3-processing-chain", quote = "Level-2C: Geo- Ellipsoid : WGS-84 physical parameters Map Projection : LCC" },
+]
+
+[[product]]
+product = "L2C-Chlorophyll"
+meaning = "Level-2C geo-rectified chlorophyll-a concentration in mg/m3 (range 0.05 to 30)."
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "Chlorophyll 0.05-30.0 <35% (Chl-a) mg/m3" }]
+
+[[product]]
+product = "L2C-DA"
+meaning = "Level-2C geo-rectified diffuse attenuation coefficient of light at 490 nm (Kd490), in m-1 (range 0.01 to 0.5)."
+cite = [
+  { source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "Vertical 0.01-0.5 m- <15% diffuse 1" },
+  { source = "unoosa-eos-06-data-utilisation-2023", quote = "Diffused Attenuation Coefficient(Kd-490)" },
+]
+
+[[product]]
+product = "L2C-NDVI"
+meaning = "Level-2C geo-rectified Normalized Difference Vegetation Index, dimensionless (-1 to +1), from OCM-3 red and near-infrared bands."
+cite = [{ source = "nrsc-eos-06-vegetation-indices-atbd", quote = "Daily NDVI Dimensionless -1 +1 >95% 360 m" }]
+
+[[product]]
+product = "L2C-RRS"
+meaning = "Level-2C geo-rectified remote sensing reflectance (water-leaving reflectance after atmospheric correction), in sr-1, for the first 10 bands (412 to 710 nm)."
+cite = [
+  { source = "unoosa-eos-06-data-utilisation-2023", quote = "Remote Sensing Reflectance of first 10 Bands (412 to 710 nm)" },
+  { source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "Remote (0.0-0.1) <5% sensing sr-1" },
+]
+
+[[product]]
+product = "L2C-TSM"
+meaning = "Level-2C geo-rectified total suspended matter concentration in mg/L (range 0 to 200)."
+cite = [{ source = "nrsc-eos-06-ocm3-ocean-atbd", quote = "Total 0.0-200.0 <20% suspended mg L-1 matter (TSM)" }]
+
+[[product]]
+product = "L2C-VF"
+collections = ["eos-06-ocm-gac"]
+meaning = "Level-2C geo-rectified vegetation fraction (fractional green vegetation cover derived from NDVI), dimensionless."
+cite = [
+  { source = "nrsc-eos-06-vegetation-indices-atbd", quote = "The VF can be derived from NDVI using following equation." },
+  { source = "unoosa-eos-06-data-utilisation-2023", quote = "Vegetation Fraction" },
+]

@@ -1,0 +1,96 @@
+id = "forests-and-vegetation"
+kind = "use"
+title = "Forests and vegetation"
+summary = "Forest cover, forest change and vegetation condition from satellite data."
+related_keywords = ["optical"]
+
+[[section]]
+heading = "In short"
+
+[[section.sentence]]
+text = "Remote sensing is used to measure forest area and how it changes, from national to global scale."
+cite = [
+  { source = "fao-fra-remote-sensing-about", quote = "FRA complements the information collected through the country reporting process with global and regional analysis of the world’s forest resources using remote sensing." },
+  { source = "nasa-arset-forest-mapping-sar", quote = "Many nations are engaged in international agreements such as the Reducing Emissions from Deforestation and Degradation (REDD+) initiative, which includes tracking annual deforestation rates and developing early warning systems of forest loss." },
+]
+
+[[section.sentence]]
+text = "In India, the Forest Survey of India maps the country's forest cover every two years from satellite data, at 1:50,000 scale."
+cite = [
+  { source = "fsi-introduction", quote = "Forest Survey of India assess the forest cover mapping of the country on a two-year cycle using satellite data." },
+  { source = "fsi-introduction", quote = "The main objective is presentation of the information on forest resources of the country at state and district level and to prepare forest cover maps on 1:50,000 scale." },
+]
+
+[[section.sentence]]
+text = "Vegetation indices such as NDVI turn satellite measurements into a simple measure of how green and healthy plants are."
+cite = [{ source = "nasa-earthdata-vegetation-index", quote = "Vegetation indices measure the amount of green vegetation over a given area and can be used to assess vegetation health." }]
+
+[[section]]
+heading = "Key facts"
+list = true
+
+[[section.sentence]]
+text = "NDVI is the difference between near-infrared and red reflectance divided by their sum, and runs from -1 to 1; higher values mean greener vegetation."
+cite = [{ source = "nasa-earthdata-vegetation-index", quote = "NDVI values range from -1 to 1, and represent the difference between near-infrared (NIR) and red reflectance divided by their sum." }]
+
+[[section.sentence]]
+text = "EVI is similar to NDVI but stays sensitive over dense vegetation."
+cite = [{ source = "nasa-earthdata-vegetation-index", quote = "EVI is similar to NDVI, but it minimizes canopy-soil variations and improves sensitivity over dense vegetation conditions." }]
+
+[[section.sentence]]
+text = "FSI's first national forest cover assessment was in 1987, using Landsat MSS data at 80 m; later cycles moved to Indian LISS-III data at 23.5 m."
+cite = [
+  { source = "fsi-introduction", quote = "First assessment of forest cover of the country was made in 1987 and thereafter eight more assessments have been made." },
+  { source = "fsi-manual-forest-cover-mapping-ch1", quote = "The first remote sensing based nation-wide forest cover assessment of 1987 was carried out using LANDSAT-MSS satellite data with a spatial resolution of 80 meters." },
+  { source = "fsi-manual-forest-cover-mapping-ch1", quote = "XIV 2015 2013-14 IRS P6-LISS-III 23.5 m 1:50,000 1 Digital" },
+]
+
+[[section.sentence]]
+text = "NRSC sends near real-time forest fire alerts to the Forest Survey of India and state forest departments."
+cite = [{ source = "nrsc-disaster-management-support", quote = "Satellite data is received and processed at Data processing Centre of NRSC in near real-time and information is made available to users (FSI, state forest departments) within 30 minutes of completion of satellite data acquisition." }]
+
+[[section]]
+heading = "Which data suits it"
+list = true
+
+[[section.sentence]]
+text = "FSI uses medium resolution optical data, LISS-III on Resourcesat-2 (23.5 m), for its forest cover maps."
+cite = [
+  { source = "fsi-manual-forest-cover-mapping-ch3", quote = "Satellite data : LISS III from Resourcesat-2" },
+  { source = "fsi-manual-forest-cover-mapping-ch3", quote = "Spatial Resolution: 23.5 m in all the 4 bands" },
+]
+
+[[section.sentence]]
+text = "Optical data struggle in cloudy tropical regions; radar sees through cloud and its signal goes into the canopy, giving information on forest structure."
+cite = [
+  { source = "nasa-arset-forest-mapping-sar", quote = "Remote sensing data are integral to data collection for these metrics, however, the use of optical remote sensing for monitoring forest health can be challenging in tropical, cloud-prone regions." },
+  { source = "nasa-arset-forest-mapping-sar", quote = "In addition, the radar signal can penetrate through the vegetation canopy and provide information relevant to structure and density." },
+]
+
+[[section.sentence]]
+text = "Active fire detection uses the thermal channels of MODIS and VIIRS."
+cite = [{ source = "nrsc-disaster-management-support", quote = "Active forest fire monitoring uses satellite data from MODIS flying on the TERRA and AQUA spacecraft and Visible Infrared Imaging Radiometer Suite data from the Suomi National Polar- orbiting Partnership (SNPP-VIIRS)." }]
+
+[[read_more]]
+source = "fsi-introduction"
+what = "How the Forest Survey of India assesses forest cover every two years from satellite data, and where its reports are published."
+
+[[read_more]]
+source = "fsi-manual-forest-cover-mapping-ch1"
+what = "The history of India's forest cover assessments, with the satellite, sensor, resolution and scale used in each cycle."
+
+[[read_more]]
+source = "fsi-manual-forest-cover-mapping-ch3"
+what = "FSI's data and processing steps for forest cover mapping with Resourcesat-2 LISS-III."
+
+[[read_more]]
+source = "nasa-earthdata-vegetation-index"
+what = "NASA's plain explanation of NDVI, EVI, LAI and FPAR, with a table of common vegetation indices."
+
+[[read_more]]
+source = "nasa-arset-forest-mapping-sar"
+what = "A NASA training on forest mapping and change detection with radar, including mangroves and stand height."
+
+[[read_more]]
+source = "fao-fra-remote-sensing-about"
+what = "FAO's global remote sensing survey of forest area and forest change."
