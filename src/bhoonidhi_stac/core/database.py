@@ -1,3 +1,4 @@
+from collections.abc import Sequence
 from typing import Any
 
 import psycopg
@@ -10,11 +11,108 @@ from pypgstac.migrate import Migrate
 from bhoonidhi_stac.logger import get_console
 from bhoonidhi_stac.schemas import DatabaseSchema
 
+_STORED_PARTS_SQL = """
+    SELECT i.id,
+        COALESCE(
+            (SELECT jsonb_object_agg(k, i.content->'properties'->k)
+             FROM unnest(%(properties)s::text[]) AS k
+             WHERE i.content->'properties' ? k),
+            '{}'::jsonb),
+        COALESCE(
+            (SELECT jsonb_agg(l)
+             FROM jsonb_array_elements(i.content->'links') AS l
+             WHERE l->>'rel' = ANY(%(link_rels)s::text[])),
+            '[]'::jsonb),
+        COALESCE(
+            (SELECT jsonb_agg(e)
+             FROM jsonb_array_elements(i.content->'stac_extensions') AS e
+             WHERE e #>> '{}' = ANY(%(extensions)s::text[])),
+            '[]'::jsonb)
+    FROM pgstac.items AS i
+    WHERE i.collection = %(collection)s AND i.id = ANY(%(ids)s::text[])
+"""
+
+
+def stored_parts(
+    cur: psycopg.Cursor,
+    collection_id: str,
+    ids: list[str],
+    properties: Sequence[str] = (),
+    link_rels: Sequence[str] = (),
+    extensions: Sequence[str] = (),
+) -> dict[str, dict[str, Any]]:
+    """The named properties, links of the named relation types and named
+    extension declarations of the stored items, by item id.
+
+    Only items that hold at least one of them are returned.
+    """
+    cur.execute(
+        _STORED_PARTS_SQL,
+        {
+            "properties": list(properties),
+            "link_rels": list(link_rels),
+            "extensions": list(extensions),
+            "collection": collection_id,
+            "ids": ids,
+        },
+    )
+    found = {
+        row[0]: {"properties": row[1], "links": row[2], "stac_extensions": row[3]}
+        for row in cur.fetchall()
+    }
+    return {
+        item_id: parts
+        for item_id, parts in found.items()
+        if parts["properties"] or parts["links"] or parts["stac_extensions"]
+    }
+
+
+def keep_stored_parts(
+    item: dict[str, Any], stored: dict[str, Any] | None
+) -> dict[str, Any]:
+    """A new item with the parts of the stored item it lacks.
+
+    ``stored`` is one entry of ``stored_parts``; with None the item is returned
+    as it is. A property is copied when the item has none of that name, the
+    links of a relation type are copied when the item has no link of that
+    type, and an extension declaration is copied when the item does not list it.
+    """
+    if stored is None:
+        return item
+    properties = dict(item.get("properties", {}))
+    for name, value in stored["properties"].items():
+        properties.setdefault(name, value)
+    links = list(item.get("links", []))
+    present = {link.get("rel") for link in links}
+    links += [link for link in stored["links"] if link.get("rel") not in present]
+    extensions = list(item.get("stac_extensions", []))
+    extensions += [e for e in stored["stac_extensions"] if e not in extensions]
+    return {
+        **item,
+        "properties": properties,
+        "links": links,
+        "stac_extensions": extensions,
+    }
+
 
 class DatabaseManager:
-    def __init__(self, params: DatabaseSchema, verbose: bool = True):
+    def __init__(
+        self,
+        params: DatabaseSchema,
+        verbose: bool = True,
+        extra_queryables: Sequence[dict[str, Any]] = (),
+    ):
+        """
+        Args:
+            params: Connection settings
+            verbose: Kept for callers that pass it
+            extra_queryables: Entries written to ``pgstac.queryables`` next to
+                ``QUERYABLES`` by the schema setup, in the same form. An entry
+                may carry ``collection_ids``, the collections it applies to.
+        """
         self.params = params
         self.console = get_console()
+        self.extra_queryables = tuple(extra_queryables)
 
     # Required extensions for pgSTAC
     REQUIRED_EXTENSIONS = [
@@ -474,30 +572,53 @@ class DatabaseManager:
     )
 
     def _ensure_queryables(self, db: PgstacDB) -> None:
-        """Write the entries in ``QUERYABLES`` that are missing or differ.
+        """Write the entries in ``QUERYABLES`` and ``extra_queryables`` that are
+        missing or differ.
 
-        Nothing is written when every entry already matches. The entries name
-        no index type, so pgSTAC builds and drops nothing for them.
+        Nothing is written when every entry already matches. An entry without
+        ``collection_ids`` applies to every collection; an entry with them
+        names only the collections already registered, and waits for a later
+        run while none is. The entries name no index type, so pgSTAC builds
+        and drops nothing for them.
         """
         conn = db.connect()
-        names = [q["name"] for q in self.QUERYABLES]
+        wanted_entries = (*self.QUERYABLES, *self.extra_queryables)
+        names = [q["name"] for q in wanted_entries]
         with conn.cursor() as cur:
             cur.execute(
                 """
-                SELECT name, definition, property_wrapper, property_index_type
+                SELECT name, definition, property_wrapper, property_index_type,
+                    collection_ids
                 FROM pgstac.queryables
-                WHERE name = ANY(%s) AND collection_ids IS NULL
+                WHERE name = ANY(%s)
                 """,
                 (names,),
             )
             existing = {row[0]: row[1:] for row in cur.fetchall()}
+            cur.execute("SELECT id FROM pgstac.collections")
+            registered = {row[0] for row in cur.fetchall()}
 
-        changed = [
-            q
-            for q in self.QUERYABLES
-            if existing.get(q["name"])
-            != (q["definition"], q["property_wrapper"], q["property_index_type"])
-        ]
+        entries = []
+        for q in wanted_entries:
+            ids = q.get("collection_ids")
+            if ids is not None:
+                ids = [c for c in ids if c in registered]
+                if not ids:
+                    self.console.print(
+                        f"   ├─ Queryable {q['name']} waits for its collections"
+                    )
+                    continue
+            entries.append({**q, "collection_ids": ids})
+
+        def wanted(q: dict[str, Any]) -> tuple:
+            return (
+                q["definition"],
+                q["property_wrapper"],
+                q["property_index_type"],
+                q["collection_ids"],
+            )
+
+        changed = [q for q in entries if existing.get(q["name"]) != wanted(q)]
         if not changed:
             self.console.print("   ├─ Queryables up to date")
             return
@@ -508,6 +629,7 @@ class DatabaseManager:
                     Jsonb(q["definition"]),
                     q["property_wrapper"],
                     q["property_index_type"],
+                    q["collection_ids"],
                     q["name"],
                 )
                 if q["name"] in existing:
@@ -515,8 +637,8 @@ class DatabaseManager:
                         """
                         UPDATE pgstac.queryables
                         SET definition = %s, property_wrapper = %s,
-                            property_index_type = %s
-                        WHERE name = %s AND collection_ids IS NULL
+                            property_index_type = %s, collection_ids = %s
+                        WHERE name = %s
                         """,
                         values,
                     )
@@ -524,8 +646,9 @@ class DatabaseManager:
                     cur.execute(
                         """
                         INSERT INTO pgstac.queryables
-                            (definition, property_wrapper, property_index_type, name)
-                        VALUES (%s, %s, %s, %s)
+                            (definition, property_wrapper, property_index_type,
+                             collection_ids, name)
+                        VALUES (%s, %s, %s, %s, %s)
                         """,
                         values,
                     )
@@ -760,7 +883,13 @@ class DatabaseManager:
             yield json.dumps(item)
 
     def upsert_items(
-        self, items: list[dict[str, Any]], collection_id: str, method: str = "upsert"
+        self,
+        items: list[dict[str, Any]],
+        collection_id: str,
+        method: str = "upsert",
+        keep_properties: Sequence[str] = (),
+        keep_link_rels: Sequence[str] = (),
+        keep_extensions: Sequence[str] = (),
     ) -> dict[str, int]:
         """
         Insert or update STAC items in pgSTAC.
@@ -769,6 +898,14 @@ class DatabaseManager:
             items: List of STAC Item dicts (or portal result dicts to transform)
             collection_id: Target collection ID
             method: Insert method - 'insert', 'insert_ignore', or 'upsert'
+            keep_properties: Names of properties to copy from the stored item
+                into the item that replaces it, when the new item lacks them
+            keep_link_rels: Relation types of links to copy from the stored
+                item, when the new item has no link of that type
+            keep_extensions: Extension declarations (``stac_extensions``
+                URLs) to copy from the stored item, when the new item lacks
+                them. By default nothing is kept: a stored item is replaced
+                whole.
 
         Returns:
             Dict with counts: {'inserted': n, 'updated': n, 'errors': n}
@@ -808,6 +945,16 @@ class DatabaseManager:
                 # Filter out any None results (failed transformations)
                 valid_items = [i for i in stac_items if i is not None]
                 error_count = len(stac_items) - len(valid_items)
+                if valid_items and (
+                    keep_properties or keep_link_rels or keep_extensions
+                ):
+                    valid_items = self._keep_stored_parts(
+                        valid_items,
+                        collection_id,
+                        keep_properties,
+                        keep_link_rels,
+                        keep_extensions,
+                    )
 
                 if valid_items:
                     loader.load_items(
@@ -835,6 +982,22 @@ class DatabaseManager:
             self.console.print(f"[bold red]❌ Failed to load items: {e}[/bold red]")
             self.console.print_exception()
             raise RuntimeError(f"Item loading failed: {e}") from e
+
+    def _keep_stored_parts(
+        self,
+        items: list[dict[str, Any]],
+        collection_id: str,
+        properties: Sequence[str],
+        link_rels: Sequence[str],
+        extensions: Sequence[str],
+    ) -> list[dict[str, Any]]:
+        """The items with the named parts of the stored items they replace."""
+        ids = [item["id"] for item in items]
+        with psycopg.connect(self.params.dsn) as conn, conn.cursor() as cur:
+            stored = stored_parts(
+                cur, collection_id, ids, properties, link_rels, extensions
+            )
+        return [keep_stored_parts(item, stored.get(item["id"])) for item in items]
 
     def _ensure_stac_item(self, item: dict, collection_id: str) -> dict | None:
         """
