@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- `DatabaseManager.upsert_items` takes `keep_properties`, `keep_link_rels` and `keep_extensions`: names of properties, relation types of links and extension declarations that are copied from the stored item into the item that replaces it, when the new item lacks them. By default nothing is kept, as before.
+- `DatabaseManager` takes `extra_queryables`: entries that the schema setup writes to `pgstac.queryables` next to the built-in ones and writes again when they are missing or differ. An entry may name the collections it applies to with `collection_ids`; it waits until one of them is registered.
+
 ## [0.2.1] - 2026-12-01
 
 ### Added

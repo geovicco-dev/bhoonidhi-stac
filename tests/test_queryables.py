@@ -146,3 +146,85 @@ def test_setup_writes_queryables_and_search_indexes_once():
         )
     manager.ensure_pgstac_schema()
     assert state() == (rows, indexes, tables)
+
+
+def test_extra_queryables_are_kept_beside_the_built_in_ones():
+    params = DatabaseSchema(host="h", port=1, user="u", password="p", database="d")
+    extra = {"name": "example:rating", "definition": {"title": "Rating"}}
+    assert DatabaseManager(params).extra_queryables == ()
+    assert DatabaseManager(params, extra_queryables=[extra]).extra_queryables == (
+        extra,
+    )
+
+
+EXTRA = {
+    "name": "example:rating",
+    "definition": {
+        "title": "Rating",
+        "description": "An example number between 0 and 10",
+        "type": "number",
+        "minimum": 0,
+        "maximum": 10,
+    },
+    "property_wrapper": "to_float",
+    "property_index_type": None,
+}
+
+
+@pytest.mark.skipif(not DSN, reason="BHX_TEST_PGSTAC_DSN names no test pgSTAC")
+def test_extra_queryables_are_written_for_their_collections_and_restored():
+    url = urlparse(DSN)
+    params = DatabaseSchema(
+        host=url.hostname or "localhost",
+        port=url.port or 5432,
+        user=url.username or "postgres",
+        password=url.password or "",
+        database=url.path.lstrip("/"),
+    )
+    with psycopg.connect(DSN, autocommit=True) as conn:
+        (collection,) = conn.execute(
+            "SELECT id FROM pgstac.collections ORDER BY id LIMIT 1"
+        ).fetchone()
+        conn.execute("DELETE FROM pgstac.queryables WHERE name = 'example:rating'")
+
+    def row():
+        with psycopg.connect(DSN) as conn:
+            return conn.execute(
+                "SELECT definition, property_wrapper, collection_ids "
+                "FROM pgstac.queryables WHERE name = 'example:rating'"
+            ).fetchone()
+
+    try:
+        # An entry for a collection that is not registered waits.
+        DatabaseManager(
+            params,
+            extra_queryables=[{**EXTRA, "collection_ids": ["example-missing"]}],
+        ).ensure_pgstac_schema()
+        assert row() is None
+
+        # An entry for a registered collection is written for that collection,
+        # and written again when it is deleted or changed.
+        manager = DatabaseManager(
+            params,
+            extra_queryables=[{**EXTRA, "collection_ids": [collection, "missing"]}],
+        )
+        manager.ensure_pgstac_schema()
+        assert row() == (EXTRA["definition"], "to_float", [collection])
+        with psycopg.connect(DSN, autocommit=True) as conn:
+            conn.execute("DELETE FROM pgstac.queryables WHERE name = 'example:rating'")
+        manager.ensure_pgstac_schema()
+        assert row() == (EXTRA["definition"], "to_float", [collection])
+        with psycopg.connect(DSN, autocommit=True) as conn:
+            conn.execute(
+                "UPDATE pgstac.queryables SET collection_ids = NULL "
+                "WHERE name = 'example:rating'"
+            )
+        manager.ensure_pgstac_schema()
+        assert row() == (EXTRA["definition"], "to_float", [collection])
+
+        # An entry without collections applies to all of them.
+        DatabaseManager(params, extra_queryables=[EXTRA]).ensure_pgstac_schema()
+        assert row() == (EXTRA["definition"], "to_float", None)
+    finally:
+        with psycopg.connect(DSN, autocommit=True) as conn:
+            conn.execute("DELETE FROM pgstac.queryables WHERE name = 'example:rating'")
